@@ -91,3 +91,29 @@ function wac_shortcode_ready( $shortcode ) {
 function wac_book_button( $label = 'Book now', $class = 'btn' ) {
 	printf( '<a class="%s" href="%s">%s</a>', esc_attr( $class ), esc_url( wac_opt( 'booking_url' ) ), esc_html( $label ) );
 }
+
+/** Small line icon used in the header and footer. */
+function wac_icon( $name ) {
+	$paths = array(
+		'pin'   => '<path d="M12 21s7-6.3 7-11.5a7 7 0 10-14 0C5 14.7 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+		'clock' => '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+		'phone' => '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/>',
+	);
+	return '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $paths[ $name ] . '</svg>';
+}
+
+/** Facebook and Instagram links, where set. */
+function wac_social_links( $class = 'social' ) {
+	$icons = array(
+		'Facebook'  => 'M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v7h4v-7H17l.6-4h-4.1V8.9c0-.6.2-.9.5-.9z',
+		'Instagram' => 'M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm0 2a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3zm5 3.5a4.5 4.5 0 110 9 4.5 4.5 0 010-9zm0 2a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM17.3 5.5a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z',
+	);
+	echo '<ul class="' . esc_attr( $class ) . '">';
+	foreach ( $icons as $label => $path ) {
+		$url = wac_opt( strtolower( $label ) . '_url' );
+		if ( $url ) {
+			echo '<li><a href="' . esc_url( $url ) . '" aria-label="' . esc_attr( $label ) . '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="' . esc_attr( $path ) . '"/></svg></a></li>';
+		}
+	}
+	echo '</ul>';
+}

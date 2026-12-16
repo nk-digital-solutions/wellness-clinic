@@ -2,6 +2,13 @@
 	const toggle = document.querySelector('.nav-toggle');
 	const header = document.querySelector('.site-header');
 
+	// Slimmer header once the page is scrolled.
+	if (header) {
+		const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 60);
+		window.addEventListener('scroll', onScroll, { passive: true });
+		onScroll();
+	}
+
 	if (toggle) {
 		toggle.addEventListener('click', () => {
 			const open = header.classList.toggle('is-open');

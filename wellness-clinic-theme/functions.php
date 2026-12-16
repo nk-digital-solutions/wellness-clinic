@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WAC_VERSION', '1.5.0' );
+define( 'WAC_VERSION', '1.6.0' );
 
 require get_template_directory() . '/inc/setup.php';
 require get_template_directory() . '/inc/settings.php';

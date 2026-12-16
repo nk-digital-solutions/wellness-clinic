@@ -11,9 +11,10 @@
 
 <div class="topbar">
 	<div class="topbar__inner">
-		<span><?php echo esc_html( str_replace( array( "\r", "\n" ), array( '', ', ' ), wac_opt( 'address' ) ) ); ?></span>
-		<span><?php echo esc_html( strtok( wac_opt( 'hours' ), "\n" ) ); ?></span>
-		<a href="<?php echo esc_attr( wac_tel_link( wac_opt( 'phone' ) ) ); ?>"><?php echo esc_html( wac_opt( 'phone' ) ); ?></a>
+		<a class="topbar__address" href="<?php echo esc_url( wac_opt( 'directions_url' ) ); ?>"><?php echo wac_icon( 'pin' ); // phpcs:ignore WordPress.Security.EscapeOutput ?><?php echo esc_html( preg_replace( '/\s*\r?\n\s*/', ', ', trim( wac_opt( 'address' ) ) ) ); ?></a>
+		<span class="topbar__hours"><?php echo wac_icon( 'clock' ); // phpcs:ignore WordPress.Security.EscapeOutput ?><?php echo esc_html( strtok( wac_opt( 'hours' ), "\n" ) ); ?></span>
+		<a class="topbar__phone" href="<?php echo esc_attr( wac_tel_link( wac_opt( 'phone' ) ) ); ?>"><?php echo wac_icon( 'phone' ); // phpcs:ignore WordPress.Security.EscapeOutput ?><?php echo esc_html( wac_opt( 'phone' ) ); ?></a>
+		<?php wac_social_links( 'topbar__social' ); ?>
 	</div>
 </div>
 
@@ -44,6 +45,10 @@
 				}
 				?>
 			</ul>
+			<div class="site-nav__actions">
+				<?php wac_book_button( 'Book an appointment' ); ?>
+				<a class="btn btn--outline" href="<?php echo esc_attr( wac_tel_link( wac_opt( 'phone' ) ) ); ?>">Call <?php echo esc_html( wac_opt( 'phone' ) ); ?></a>
+			</div>
 		</nav>
 
 		<?php wac_book_button( 'Book treatment', 'btn header-book' ); ?>

@@ -17,6 +17,9 @@ add_action( 'after_setup_theme', function () {
 	) );
 } );
 
+// WordPress's sizes="auto" reserves a 3000x1500 box for lazy images, which left large gaps on treatment pages.
+add_filter( 'wp_img_tag_add_auto_sizes', '__return_false' );
+
 add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_style( 'wac-fonts', 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap', array(), null ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters
 	wp_enqueue_style( 'wac-main', get_template_directory_uri() . '/assets/css/main.css', array( 'wac-fonts' ), WAC_VERSION );
