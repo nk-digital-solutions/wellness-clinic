@@ -19,8 +19,8 @@ if ( ! $photo && $popular ) {
 <section class="hero">
 	<div class="wrap hero__inner">
 		<div>
-			<span class="eyebrow">Nelson &middot; Colne &middot; Burnley &middot; Ribble Valley</span>
-			<h1><?php echo esc_html( wac_field( 'hero_heading', 0, 'Private medical and wellbeing clinic in Nelson, Pendle' ) ); ?></h1>
+			<span class="eyebrow">Pendle &middot; Burnley &middot; Ribble Valley &middot; Lancashire</span>
+			<h1><?php echo esc_html( wac_field( 'hero_heading', 0, 'Private medical and wellbeing clinic in Nelson, serving Lancashire' ) ); ?></h1>
 			<p class="hero__lead"><?php echo esc_html( wac_field( 'hero_text', 0, 'Trusted medical expertise and restorative wellbeing therapies from qualified clinicians and therapists.' ) ); ?></p>
 			<div class="hero__actions">
 				<?php wac_book_button( 'Book an appointment' ); ?>

@@ -13,7 +13,7 @@ the_post();
 			<h1 class="h2"><?php echo esc_html( wac_field( 'mission_heading', 0, get_the_title() ) ); ?></h1>
 			<?php wac_rich( wac_field( 'mission_text', 0, get_the_content() ) ); ?>
 		</div>
-		<div class="split__media"><?php echo wac_img( wac_field( 'mission_image' ), 'large', array( 'alt' => 'Wellness clinic in Nelson and Pendle' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></div>
+		<div class="split__media"><?php echo wac_img( wac_field( 'mission_image' ), 'large', array( 'alt' => 'Our wellness clinic in Nelson, Lancashire' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></div>
 	</div>
 </section>
 

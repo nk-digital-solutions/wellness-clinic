@@ -67,7 +67,7 @@ $image   = wac_img_url( wac_field( 'hero_image', 0, get_post_thumbnail_id() ) );
 			}
 			echo implode( ', ', $towns ); // phpcs:ignore WordPress.Security.EscapeOutput
 			?>
-			and the surrounding areas.</p>
+			and across the rest of Lancashire.</p>
 		<?php if ( $areas_page ) : ?>
 			<a class="text-link" href="<?php echo esc_url( get_permalink( $areas_page ) ); ?>">See all the areas we cover</a>
 		<?php endif; ?>
