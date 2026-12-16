@@ -42,7 +42,10 @@ const groups = seo.areas.map((g) => ({
 
 fs.writeFileSync('seo/wac-yoast-seo/locations.json', JSON.stringify({ groups, treatments: list }, null, 1));
 
-const towns = require('./wac-yoast-seo/towns.json').map((t) => t.town);
+const townPages = require('./wac-yoast-seo/towns.json');
+// The theme keeps its own copy to draw the town pages.
+fs.writeFileSync('wellness-clinic-theme/data/towns.json', JSON.stringify({ treatments: list, towns: townPages }, null, 1));
+const towns = townPages.map((t) => t.town);
 const q = (v) => '"' + String(v).replace(/"/g, '""') + '"';
 const rows = [['Priority', 'Area', 'Town', 'Treatment', 'Keyword', 'Keyword (near)', 'Location page', 'Treatment page']];
 groups.forEach((g, i) => g.towns.forEach((town) => list.forEach((t) => {
