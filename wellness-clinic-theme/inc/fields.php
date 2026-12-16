@@ -10,6 +10,9 @@ function wac_template_fields( $template ) {
 	switch ( basename( (string) $template, '.php' ) ) {
 		case 'template-home':
 			return array(
+				'hero_heading'     => array( 'Main headline', 'text' ),
+				'hero_text'        => array( 'Headline text', 'textarea' ),
+				'hero_photo'       => array( 'Headline photo', 'image' ),
 				'panel1_title'     => array( 'Left panel heading', 'text' ),
 				'panel1_image'     => array( 'Left panel image', 'image' ),
 				'panel1_page'      => array( 'Left panel links to', 'page' ),
@@ -20,7 +23,6 @@ function wac_template_fields( $template ) {
 				'popular_intro'    => array( 'Treatments introduction', 'html' ),
 				'popular'          => array( 'Popular treatments (number the ones to show, in order)', 'pages' ),
 				'features'         => array( 'Highlights strip', 'pairs' ),
-				'about_photo'      => array( 'About block photo', 'image' ),
 				'about_image'      => array( 'About block logo', 'image' ),
 				'about_heading'    => array( 'About heading', 'text' ),
 				'about_subheading' => array( 'About sub-heading', 'text' ),

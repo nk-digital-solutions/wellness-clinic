@@ -13,7 +13,7 @@
 	<div class="site-header__inner">
 		<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span class="screen-reader-text">Menu</span></button>
 
-		<a class="site-logo" href="<?php echo esc_url( home_url( '/' ) ); ?>">
+		<a class="site-logo<?php echo get_theme_mod( 'custom_logo' ) ? '' : ' site-logo--light'; ?>" href="<?php echo esc_url( home_url( '/' ) ); ?>">
 			<?php
 			$logo = get_theme_mod( 'custom_logo' ) ? get_theme_mod( 'custom_logo' ) : wac_opt( 'header_logo' );
 			echo wac_img( $logo, 'medium', array( 'alt' => get_bloginfo( 'name' ), 'loading' => 'eager' ) ); // phpcs:ignore WordPress.Security.EscapeOutput

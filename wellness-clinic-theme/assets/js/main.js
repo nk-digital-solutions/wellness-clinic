@@ -29,6 +29,24 @@
 		});
 	});
 
+	// Fade content in as it is scrolled to.
+	if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+		const observer = new IntersectionObserver((entries) => {
+			entries.forEach((entry) => {
+				if (entry.isIntersecting) {
+					entry.target.classList.add('is-visible');
+					observer.unobserve(entry.target);
+				}
+			});
+		}, { rootMargin: '0px 0px -40px' });
+		document.querySelectorAll('.path, .section-head, .carousel, .card-grid > li, .split > div').forEach((el) => {
+			if (el.getBoundingClientRect().top > window.innerHeight) {
+				el.classList.add('reveal');
+				observer.observe(el);
+			}
+		});
+	}
+
 	document.querySelectorAll('[data-carousel]').forEach((carousel) => {
 		const track = carousel.querySelector('.carousel__track');
 		carousel.querySelectorAll('[data-dir]').forEach((button) => {
