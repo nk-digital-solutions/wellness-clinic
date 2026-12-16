@@ -18,10 +18,25 @@ the_post();
 	<div class="wrap narrow prose">
 		<?php foreach ( wac_seo_data()['areas'] as $group ) : ?>
 			<h2 class="h3"><?php echo esc_html( $group['name'] ); ?></h2>
-			<p><?php echo esc_html( implode( ', ', $group['towns'] ) ); ?></p>
+			<p>
+				<?php
+				$names = array();
+				foreach ( $group['towns'] as $town ) {
+					// Link to the town's own page where one exists.
+					$page    = get_page_by_path( 'areas-we-cover/' . sanitize_title( $town ) );
+					$names[] = $page && 'publish' === $page->post_status ? '<a href="' . esc_url( get_permalink( $page ) ) . '">' . esc_html( $town ) . '</a>' : esc_html( $town );
+				}
+				echo implode( ', ', $names ); // phpcs:ignore WordPress.Security.EscapeOutput
+				?>
+			</p>
 		<?php endforeach; ?>
 
-		<?php the_content(); ?>
+		<?php
+		// The SEO plugin writes its own town list into this page; the list above replaces it.
+		if ( 'parent' !== get_post_meta( get_the_ID(), '_wacseo_location', true ) ) {
+			the_content();
+		}
+		?>
 
 		<?php foreach ( wac_hubs() as $hub ) : ?>
 			<h2 class="h3"><a href="<?php echo esc_url( get_permalink( $hub ) ); ?>"><?php echo esc_html( wac_short_title( $hub ) ); ?></a></h2>

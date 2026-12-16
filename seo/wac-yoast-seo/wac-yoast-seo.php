@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Wellness Clinic SEO Setup
- * Description: Fills the Yoast SEO title, description and focus keyphrase for the clinic's pages, with undo. Deactivate after use.
- * Version: 1.0.0
+ * Description: Fills the Yoast SEO title, description and focus keyphrase for the clinic's pages, with undo, and creates location pages. Deactivate after use.
+ * Version: 1.1.0
  * Author: NK Digital Solutions
  */
 
@@ -14,6 +14,8 @@ define( 'WACSEO_KEYS', array(
 	'title' => '_yoast_wpseo_title',
 	'desc'  => '_yoast_wpseo_metadesc',
 ) );
+
+require __DIR__ . '/locations.php';
 
 add_action( 'admin_menu', function () {
 	add_management_page( 'Clinic SEO', 'Clinic SEO', 'manage_options', 'wacseo', 'wacseo_screen' );
@@ -112,5 +114,7 @@ function wacseo_screen() {
 		echo '<td>' . esc_html( get_post_meta( $id, WACSEO_KEYS['title'], true ) ) . '<br>' . esc_html( get_post_meta( $id, WACSEO_KEYS['desc'], true ) ) . '</td>';
 		echo '<td><strong>' . esc_html( $row['title'] ) . '</strong><br>' . esc_html( $row['desc'] ) . '</td></tr>';
 	}
-	echo '</tbody></table></div>';
+	echo '</tbody></table>';
+	wacseo_locations_screen();
+	echo '</div>';
 }
