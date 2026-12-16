@@ -47,6 +47,11 @@ function wac_import_image( $url, &$log ) {
 	$file = preg_replace( '#^.*/uploads/#', '', (string) wp_parse_url( $url, PHP_URL_PATH ) );
 	$id   = (int) $wpdb->get_var( $wpdb->prepare( "SELECT post_id FROM {$wpdb->postmeta} WHERE meta_key = '_wp_attached_file' AND meta_value = %s LIMIT 1", $file ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
 
+	// Images downloaded by an earlier run sit in a different folder, so match them by where they came from.
+	if ( ! $id ) {
+		$id = (int) $wpdb->get_var( $wpdb->prepare( "SELECT post_id FROM {$wpdb->postmeta} WHERE meta_key = '_source_url' AND meta_value = %s LIMIT 1", $url ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+	}
+
 	if ( ! $id ) {
 		require_once ABSPATH . 'wp-admin/includes/media.php';
 		require_once ABSPATH . 'wp-admin/includes/file.php';
@@ -73,6 +78,10 @@ function wac_import_page( $entry, $data ) {
 		$page = get_page_by_path( 'home' === $entry['slug'] ? 'home' : $entry['path'] );
 	}
 	if ( $page ) {
+		// A new WordPress install ships with a draft Privacy Policy page using the same address.
+		if ( 'publish' !== $page->post_status ) {
+			wp_publish_post( $page->ID );
+		}
 		return $page->ID;
 	}
 
@@ -202,6 +211,88 @@ function wac_run_import( $overwrite = false ) {
 		}
 	}
 
+	wac_import_menus( $ids, $log );
+
 	update_option( 'wac_import_done', 1 );
 	return $log;
+}
+
+/** Create a menu with these pages, or return the one made by an earlier run untouched. */
+function wac_import_menu( $name, $items ) {
+	$menu = wp_get_nav_menu_object( $name );
+	if ( $menu ) {
+		return (int) $menu->term_id;
+	}
+	$menu_id = wp_create_nav_menu( $name );
+	if ( is_wp_error( $menu_id ) ) {
+		return 0;
+	}
+
+	$position = 0;
+	$add      = function ( $item, $parent ) use ( $menu_id, &$position ) {
+		list( $page_id, $label ) = $item;
+		return wp_update_nav_menu_item( $menu_id, 0, array(
+			'menu-item-type'      => 'post_type',
+			'menu-item-object'    => 'page',
+			'menu-item-object-id' => $page_id,
+			'menu-item-title'     => wp_slash( $label ),
+			'menu-item-parent-id' => $parent,
+			'menu-item-position'  => ++$position,
+			'menu-item-status'    => 'publish',
+		) );
+	};
+
+	foreach ( $items as $item ) {
+		$item_id = $add( $item, 0 );
+		foreach ( isset( $item[2] ) && ! is_wp_error( $item_id ) ? $item[2] : array() as $child ) {
+			$add( $child, $item_id );
+		}
+	}
+	return (int) $menu_id;
+}
+
+/** Build the header and footer menus. A location that already has a menu is left alone. */
+function wac_import_menus( $ids, &$log ) {
+	$item = function ( $page_id, $label = '' ) {
+		return array( $page_id, $label ? $label : wac_short_title( $page_id ) );
+	};
+
+	$menus = array();
+	$hubs  = array(
+		'primary_left'  => 'medical-services-nelson-pendle',
+		'primary_right' => 'wellbeing-services-nelson-pendle',
+	);
+	foreach ( $hubs as $location => $slug ) {
+		$top                = $item( $ids[ $slug ] );
+		$top[2]             = array_map( function ( $page ) use ( $item ) {
+			return $item( $page->ID );
+		}, wac_services( $ids[ $slug ] ) );
+		$menus[ $location ] = array( 'Header: ' . $top[1], array( $top ) );
+	}
+
+	$menus['footer_quick'] = array(
+		'Footer: Quicklinks',
+		array(
+			$item( $ids['home'], 'Home' ),
+			$item( $ids['medical-services-nelson-pendle'] ),
+			$item( $ids['wellbeing-services-nelson-pendle'] ),
+			$item( $ids['about-wellness-clinic-nelson-pendle'], 'About' ),
+			$item( $ids['contact'], 'Contact' ),
+		),
+	);
+
+	$policies = array();
+	foreach ( array( 'terms-and-conditions', 'refund-policy', 'privacy-policy', 'disclaimer', 'cookies-policy' ) as $slug ) {
+		$policies[] = $item( $ids[ $slug ], get_the_title( $ids[ $slug ] ) );
+	}
+	$menus['footer_policy'] = array( 'Footer: Our Policies', $policies );
+
+	$locations = (array) get_theme_mod( 'nav_menu_locations', array() );
+	foreach ( $menus as $location => $menu ) {
+		if ( empty( $locations[ $location ] ) || ! wp_get_nav_menu_object( $locations[ $location ] ) ) {
+			$locations[ $location ] = wac_import_menu( $menu[0], $menu[1] );
+			$log[]                  = 'Menu set up: ' . $menu[0];
+		}
+	}
+	set_theme_mod( 'nav_menu_locations', $locations );
 }

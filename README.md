@@ -28,8 +28,8 @@ The import adds new fields, assigns page templates, sets menu order and the fron
 
 - **Page text and images:** edit the page and use the **Page content** box.
 - **Phone, emails, hours, booking link, footer, booking banner:** **Appearance > Customize > Clinic details**.
-- **New service:** add a page under Medical or Wellbeing Services and pick the **Service** template. It appears in the menu, footer and category page.
-- **Menus:** built automatically. Assign a menu to a theme location only if you want to override it.
+- **New service:** add a page under Medical or Wellbeing Services and pick the **Service** template. It appears on the category page and in the footer service list. Add it to the header menu yourself.
+- **Menus:** the import creates the header, Quicklinks and Policies menus under **Appearance > Menus**.
 
 ## Plugins
 
