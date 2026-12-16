@@ -1,0 +1,8 @@
+.wac-field { margin-bottom: 22px; }
+.wac-row { border: 1px solid #dcdcde; padding: 12px; margin-bottom: 10px; background: #f6f7f7; }
+.wac-row label { display: block; margin: 6px 0 2px; }
+.wac-row input[type="text"], .wac-row textarea { width: 100%; }
+.wac-image { display: inline-flex; align-items: center; gap: 8px; margin: 0 20px 8px 0; }
+.wac-image img { width: 60px; height: 60px; object-fit: cover; }
+.wac-image img[hidden] { display: none; }
+.wac-pages { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px; }

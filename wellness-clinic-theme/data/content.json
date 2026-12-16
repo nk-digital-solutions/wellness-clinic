@@ -1,0 +1,1159 @@
+{
+ "contact": {
+  "id": 369,
+  "slug": "contact",
+  "path": "contact",
+  "title": "Contact",
+  "fields": {
+   "heading": "Get In Touch",
+   "form_shortcode": "[forminator_form id=\"373\"]",
+   "intro": "Our premises are a renovated NHS practice and want to provide you with a tailored approach to your wellness needs from the moment you walk in the door we want you to feel relaxed and comfortable and confident that we can offer you a treatment to help with your needs."
+  },
+  "template": "templates/template-contact.php"
+ },
+ "about-wellness-clinic-nelson-pendle": {
+  "id": 354,
+  "slug": "about-wellness-clinic-nelson-pendle",
+  "path": "about-wellness-clinic-nelson-pendle",
+  "title": "About Wellness at the Clinic Nelson & Pendle",
+  "fields": {
+   "mission_heading": "Our Mission at Wellness at the Clinic",
+   "mission_text": "<p>At Wellness at the Clinic Nelson & Pendle, we believe that true health goes beyond treating symptoms. Our clinic was founded by a team of doctors and pharmacists who share the same philosophy — that wellness requires a multi-disciplinary approach to optimise health and wellbeing.",
+   "mission_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/08/Untitled-design-2.png",
+   "about_heading": "About Wellness at the Clinic Nelson & Pendle",
+   "about_text": "<p>Founded by experienced healthcare professionals, we combine modern medical knowledge with holistic wellness therapies. We recognise that no two patients are alike, which is why we tailor every treatment plan to meet the unique needs of each individual. Whether you’re looking for routine medical services, wellbeing therapies, or a complete care package, our team is here to support you every step of the way.</p>\n<p>As a local wellness clinic in Nelson & Pendle, we’re proud to be part of the community. Many of our patients come to us not only for our expertise, but also because of the warm and welcoming atmosphere we provide. By blending medical care with wellbeing treatments such as massage, facials, and holistic therapies, we offer comprehensive care for both body and mind.</p>\n<p>When you choose Wellness at the Clinic, you’re choosing a team dedicated to improving health outcomes, enhancing wellbeing, and making sure you always feel at home in our care.</p>\n<p>Book an appointment today and discover how our Nelson & Pendle wellness clinic can support your journey to better health.",
+   "visit_heading": "The Clinic",
+   "visit_text": "<p>Our brand new clinic is located in Lancashire, positioned between Nelson, Barrowford and Colne with nearby motorway access.</p>\n<p>Our modern premises have been redesigned to provide you with a tailored approach to your wellness needs from the moment you walk in the door. We want you to feel relaxed and comfortable and confident that we can offer you a treatment to help with your needs.</p>"
+  },
+  "template": "templates/template-about.php"
+ },
+ "cookies-policy": {
+  "id": 297,
+  "slug": "cookies-policy",
+  "path": "cookies-policy",
+  "title": "Cookies Policy",
+  "fields": {
+   "body": "<h6><strong>BY CONTINUING TO USE OUR SITE AND SERVICES, YOU ARE AGREEING TO THE USE OF COOKIES AND SIMILAR TECHNOLOGIES FOR THE PURPOSES WE DESCRIBE IN THIS COOKIES POLICY. IF YOU DO NOT ACCEPT THE USE OF COOKIES AND SIMILAR TECHNOLOGIES, DO NOT USE THIS SITE.</strong></h6>\n<p><strong>Cookies                                                                                                                                            </strong></p>\n<p>A cookie is a small text file that a website saves on your computer or mobile device when you visit the site. In general, cookies have two main purposes: to improve your browsing experience by remembering your actions and preferences and to help us analyze our website traffic.</p>\n<p><strong>What to do with Cookies?</strong></p>\n<p>We use cookies to help us analyze traffic to the Website, to help us improve website performance and usability, and to make the Website more secure. Third-party cookies help us use Google Analytics to count, track, and analyze visits to the Website. This helps us understand how people are using our websites and where we need to make improvements. These third-party cookies do not specifically identify you.</p>\n<p><strong>Types & Category of Cookies used</strong></p>\n<p>List the category of cookies used in <strong>www.wellnessattheclinic.com</strong>. For example:</p>\n<p><strong>Security</strong></p>\n<p>We use cookies to enable and support our security features, and to help us detect malicious activity violations of our Terms and Conditions.</p>\n<p><strong>Performance, Analytics, Research & Advertising</strong></p>\n<p>Cookies help us learn how well our site and web products perform in different locations. We also use these to understand, improve, and research products, features, and services, including when you access this site <strong>www.wellnessattheclinic.com</strong> from other websites, applications, or devices such as your work computer or your mobile device. We also use third-party cookies to improve and personalize our marketing messages/communications with you</p>\n<p><strong>Control cookies</strong></p>\n<p>You are always free to delete cookies that are already on your computer through your browser settings, and you can set most browsers to prevent them from being added to your computer. However, this may prevent you from using certain features on the Website.</p>"
+  },
+  "template": "templates/template-legal.php"
+ },
+ "disclaimer": {
+  "id": 295,
+  "slug": "disclaimer",
+  "path": "disclaimer",
+  "title": "Disclaimer",
+  "fields": {
+   "body": "<p>This Disclaimer forms part of and must be read in conjunction with, website Terms and Conditions. We reserve the right to change this Disclaimer at any time.</p>\n<p>The information contained on this website is for general information purposes only. The information is provided by <strong>www.wellnessattheclinic.com</strong> (“<strong>WELLNESS @ THE CLINIC LTD</strong>” or “<strong>we</strong>”).</p>\n<ol>\n<li>No advice\n<ul>\n<li>This website contains general information.</li>\n<li>The information is not advice and should not be treated as such.</li>\n</ul>\n</li>\n<li>No warranties\n<ul>\n<li>The information on this Website or by our service is provided without any representations or warranties, express or implied.</li>\n<li>Without limiting the scope of this section, we do not warrant or represent that the information by us:</li>\n</ul>\n</li>\n<li>will be constantly available, or available at all; or</li>\n<li>is true, accurate, complete, current, or non-misleading.</li>\n<li>Other Conditions</li>\n</ol>\n<ul>\n<li>We do advise you to seek medical advice before commencing our online program. Our information does not replace the medical advice received.</li>\n<li>Our Services are not intended to replace the services offered to you by your medical provider. We, therefore, recommend that you keep your medical provider informed about the Services you are receiving from us. If you suspect that your child has a medical condition, please consult with a medical physician.</li>\n</ul>\n<ol>\n<li>Exclusion of liability</li>\n</ol>\n<p>You understand and agree that we (a) do not guarantee the accuracy, completeness, validity, or timeliness of information listed by us or any third parties; and (b) shall not be responsible for any materials posted by us or any third party. You shall use your judgment, caution, and common sense in evaluating any prospective methods or offers and any information provided by us or any third party.</p>\n<p>Further, we shall not be liable for direct, indirect consequential, or any other form of loss or damage that may be suffered by a user through the use of the <strong>www.wellnessattheclinic.com</strong> Website including loss of data or information or any kind of financial or physical loss or damage.</p>\n<p>We take no responsibility for any indirect damage that may result from the use of our website.</p>\n<p></p>\n<p><strong>General:</strong></p>\n<p>The website, its content, and service are provided on an “as is” and “as available” basis without any warranties of any kind, including that the website will operate error-free or that the website, its servers, its content, or its service are free of computer viruses or similar contamination or destructive features. Although we seek to maintain safe, secure, accurate, and well-functioning services, we cannot guarantee the continuous operation of or access to our services, and there may at times be inadvertent technical or factual errors or inaccuracies.</p>\n<ol>\n<li><strong>No warranties.</strong></li>\n</ol>\n<p>We specifically (but without limitation) disclaim</p>\n<ol>\n<li>Any implied warranties of merchantability, fitness for a particular purpose, quiet enjoyment, or non-infringement; and</li>\n<li>Any warranties arising out of course-of-dealing, usage, or trade. You assume all risk for any/all damages that may result from your use of or access to the services. We shall not be responsible for the loss of, damage to, or unavailability of any information you have made available through the services, and you are solely responsible for ensuring that you have backup copies of any information you have made available through the services.</li>\n</ol>\n<ol>\n<li><strong>No guarantee of accuracy.</strong></li>\n</ol>\n<p>We do not guarantee the accuracy of and disclaim all liability for, any errors or other inaccuracies in the information, content, recommendations, and materials made available through the services.</p>\n<ol>\n<li><strong>No warranties regarding third parties</strong>. We make no representations, warranties, or guarantees, express or implied, regarding any third-party service or advice provided by a third party.</li>\n</ol>\n<p>Every effort is made to keep the website up and running smoothly. However, we take no responsibility for, and will not be liable for, the website being temporarily unavailable due to technical issues beyond our control.</p>\n<p>If you require any more information or have any questions about our site’s disclaimer, please feel free to contact us by email at <strong>info@wellnessattheclinic.com</strong></p>"
+  },
+  "template": "templates/template-legal.php"
+ },
+ "privacy-policy": {
+  "id": 293,
+  "slug": "privacy-policy",
+  "path": "privacy-policy",
+  "title": "Privacy Policy",
+  "fields": {
+   "body": "<p>Our Privacy Policy forms part of and must be read in conjunction with, website Terms and Conditions. We reserve the right to change this Privacy Policy at any time.</p>\n<p>We respect the privacy of our users and every person who visits our site wellnessattheclinic.com. Here, <strong>WELLNESS @ THE CLINIC LTD</strong> (“we”, “us”, or “our”). We are committed to protecting your personal information and your right to privacy under the General Data Protection Regulations (GDPR). If you have any questions or concerns about our policy or our practices with regards to your personal information, please contact us at <strong>info@wellnessattheclinic.com.</strong></p>\n<p>When you visit our website <strong>www.wellnessattheclinic.com</strong> (“Site”) and use our services, you trust us with your personal information. We take your privacy very seriously. In this privacy notice, we describe our privacy policy. We seek to explain to you in the clearest way possible what information we collect, how we use it, and what rights you have concerning it. We hope you take some time to read through it carefully, as it is important. If there are any terms in this privacy policy that you do not agree with, please discontinue the use of our site and our services.</p>\n<h6><strong>ABOUT</strong> <strong>US</strong></h6>\n<h5>Wellness @Theclinic: A multidisciplinary wellness center, founded by a group of healthcare <strong>professionals</strong> who are passionate about a holistic approach and believe in treating the mind and body to optimize health for all our clients.</h5>\n<h5>We are located in the United Kingdom.</h5>\n<p><strong>Please read this privacy policy carefully as it will help you make informed decisions about sharing your personal information with us.  </strong></p>\n<p><strong>WHAT INFORMATION DO WE COLLECT?</strong></p>\n<p>The personal information you disclose to us</p>\n<p>We collect personal information that you voluntarily provide to us when registering with us, expressing an interest in obtaining information about us or our products and services, when participating in activities on the or otherwise contacting us.</p>\n<p>The personal information that we collect depends on the context of your interactions with us and the Site, the choices you make, and the products and features you use. The personal information we collect can include the following:</p>\n<p><strong>Name and Contact Data.</strong> We collect your first and last name, email address, and other similar contact data.</p>\n<p><strong>Information automatically collected</strong></p>\n<p>We automatically collect certain information when you visit, use, or navigate the Site. This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your IP address, browser, and device characteristics, operating system, language preferences, referring URLs, device name, country, location, information about how and when you use our Site and other technical information.  If you access our site with your mobile device, we may automatically collect device information (such as your mobile device ID, model, and manufacturer), operating system, version information, and IP address. This information is primarily needed to maintain the security and operation of our Site, and for our internal analytics and reporting purposes.</p>\n<p>Like many businesses, we also collect information through cookies and similar technologies. You can find out more about this in our <u>Cookie Policy</u>.</p>\n<p><strong>Information collected from other Sources</strong></p>\n<p>We may obtain information about you from other sources, such as public databases, joint marketing partners, social media platforms (such as Facebook), as well as from other third parties.</p>\n<p><strong>HOW DO WE USE YOUR INFORMATION?</strong></p>\n<p>We use your personal information for these purposes in reliance on our legitimate business interests (“Business Purposes”), to enter into or perform a contract with you (“Contractual”), with your consent (“Consent”), and/or for compliance with our legal obligations (“Legal Reasons”). We indicate the specific processing grounds we rely on next to each purpose listed below.</p>\n<p>We use the information we collect or receive:</p>\n<ul>\n<li><strong>To send administrative information to you</strong> related to your account, our business purposes, and/or for legal reasons. We may use your personal information to send you a product, service, new feature information, and/or information about changes to our terms, conditions, and policies.</li>\n<li><strong>To protect our Site </strong>for Business Purposes and/or Legal Reasons.  We may use your information as part of our efforts to keep our Site safe and secure (for example, for fraud monitoring and prevention).</li>\n<li><strong>To enable user-to-user communications </strong>with your consent. We may use your information to enable user-to-user communications with each user’s consent.</li>\n<li><strong>To enforce our terms, conditions, and policies</strong>for our business purposes and as legally required.</li>\n<li><strong>To respond to legal requests and prevent harm </strong>as legally required. If we receive a subpoena or other legal request, we may need to inspect the data we hold to determine how to respond.</li>\n<li><strong>For other Business Purposes</strong>. We may use your information for other Business Purposes, such as data analysis, identifying usage trends, determining the effectiveness of our promotional campaigns, and evaluating and improving our Site, products, services, marketing, and experience.</li>\n</ul>\n<p><strong>WILL YOUR INFORMATION BE SHARED WITH ANYONE?</strong></p>\n<p>We only share and disclose your information in the following situations:</p>\n<ul>\n<li><strong>Compliance with Laws</strong>. We may disclose your information where we are legally required to do so to comply with applicable law, governmental requests, a judicial proceeding, court order, or legal processes, such as in response to a court order or a subpoena (including in response to public authorities to meet national security or law enforcement requirements).</li>\n<li><strong>Vital Interests and Legal Rights</strong>. We may disclose your information where we believe it is necessary to investigate, prevent, or take action regarding potential violations of our policies, suspected fraud, situations involving potential threats to the safety of any person, and illegal activities, or as evidence in litigation in which we are involved.</li>\n<li><strong>Vendors, Consultants, and Other Third-Party Service Providers</strong>. We may share your data with third-party vendors, service providers, contractors, or agents who perform services for us or on our behalf and require access to such information to do that work.</li>\n<li><strong>Business Transfers</strong>. We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.</li>\n<li><strong>Third-Party Advertisers</strong>. We may use third-party advertising companies to serve ads when you visit the Site. These companies may use information about your visits to our Site and other websites that are contained in web cookies and other tracking technologies to provide advertisements about goods and services of interest to you.</li>\n<li>We may share your information with our affiliates, in which case we will require those affiliates to honor this privacy policy. Affiliates include our parent company and any subsidiaries, joint venture partners, or other companies that we control or that are under common control with us.</li>\n<li><strong>Business Partners. </strong>We may share your information with our business partners to offer you certain products, services, or promotions.</li>\n<li><strong>With your Consent. </strong>We may disclose your personal information for any other purpose with your consent.</li>\n<li><strong>Other Users. </strong>When you share personal information (for example, by posting comments, contributions, or other content to the Site) or otherwise interact with public areas of the Site, such personal information may be viewed by all users and may be publicly distributed outside the Site in perpetuity.</li>\n</ul>\n<p><strong>DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?</strong></p>\n<p>We may use cookies and similar tracking technologies (like web beacons and pixels) to access or store information. Specific information about how we use such technologies and how you can refuse certain cookies is set out in our <u>Cookie Policy</u>.</p>\n<p><strong>IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?</strong></p>\n<p>Information collected from you may be stored and processed globally in various countries in which our Company or agents or contractors maintain facilities, and by accessing our sites and using our services, you consent to any such transfer of information outside of your country.</p>\n<p>Such countries may have laws that are different, and potentially not as protective, as the laws of your own country. Whenever we share personal data originating in the European Economic Area we will rely on lawful measures to transfer that data, such as the Privacy Shield or the EU standard contractual clauses. If you reside in the EEA or other regions with laws governing data collection and use, please note that you are agreeing to the transfer of your personal data to the countries in which we operate. By providing your personal data, you consent to any transfer and processing in accordance with this Policy.</p>\n<p><strong>WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?</strong></p>\n<p>The Site may contain advertisements from third parties that are not affiliated with us and which may link to other websites, and online services. We cannot guarantee the safety and privacy of the data you provide to any third parties. Any data collected by third parties is not covered by this privacy policy. We are not responsible for the content or privacy and security practices and policies of any third parties, including other websites, services, or applications that may be linked to or from the Site. You should review the policies of such third parties and contact them directly to respond to your questions.</p>\n<p><strong>HOW LONG DO WE KEEP YOUR INFORMATION?</strong></p>\n<p>We will only keep your personal information for as long as it is necessary for the purposes set out in this privacy policy unless a longer retention period is required or permitted by law (such as tax, accounting, or other legal requirements).</p>\n<p>When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymize it, or, if this is not possible (for example, because your personal information has been stored in backup archives), then we will securely store your personal information and isolate it from any further processing until deletion is possible.</p>\n<p><strong>HOW DO WE KEEP YOUR INFORMATION SAFE?</strong></p>\n<p>We have implemented appropriate technical and organizational security measures designed to protect the security of any personal information we process. However, please also remember that we cannot guarantee that the internet itself is 100% secure. Although we will do our best to protect your personal information, the transmission of personal information to and from our Site is at your own risk. You should only access the services within a secure environment.</p>\n<p><strong>DO WE COLLECT INFORMATION FROM MINORS?</strong></p>\n<p>We do not knowingly solicit data from or market to children under 16 years of age.  By using the Site, you represent that you are at least 16 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the Site.  If we learn that personal information from users less than 16 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records.  If you become aware of any data we have collected from children under age 16, please contact us at <a href=\"mailto:aaron@aaronmgmusic.co.uk\"><strong>info@wellnessattheclinic.com</strong></a></p>\n<p><strong>WHAT ARE YOUR PRIVACY RIGHTS?</strong></p>\n<p><em>.</em>Account Information</p>\n<p>You may at any time review or change the information in your account or terminate your account by:</p>\n<ul>\n<li>Contacting us using the contact information provided below</li>\n</ul>\n<p>Upon your request to terminate your account, we will deactivate or delete your account and information from our active databases. However, some information may be retained in our files to prevent fraud, troubleshoot problems, assist with any investigations, enforce our Terms of Use, and/or comply with legal requirements.</p>\n<p><strong>Cookies and similar technologies</strong>: Most Web browsers are set to accept cookies by default. If you prefer, you can usually choose to set your browser to remove cookies and to reject cookies. If you choose to remove cookies or reject cookies, this could affect certain features or services of our Site.</p>\n<p><strong>1.DO WE MAKE UPDATES TO THIS POLICY?</strong></p>\n<p>We may update this privacy policy from time to time. The updated version will be indicated by an updated “Revised” date and the updated version will be effective as soon as it is accessible. If we make material changes to this privacy policy, we may notify you either by prominently posting a notice of such changes or by directly sending you a notification. We encourage you to review this privacy policy frequently to be informed of how we are protecting your information.</p>\n<p><strong>2.DATA PROTECTION OFFICER</strong></p>\n<p>We have appointed a Data Protection Officer (“DPO”) who is responsible for overseeing questions about this privacy notice. If you have any questions about this privacy notice, including any requests to exercise your legal rights, please contact Data Protection Officer, at our e-mail <strong>info@wellnessattheclinic.com</strong></p>\n<p><strong>3. HOW CAN YOU CONTACT US ABOUT THIS POLICY?</strong></p>\n<p>If you have questions or comments about this policy, email us at <strong>info@wellnessattheclinic.com</strong></p>"
+  },
+  "template": "templates/template-legal.php"
+ },
+ "refund-policy": {
+  "id": 291,
+  "slug": "refund-policy",
+  "path": "refund-policy",
+  "title": "Refund Policy",
+  "fields": {
+   "body": "<h6><strong>Refund Policy</strong></h6>\n<h6>The Refund policy forms part of and must be read in conjunction with, website Terms and Conditions. We reserve the right to change this Refund Policy at any time.</h6>\n<h6><u>REFUND POLICY</u></h6>\n<h6>Refund rule. At wellnessattheclinic.com, we offer no question asked 14 days full money-back guarantee from purchase.</h6>\n<h6>For Consulting session</h6>\n<h6><strong><u>Rescheduling of Session</u></strong></h6>\n<h6>If you wish to reschedule your session. You can reschedule the session (at least 24 hours before the session call) for 3 days from the original date of the session free of charge. A maximum of 1 reschedules per session service term.</h6>\n<h6><strong><u>Cancellation of Session</u></strong></h6>\n<h6>If the session is canceled by us due to some technical or another issue, a 100% refund will be provided.</h6>\n<h6>If the session is canceled or missed by us due to some technical or another issue, the session will be rescheduled free of charge.</h6>\n<h6>For Rescheduling/Cancellation you can contact us at our email info@wellnessattheclinic.com. Upon cancellation, the refund is applicable only at our sole discretion.</h6>\n<h6>All refunds will be an issue as per our refund policy. Please contact us via email, we will respond within 3 (Three) business days.</h6>\n<h6>Moreover, if we remove or suspend you for your breach of the website terms then you will not receive a refund for our service.</h6>\n<h6>In a determination to accomplish customer satisfaction, if there is an issue, you can contact us for a refund or any other issues through our email info@wellnessattheclinic.com. The Refund shall be made at our sole discretion.</h6>\n<h6>UNETHICAL ORDER & CANCELLATION POLICY</h6>\n<h6>In case of any order is made through unethical means; by taking advantage of a technical glitch; or by misusing/ the offer terms/guidelines/codes – the particular order/s will be canceled whatsoever and <strong>wellnessattheclinic.com </strong>will not be liable to pay any refund to you in all such cases.</h6>\n<h6><strong>METHODS OF PAYMENT AND REFUND</strong></h6>\n<h6>We will refund your amount to the original payment method, once it has been processed.</h6>\n<h6><strong>REFUND CYCLE:</strong></h6>\n<h6>The complete refund process normally takes about 5-15 working days from the date of confirmation of the refund.</h6>"
+  },
+  "template": "templates/template-legal.php"
+ },
+ "terms-and-conditions": {
+  "id": 285,
+  "slug": "terms-and-conditions",
+  "path": "terms-and-conditions",
+  "title": "Terms and Conditions",
+  "fields": {
+   "body": "<h6>OUR INTRODUCTION</h6>\n<p><strong>www.wellnessattheclinic.com (“Website”) </strong>owned by WELLNESS @ THE CLINIC LTD (“<u>we,</u>” “<u>us,</u>” or “<u>our</u>”) welcomes you.</p>\n<p>We offer you access to our services through our “Website” (defined below) subject to the following Terms of this agreement, which may be updated by us from time to time with or without notice to you.  By accessing and using this Website, you acknowledge that you have read, understood, and agree to be lawfully bound by these terms and conditions and our Privacy Policy, which are hereby incorporated by reference (collectively, this “Agreement”). In case you do not agree with any of these terms, then please do not use the Website.</p>\n<h6>DEFINITIONS</h6>\n<h6>“<strong>Agreement</strong>” refers to this Terms and Conditions and the Privacy Policy and other documents provided to you by the Website;</h6>\n<h6>“<strong>Service</strong>” or “<strong>Services</strong>” refers to any service defined below, which we may supply and which you may request via our Website;</h6>\n<h6>“<strong>User</strong>”, “<strong>You</strong>”, “<strong>your</strong>” <strong>and “Customers”</strong> refers to the person who is accessing the website and paid for the services offered on the Website.</h6>\n<h6>“<strong>We</strong>”, “<strong>us</strong>”, and  “<strong>our</strong>” are references to;</h6>\n<h6>”<strong>Website</strong>” shall mean and include “<strong>wellnessattheclinic.com</strong>, and any successor Website of the Company or any of its affiliates;</h6>\n<h6>“<strong>Content</strong>” means text, graphics, images, software, audio, video, designs, interactive features, works of authorship of any kind, and information or other materials that are posted, generated, provided, or otherwise made available through the Services;</h6>\n<h6>“<strong>User</strong> <strong>Account</strong>” shall mean an electronic account opened by the user with the Platform to avail services offered through the Website</h6>\n<p>INTERPRETATION</p>\n<h6>All references to the singular include the plural and vice versa and the word “includes” should be construed as “without limitation”. Words importing any gender shall include all the other gender Reference to any statute, ordinance, or other law includes all regulations and other instruments and all consolidations, amendments, re-enactments, or replacements for the time being in force. All headings, bold typing, and italics (if any) have been inserted for convenience of reference only and do not define limit, or affect the meaning or interpretation of the terms of this Agreement.</h6>\n<h6>COMMITMENT AND SCOPE</h6>\n<h6><strong>Scope</strong>. These Terms govern your use of the Website and the Services. Except as otherwise specified, these Terms do not apply to Third-Party Products or Services, which are governed by their terms of service.</h6>\n<h6><strong>Eligibility</strong>: Our service is not available to minors under the age of 18, if you are under the age of 18 then please take acceptance from your parents/guardians for using our website and services.</h6>\n<h6><strong>Electronic Communication: </strong>When you use this Website or send e-mails and other electronic communications from your desktop or mobile device to us, you are communicating with us electronically. By sending, you agree to receive a reply communications from us electronically in the same format and you can keep copies of these communications for your records.</h6>\n<h6><strong>OUR SERVICES</strong></h6>\n<h6>Wellness@ The clinic: A multidisciplinary wellness center, founded by a group of healthcare professionals who are passionate about a holistic approach and believe in treating the mind and body to optimize health for all our clients.</h6>\n<h6>MODIFICATIONS TO THE SERVICE</h6>\n<h6>We reserve the right, at our discretion, to change, modify, add to, or remove portions of the Terms (collectively, “<strong>Changes</strong>”), at any time. We may notify you of changes by sending an email to the address identified in your Account or by posting a revised version of the Terms incorporating the Changes to our Website. Your continued use of the Site following the posting of changes will mean that you accept and agree to the Changes.</h6>\n<h6><a></a>ACCOUNT</h6>\n<h6>If you access this Website anonymously, you will not be required to create a user name. But, to access certain Resources, you may be required to provide specific information and to create a user ID and password to establish an account.</h6>\n<h6>You accept that the details you provide about establishing an account are correct and that you will keep your details up-to-date. You are responsible for the security of all of your user names, passwords, and registration information (such as unique account identifiers or historical billing information), and you are solely responsible for any use (authorized or not) of your accounts. You agree to notify us immediately about any unauthorized activity regarding any of your accounts or other breaches of security. We may at our discretion suspend or terminate any of your user names and passwords at any time with or without notice.</h6>\n<h6><a></a>ACCOUNT</h6>\n<h6>If you access this Website anonymously, you will not be required to create a user name. But, to access certain Resources, you may be required to provide specific information and to create a user ID and password to establish an account.</h6>\n<h6>You accept that the details you provide about establishing an account are correct and that you will keep your details up-to-date. You are responsible for the security of all of your user names, passwords, and registration information (such as unique account identifiers or historical billing information), and you are solely responsible for any use (authorized or not) of your accounts. You agree to notify us immediately about any unauthorized activity regarding any of your accounts or other breaches of security. We may at our discretion suspend or terminate any of your user names and passwords at any time with or without notice.</h6>\n<h6><a></a>USER SUBMISSION <strong>Content Responsibility.</strong></h6>\n<h6>The website permits you to post comments, feedback, etc. (“content”) but you are solely responsible for the content posted by you. You represent that you have required permission to use the content.</h6>\n<h6>Please do not use content that:</h6>\n<h6>Contains ill-mannered, profane, abusive, racist or hateful language or expressions, text, photographs or illustrations that are pornographic or in poor taste, inflammatory attacks of a personal, racial or religious nature</h6>\n<h6>Is defamatory, threatening, disparaging, grossly inflammatory, false, misleading, fraudulent, inaccurate, unfair, contains gross exaggeration or unsubstantiated claims.</h6>\n<h6>Violates the privacy rights of any third party, is unreasonably harmful or offensive to any individual or community;</h6>\n<h6>Discriminates on the grounds of race, religion, national origin, gender, age, marital status, sexual orientation or disability, or refers to such matters in any manner prohibited by law;</h6>\n<h6>Violates or inappropriately encourages the violation of any municipal, state, federal, or international law, rule, regulation, or ordinance;</h6>\n<h6>Uses or attempts to use another’s account, password, service, or system transmits except as expressly permitted by the Terms of use uploads or viruses or other harmful, disruptive, or destructive files;</h6>\n<h6>Sends repeated messages related to another user and/or makes derogatory or offensive comments about another individual or repeats prior posting of the same message under multiple emails or subjects.</h6>\n<h6>Any such submitted content will be refused by us. If repeated violations occur, we reserve the right to cancel user access to the website.</h6>\n<h6><strong>APPOINTMENT BOOKING</strong></h6>\n<h6>The website provides a consulting form for taking online consultation offered on the website and for making appointment requests.</h6>\n<h6>On booking a consultation your invoice will be verified and an appointment will be scheduled. You may choose to have consultations over video calls, phone calls, emails, or texts.</h6>\n<h6><strong>PAYMENT</strong></h6>\n<h6>All the payments on the website shall be governed by our terms and conditions.</h6>\n<h6>Payment mode shall be:</h6>\n<h6>Online: Credit Cards</h6>\n<h6>PayPal</h6>\n<h6><a></a>You must notify us instantly if any particulars are inappropriate. If your payment has not been accepted you will be informed of this in writing along with the reasons.</h6>\n<h6><a></a>When you purchase from our website, you expressly authorize us (or our third-party payment processor) to charge you.</h6>\n<h6><a></a>We may ask you to supply additional information relevant to your Transaction, including your credit card number (or other payment information), the expiration date of your credit card, and your email and postal addresses for billing and notification (such information, “Payment Information”).</h6>\n<h6><a></a>You represent and warrant that you have the legal right to use all payment method(s) represented by any such Payment Information.</h6>\n<h6><a></a>When you initiate a Transaction, you authorize us to provide your Payment Information to third parties so we can complete your Transaction and charge your payment method for the type of Transaction you have selected (plus any applicable taxes and other charges).</h6>\n<h6><a></a>You may need to provide additional information to verify your identity before completing your Transaction (such information is included within the definition of Payment Information).</h6>\n<h6>The refund shall be allowed as per our refund policy.</h6>\n<h6>We are happy to support you if there is any issue you can contact our back-office team for any inquiry or problem.</h6>\n<h6>We take customer feedback very seriously and use it to constantly improve our products and quality of service.</h6>\n<h6><strong>LIMITED GUARANTEE</strong></h6>\n<h6>By availing of our services:</h6>\n<h6>We provide an opportunity for you to avail of the offered Services from our Website;</h6>\n<h6>We do not provide any warranty or guarantee that the Courses and/or Service descriptions are accurate, complete, reliable, current, or error-free. If a Services offered by the Website is not as described, your sole remedy is to intimate us about Services for taking further action.</h6>\n<h6>GEOGRAPHIC RESTRICTION</h6>\n<h6>We reserve the right, but not the obligation, to limit the usage or supply of any service or course to any person, geographic region, or jurisdiction. We may use this right as per necessity. We reserve the right to suspend any Service at any time. Any offer to provide any Service made on our Website is invalid where banned</h6>\n<h6>GENERAL CONDITIONS</h6>\n<h6>We do not guarantee the accuracy, completeness, validity, or timeliness of the information listed by us.</h6>\n<h6>We make material changes to these terms and conditions from time to time, we may notify you either by prominently posting a notice of such changes or via email communication.</h6>\n<h6>The website is licensed to you on a limited, non-exclusive, non-transferrable, non-sublicensable basis, solely to be used in connection with the Service for your private, personal, non-commercial use, subject to all the terms and conditions of this Agreement as they apply to the Service.</h6>\n<h6>RELEASE</h6>\n<h6>You release us and our successors from all losses, damages, rights, demands, and actions of any kind, including personal injuries, death, and property damage, that are directly or indirectly related to or arising from your use of the Services (collectively, “Claims”).</h6>\n<h6>CONFIDENTIALITY</h6>\n<h6>Any materials provided by the Client/Customer in the course of using our service shall be kept confidential by us as against third parties, unless the disclosure is required under the process of law or unless the disclosure is to our’s financial auditors or governing regulatory bodies. Disclosing or using this information for any purpose beyond the scope of this Agreement.</h6>\n<h6>YOUR COMMITMENT AND RESPONSIBILITIES</h6>\n<h6>You shall use the website Service for a lawful purpose and comply with all the applicable laws;</h6>\n<h6>You shall not upload, any content that:</h6>\n<h6>Defamatory, infringes any trademark, copyright, or any proprietary rights of any person or affects anyone’s privacy, contains violence or hate speech, including any sensitive information about any person.</h6>\n<h6>You shall not use or access the Website for collecting any market research for some competing business;</h6>\n<h6>You will not use any device, scraper, or any automated thing to access our Website for any means without taking permission.</h6>\n<h6>You will inform us about anything that is inappropriate or  you can inform us if you find something illegal;</h6>\n<h6>You will not interfere with or try to interrupt the proper operation of the Website through the use of any virus, device, transmission mechanism, software, or routine, or access or try to gain access to any data, files, or passwords connected to the Website through hacking, password or data mining, or any other means;</h6>\n<h6>You will let us know about the unsuitable content of which you become aware.  If you discover something that infringes any law, please let us know, and we’ll review it.</h6>\n<h6>We reserve the right, in our sole and absolute discretion, to deny you access to the Website or any service, or any portion of the Website or service, without notice, and to remove any content.</h6>\n<h6>USAGE OF THIRD PARTY CONTENT</h6>\n<h6>At Wellnessattheclinic.com, we have not reviewed, and cannot review, all of the material, including computer software, posted to the Website, and cannot, therefore, be responsible for that material’s content, use or effects. By operating the Website, we do not represent or imply that it endorses the material there posted, or that it believes such material to be accurate, useful, or non-harmful. The Website may contain content that is offensive, indecent, or otherwise objectionable, as well as content containing technical inaccuracies, typographical mistakes, and other errors. The Website may also contain material that violates the privacy or publicity rights or infringes the intellectual property and other proprietary rights, of third parties, or the downloading, copying, or use of which is subject to additional terms and conditions, stated or unstated. We disclaim any responsibility for any harm and/or damages resulting from the use or downloading of postings of other parties on the website.</h6>\n<h6>EXCLUSION OF LIABILITY</h6>\n<h6>You understand and agree that we (A) do not guarantee the accuracy, completeness, validity, or timeliness of information listed by us or any third parties; and (B) shall not be responsible for any materials posted by us or any third party. You shall use your judgment, caution, and common sense in evaluating any prospective methods or offers and any information provided by us or any third party.</h6>\n<h6>Further, we shall not be liable for direct, indirect consequential, or any other form of loss or damage that may be suffered by a user through the use of the <strong>www.Wellnessattheclinic.com</strong> Website including loss of data or information or any kind of financial or physical loss or damage</h6>\n<h6>In no event shall <strong>WELLNESS @ THE CLINIC LTD</strong>, be accountable for any indirect, incidental, special, eventful, or exemplary costs, including without limitation, loss of proceeds, figures, usage, goodwill, or other intangible losses, consequential from (i) your use or access of or failure to access or use the Service; (ii) any conduct or content of any third party on the Service; and(iii) unlawful access, use or alteration of your transmissions or content, whether or not based on guarantee, agreement, domestic wrong (including carelessness) or any other lawful concept, whether or not we’ve been aware of the possibility of such damage.</h6>\n<h6>NO RESPONSIBILITY</h6>\n<h6>We are not responsible to you for:</h6>\n<h6>Any losses you suffer because the information you put into our website is inaccurate or incomplete; or</h6>\n<h6>Any losses you suffer because you cannot use our website at any time; or</h6>\n<h6>Any errors in or omissions from our website; or</h6>\n<h6>Any losses you may suffer by relying on any commentary, postings, or reviews (of our services or that of our partners) on our website; or</h6>\n<h6>Any unauthorized access or loss of personal information that is beyond our control.</h6>\n<h6>SPAM POLICY</h6>\n<h6>You are strictly prohibited from using the Website or any of our’s Services for illegal spam activities (including gathering email addresses and personal information from others or sending any mass commercial emails), other than for the intended purposes of this website.</h6>\n<h6>THIRD-PARTY LINKS</h6>\n<h6>We may comprise links to external or third-party Websites (“<u>External Sites</u>”).  These links are provided exclusively as ease to you and not as an authorization by us of the content on such External Sites.  The content of such External Sites is created and used by others.  You can communicate with the site administrator for those External Sites.  We are not accountable for the content provided in the link of any External Sites and do not provide any representations about the content or correctness of the information on such External Sites.  You should take safety measures when you are downloading files from all these Websites to safeguards your computer from viruses and other critical programs.  If you agree to access linked External Sites, you do so at your own risk.</h6>\n<h6>PERSONAL INFORMATION AND PRIVACY POLICY</h6>\n<h6>By accessing or using the Website, you approve us to use, store, or otherwise process your personal information as per our Privacy Policy.</h6>\n<h6>ERRORS, INACCURACIES, AND OMISSIONS</h6>\n<h6>Every effort has been taken to ensure that the information offered on our Website is accurate and error-free. We apologize for any errors or omissions that may have occurred. We cannot give you any warranty that usage of the Website will be error-free or fit for purpose, timely, that defects will be amended, or that the site or the server that makes it available are free of viruses or bugs or signifies the full functionality, accuracy, reliability of the Website and no warranty shall be provided by us for its suitability for any purpose.</h6>\n<h6>DISCLAIMER OF WARRANTIES; LIMITATION OF LIABILITY</h6>\n<h6>Our website and the service are provided on an “as is” and “as available” basis without any warranties of any kind, including that the website will operate error-free or that the website, its servers, or its content or service are free of computer viruses or similar contamination or destructive features.</h6>\n<h6>We disclaim all licenses or warranties, including, but not limited to, licenses or warranties of title, merchantability, non-violation of third parties rights, and fitness for a particular purpose and any warranties arising from a matter of dealing, course of performance, or usage of trade. In relation with any warranty, contract, or common law tort claims:</h6>\n<h6>We shall not be liable for any unintended, incidental, or substantial damages, lost profits, or damages resulting from lost data or business stoppage resulting from the use or inability to access and use the website or the content, even if we have been recommended of the possibility of such damages.</h6>\n<h6>The website may comprise technical incorrectness or typographical errors or omissions. Unless required by applicable laws, we are not accountable for any such typographical, technical, or pricing errors recorded on the website.  The website may contain information on certain services, not all of which are available in every location.  A reference to a service on the websites does not suggest that such service is or will be accessible in your location.  We reserve the right to do changes, corrections, and/or improvements to the website at any time without notice.</h6>\n<h6>No advice</h6>\n<h6>The information is not advice and should not be treated as such.</h6>\n<h6>This website contains general information.</h6>\n<h6>No warranties</h6>\n<h6>The information on this Website is provided without any representations or warranties, express or implied.</h6>\n<h6>Without limiting the scope of this section, we do not warrant or represent that the information on this website:</h6>\n<h6>will be constantly available, or available at all; or is true, accurate, complete, current, or non-misleading.</h6>\n<h6>COPYRIGHT AND TRADEMARK</h6>\n<h6>We have provided certain materials such as graphics, logo, photo, designs audio recording, text, software, etc. (collectively referred to as “Content”). The Content may be possessed by us or third parties.   Unauthorized use of the Content may infringe copyright, trademark, and other laws.  You have no rights in or to the Content, and you will not take the Content except as allowed under this Agreement.  No other use is allowed without prior written consent from us.  You must recollect all copyright and other proprietary notices contained in the original Content on any copy you make of the Content.  You shall not modify or transfer any copyrighted content in any way for any public or commercial purpose.</h6>\n<h6>If you violate any provision of this Agreement, your rights to access or use the website shall be terminated and you must with immediate effect destroy the copies you have created from the content.</h6>\n<h6>Our trademarks, service marks, and logos used and displayed on the Website are registered and unregistered trademarks or service marks of us.  Other company, product, and service names located on the Website may be trademarks or service marks owned by others (the “Third-Party Trademarks,” and, collectively with us, the “Trademarks”).  Nothing on the Website should be construed as granting, by implication, estoppel, or otherwise, any license or right to use the Trademarks, without our prior written permission specific for each such use.</h6>\n<h6>INDEMNIFICATION</h6>\n<h6>You agree to secure, indemnify, and hold us and our officers, directors, employees, successors, licensees, and allocates harmless from and against any dues, actions, or demands, including, without restriction, judicious legal and accounting fees, arising or consequential from your breach of this Agreement or your misappropriation of the Content or the Website.  We shall provide you notice of such a claim, suit, or proceeding at your expense.  We reserve the right, at your expense, to undertake the exclusive defense and control of any case that is subject to indemnification under this section.  In such case, you agree to cooperate with any reasonable requests assisting our defense of such matter.</h6>\n<h6>MISCELLANEOUS</h6>\n<h6><strong>SEVERABILITY</strong></h6>\n<h6>If any provision of these Terms is found to be unenforceable or unacceptable, that provision will be limited or eliminated to the minimum extent necessary so that the Terms will otherwise remain in full force and effect and enforceable.</h6>\n<h6><strong>TERMINATION</strong></h6>\n<h6><strong>Term</strong>. The Services will be provided to you can be canceled or terminated by us. We may terminate these Services at any time, with or without cause, upon written notice. We will have no liability to you or any third party because of such termination.</h6>\n<h6><strong>Effect of Termination</strong>. Upon termination of these Terms for any reason, or cancellation or expiration of your Services:</h6>\n<h6>(a) We will cease providing the Services;</h6>\n<h6>(b) you will not be entitled to any refunds or usage fees, or any other fees, pro-rata or otherwise;</h6>\n<h6>(c) any fees you owe to us will immediately become due and payable in full, and</h6>\n<h6>(d) we may delete your archived data within 30 days. All sections of the Terms that expressly provide for survival, or by their nature should survive, will survive termination of the Terms, including, without limitation, indemnification, warranty disclaimers, and limitations of liability.</h6>\n<h6><strong>ENTIRE AGREEMENT</strong></h6>\n<h6>This Agreement constitutes the entire agreement between the parties hereto concerning the subject matter contained in this Agreement.</h6>\n<h6><strong>GOVERNING LAW AND JUDICIAL RECOURSE</strong></h6>\n<h6>The terms herein will be governed by and construed under the law of England and Wales without giving effect to any principles of conflicts of law. The English Courts shall have exclusive jurisdiction over any dispute arising from the use of the Website.</h6>\n<h6><strong>FORCE MAJEURE</strong></h6>\n<h6>We will have no liability to you, your users, or any third party for any failure us to perform its obligations under these Terms if such non-performance arises as a result of the occurrence of an event beyond the reasonable control of us, including, without limitation, an act of war or terrorism, natural disaster, failure of electricity supply, riot, civil disorder, or civil commotion or other force majeure event.</h6>\n<h6><strong>ASSIGNMENT</strong></h6>\n<h6>The Company shall have the right to assign/transfer this agreement to any third party including its holding company, subsidiaries, affiliates, associates, and group companies, without any consent of the User.</h6>\n<h6><strong>CONTACT INFORMATION</strong></h6>\n<h6>If you have any questions about these Terms, please contact us at <strong>info@wellnessattheclinic.com.</strong></h6>"
+  },
+  "template": "templates/template-legal.php"
+ },
+ "wellness-course-of-treatments-nelson-pendle": {
+  "id": 282,
+  "slug": "wellness-course-of-treatments-nelson-pendle",
+  "path": "wellbeing-services-nelson-pendle/wellness-course-of-treatments-nelson-pendle",
+  "title": "Wellness Course of Treatments Nelson & Pendle",
+  "fields": {
+   "hero_title": "Wellness Course Of Treatments",
+   "hero_subtitle": "Experience a personalised course of wellness treatments with skilled therapists, designed to relieve tension, support muscle recovery, and promote overall wellbeing through techniques tailored to your unique needs and goals.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-15.png",
+   "banner": "BOOK YOUR TREATMENT TODAY!",
+   "body": "<h3>Wellness Course Of Treatments in Nelson & Pendle</h3>\n<p>Our Wellness Course of Treatments in Nelson & Pendle offers a structured, personalised approach to enhancing your overall wellbeing. Each course is carefully designed to help you recover, relieve tension, and boost both physical and mental vitality. Whether you choose a tailored series of deep tissue or sports massages, or prefer rejuvenating wet cupping sessions, our experienced therapists ensure every treatment supports your long-term health goals. At <a href=\"https://www.wellnessattheclinic.com/wellbeing-services/\">Wellness @ The Clinic</a>, we focus on your comfort, care, and progress — helping you feel balanced, revitalised, and truly well.</p>\n<h3>Benefits of Our Wellness Course of Treatments in Nelson & Pendle</h3>\n<ul>\n<li><strong>Comprehensive, Expert Care</strong><br />Our team provides a wellness course of treatments in Nelson & Pendle that’s tailored to your individual goals and comfort. Each session is designed to deliver safe, effective care that supports long-term wellbeing and balance.</li>\n<li><strong>Tailored Treatment Plans</strong><br />We design courses to suit your individual needs and lifestyle, helping you relieve tension, improve mobility, and support overall health consistently over time.</li>\n<li><strong>Practical Guidance & Education</strong><br />Patients receive clear advice on self-care, posture, stretching, and recovery techniques, empowering you to maintain the benefits of your treatments at home.</li>\n<li><strong>Early Detection & Prevention</strong><br />Regular sessions help identify areas of muscular tension, imbalance, or discomfort early, allowing for proactive management and prevention of long-term issues.</li>\n<li><strong>Supportive, Compassionate Approach</strong><br />We prioritise your comfort and understanding, taking the time to address questions, provide reassurance, and encourage progress throughout your treatment course.</li>\n<li><strong>Improved Quality of Life</strong><br />By reducing pain, tension, and stress, our treatments enhance energy, mood, and overall wellbeing, helping you maintain an active and balanced lifestyle.</li>\n<li><strong>Continuity of Care</strong><br />Scheduled courses ensure consistent progress, allowing your therapy to evolve with your needs and deliver lasting health benefits.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What is included in a wellness course of treatments?",
+     "a": "A wellness course includes a series of massage or cupping sessions designed to address your specific needs, whether it’s reducing tension, improving mobility, or supporting overall wellbeing."
+    },
+    {
+     "q": "How many sessions are recommended?",
+     "a": "<p>The number of sessions depends on your goals and individual needs. Courses are typically offered in packages of 3, 4, 6, or 8 sessions to provide consistent benefits and lasting results.</p>"
+    },
+    {
+     "q": "Can I combine different types of treatments in a course?",
+     "a": "<p>Yes. Depending on your goals, you can mix treatments such as deep tissue, sports massage, or wet cupping, allowing a tailored approach to your wellbeing.</p>"
+    },
+    {
+     "q": "How often should I attend sessions?",
+     "a": "We usually recommend sessions spaced weekly or biweekly, but this can be adjusted based on your personal schedule, recovery needs, and treatment goals."
+    },
+    {
+     "q": "What should I expect during and after each session?",
+     "a": "Each session is guided by a skilled therapist. You may experience improved relaxation, reduced tension, and enhanced mobility immediately afterward, with cumulative benefits over the course of your treatment package."
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/WCT.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/WCT2.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "pendle-therapy-services-nelson": {
+  "id": 278,
+  "slug": "pendle-therapy-services-nelson",
+  "path": "wellbeing-services-nelson-pendle/pendle-therapy-services-nelson",
+  "title": "Pendle Therapy Services Nelson",
+  "fields": {
+   "hero_title": "Pendle Therapy Services",
+   "hero_subtitle": "Enjoy a tailored sports massage session with expert therapists, designed to enhance muscle recovery, reduce tension, and support overall physical wellbeing through techniques customised to your individual needs.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-14.png",
+   "banner": "BOOK YOUR TREATMENT TODAY!",
+   "body": "<h3>Pendle Therapy Services</h3>\n<p>Our Pendle Therapy Services Nelson include specialised sports massage treatments designed to support athletes and active individuals in optimising performance, preventing injury, and enhancing recovery. Whether you need a targeted session to relieve tension, a longer treatment for deeper muscle work, or a customised plan to support training goals, our experienced therapists tailor every session to your specific needs. At Wellness @ The Clinic, we combine professional expertise with a compassionate approach, ensuring each treatment promotes both physical wellbeing and overall comfort. To explore more wellbeing options, visit our <a href=\"https://www.wellnessattheclinic.com/wellbeing-services-nelson-pendle/\">Wellbeing Services in Nelson & Pendle</a> page. We are committed to helping you recover, maintain peak performance, and achieve long-term health benefits.</p>\n<h3>Pendle Therapy Services Benefits</h3>\n<ul>\n<li><strong>Comprehensive, Expert Care</strong><br />Our sports massage sessions, part of our Pendle Therapy Services in Nelson, are delivered by experienced therapists who provide personalised guidance, ensuring treatments are safe, effective, and tailored to your specific needs.</li>\n<li><strong>Tailored Treatment Plans</strong><br />Each session is designed to address your unique muscle tension, recovery goals, and performance requirements, helping you stay active, prevent injury, and enhance overall wellbeing.</li>\n<li><strong>Practical Guidance & Education</strong><br />We offer actionable advice on stretching, recovery techniques, and self-care strategies, empowering you to maintain optimal muscle health between sessions.</li>\n<li><strong>Enhanced Recovery & Performance</strong><br />Our therapies help reduce muscle soreness, improve flexibility, and support faster recovery, allowing you to train, compete, and perform at your best.</li>\n<li><strong>Supportive, Compassionate Approach</strong><br />We prioritise your comfort and understanding, taking the time to answer questions, address concerns, and provide encouragement throughout your therapy journey.</li>\n<li><strong>Long-Term Physical Wellbeing</strong><br />Regular treatments help maintain muscle balance, prevent recurring injuries, and promote long-term physical health, supporting an active lifestyle and overall quality of life.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What can I expect during a sports massage session?",
+     "a": "Each session is personalised to your needs, focusing on muscle tension, flexibility, and recovery. Your therapist will assess your condition and apply techniques designed to improve performance and reduce soreness."
+    },
+    {
+     "q": "How often should I have a sports massage?",
+     "a": "Frequency depends on your activity level and goals. Athletes may benefit from weekly sessions, while casual exercisers might choose monthly treatments to maintain muscle health and prevent injury."
+    },
+    {
+     "q": "Is sports massage suitable for everyone?",
+     "a": "<p>Yes. Our treatments are safe for all ages and fitness levels. Techniques can be adjusted to suit individual health conditions, injuries, or sensitivities.</p>"
+    },
+    {
+     "q": "Can sports massage help with injury prevention?",
+     "a": "Absolutely. Regular sessions improve circulation, flexibility, and muscle balance, helping to reduce the risk of injuries during training or daily activities."
+    },
+    {
+     "q": "How should I prepare for a session?",
+     "a": "Wear comfortable clothing and arrive hydrated. Avoid heavy meals immediately before treatment. Your therapist may also provide pre- and post-session guidance to maximise results."
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/PMT1.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/PMT2.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "facials-nelson-pendle": {
+  "id": 277,
+  "slug": "facials-nelson-pendle",
+  "path": "wellbeing-services-nelson-pendle/facials-nelson-pendle",
+  "title": "Facials Nelson & Pendle",
+  "fields": {
+   "hero_title": "Facials",
+   "hero_subtitle": "Experience a customised facial session with expert guidance, designed to nourish your skin, promote relaxation, and enhance your overall wellbeing, using techniques tailored to your individual skin needs.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-11.png",
+   "banner": "BOOK YOUR FACIAL TODAY!",
+   "body": "<h3>Professional Facials in Nelson & Pendle</h3>\n<p>Our Facials Nelson & Pendle treatments are designed to cater to a variety of skin needs, helping you achieve healthy, radiant skin in a relaxing and professional environment. Whether you’re looking for deep hydration, targeted skincare solutions, or a rejuvenating experience, our expert therapists provide personalised care to ensure the best results.</p>\n<p>At <a href=\"https://www.wellnessattheclinic.com/wellbeing-services/\">Wellness @ The Clinic</a>, we combine professional expertise with a compassionate approach, making every visit a comfortable and rewarding experience. We are committed to supporting your skin health and overall wellbeing, and we take the time to answer questions and offer guidance tailored to your individual needs.</p>\n<h3>Benefits of Our Facials in Nelson & Pendle</h3>\n<ul>\n<li><strong>Comprehensive, Expert Care</strong><br />At Wellness @ The Clinic, our facials in Nelson & Pendle are carried out by experienced skincare professionals who provide personalised advice and treatments to enhance your skin’s health and natural glow.</li>\n<li><strong>Tailored Skincare Plans</strong><br />We design treatments to suit your unique skin type, concerns, and lifestyle, helping you achieve optimal results and maintain long-term skin health.</li>\n<li><strong>Practical Guidance & Education</strong><br />Clients receive clear, actionable advice on skincare routines, product use, and lifestyle adjustments, empowering you to make informed decisions for your skin.</li>\n<li><strong>Early Detection & Prevention</strong><br />Our treatments include skin assessments that can identify early signs of issues, allowing for proactive care to prevent future problems and support overall skin wellness.</li>\n<li><strong>Supportive, Compassionate Approach</strong><br />We prioritise your comfort and understanding, taking the time to answer questions, address concerns, and provide ongoing encouragement throughout your skincare journey.</li>\n<li><strong>Improved Skin Health & Confidence</strong><br />By optimising treatments and care, our services support better skin tone, texture, and vitality, helping you feel confident and radiant.</li>\n<li><strong>Continuity of Care</strong><br />Regular treatments and follow-ups ensure your skincare evolves with your needs, promoting consistent improvements and long-term benefits.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What types of facials do you offer?",
+     "a": "We offer a range of facials including aromatherapy, express, wellness, and Germaine de Capuccini treatments, tailored to suit different skin types and concerns."
+    },
+    {
+     "q": "How often should I have a facial?",
+     "a": "The frequency depends on your skin type and goals. Generally, a facial every 4–6 weeks helps maintain healthy, radiant skin."
+    },
+    {
+     "q": "Are your treatments suitable for sensitive skin?",
+     "a": "<p>Yes. Our skincare professionals assess your skin beforehand and customise treatments to ensure they are gentle and effective for sensitive or reactive skin.</p>"
+    },
+    {
+     "q": "Will I need to follow a home skincare routine?",
+     "a": "We provide personalised guidance on home care routines, including products and practices that complement your treatments for optimal results."
+    },
+    {
+     "q": "How long does a typical facial session last?",
+     "a": "<p>Most facial treatments last between 30–60 minutes, depending on the type and level of care required.</p>"
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/F1.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/F2.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "express-treatments-nelson-pendle": {
+  "id": 275,
+  "slug": "express-treatments-nelson-pendle",
+  "path": "wellbeing-services-nelson-pendle/express-treatments-nelson-pendle",
+  "title": "Express Treatments Nelson & Pendle",
+  "fields": {
+   "hero_title": "Express Treatments",
+   "hero_subtitle": "Experience a personalised express treatment session, guided by skilled therapists, designed to promote relaxation, relieve tension, and support your overall wellbeing with techniques tailored to your individual needs.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-17.png",
+   "banner": "BOOK YOUR EXPRESS TREATMENT TODAY!",
+   "body": "<h3>Express Treatments in Nelson & Pendle</h3>\n<p>Our Express Treatments in Nelson & Pendle are designed to provide quick, effective relaxation and rejuvenation, making self-care accessible even for those with busy schedules. Whether you’re looking for targeted back, neck, or foot relief, a revitalising facial, or a soothing head and neck massage, our range of therapies offers something for everyone. You can even combine treatments to create a personalised experience tailored to your needs.</p>\n<p>At <a href=\"https://www.wellnessattheclinic.com/\">Wellness @ The Clinic</a>, we prioritise your comfort and wellbeing, delivering professional and compassionate care that helps you relax, recharge, and feel your best. You can also explore our full range of <a href=\"https://www.wellnessattheclinic.com/wellbeing-services-nelson-pendle/\">Wellbeing Services</a> to complement your express treatment plan.</p>\n<h3>Express Treatments in Nelson & Pendle – Your Path to Relaxation & Renewal</h3>\n<ul>\n<li><strong>Comprehensive, Expert Care</strong><br />Our therapists are highly trained professionals who provide targeted treatments, ensuring every massage or facial is safe, effective, and suited to your needs.</li>\n<li><strong>Tailored Treatment Plans</strong><br />We design sessions to match your individual requirements, whether it’s tension relief, relaxation, or revitalisation, so you leave feeling fully rejuvenated.</li>\n<li><strong>Practical Guidance & Self-Care Advice</strong><br />Clients receive advice on posture, stretching, and lifestyle habits to maintain the benefits of their treatments and enhance overall wellbeing.</li>\n<li><strong>Early Relief & Prevention</strong><br />Regular Express Treatments in Nelson & Pendle help alleviate muscle tension and stress early, preventing discomfort from escalating and supporting long-term physical health.</li>\n<li><strong>Supportive, Compassionate Approach</strong><br />We prioritise your comfort and experience, taking the time to understand your concerns, address any issues, and provide a calming, personalised session.</li>\n<li><strong>Improved Quality of Life</strong><br />By relieving stress and tension, our services enhance energy, mood, and overall health, helping you maintain balance in your daily life.</li>\n<li><strong>Consistency & Ongoing Benefits</strong><br />Regular sessions allow treatments to evolve with your needs, providing consistent relief and long-term improvements in relaxation and wellbeing.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "How long are express treatment sessions?",
+     "a": "Express treatments typically last between 25–30 minutes, making them ideal for a quick relaxation or targeted therapy during a busy day."
+    },
+    {
+     "q": "Are these treatments suitable for everyone?",
+     "a": "Yes, our treatments are designed to be safe and effective for most adults. However, please inform your therapist of any medical conditions, injuries, or allergies beforehand."
+    },
+    {
+     "q": "Can I combine different treatments in one session?",
+     "a": "<p>Absolutely! We offer options to combine treatments, such as a back massage with a facial, to create a personalised session that meets your specific needs.</p>"
+    },
+    {
+     "q": "How often should I have express treatments?",
+     "a": "Frequency depends on your lifestyle and goals. Many clients benefit from weekly or bi-weekly sessions to maintain relaxation, relieve tension, and support overall wellbeing."
+    },
+    {
+     "q": "What should I expect during my first visit?",
+     "a": "During your first session, your therapist will discuss your concerns, preferences, and health background to tailor the treatment for maximum benefit and comfort."
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/ET1.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/ET2.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "cupping-nelson-pendle": {
+  "id": 273,
+  "slug": "cupping-nelson-pendle",
+  "path": "wellbeing-services-nelson-pendle/cupping-nelson-pendle",
+  "title": "Cupping Nelson & Pendle",
+  "fields": {
+   "hero_title": "Cupping",
+   "hero_subtitle": "Experience a tailored cupping therapy session with professional guidance, designed to enhance your wellbeing, relieve tension, and support overall health through techniques suited to your individual needs.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-10.png",
+   "banner": "BOOK YOUR CUPPING TREATMENT TODAY!",
+   "body": "<h3>Cupping Nelson & Pendle – Traditional Healing for Modern Wellness</h3>\n<p>Our Cupping Nelson & Pendle service is designed to promote relaxation, improve circulation, and support your body’s natural healing processes. Whether you choose dry cupping, wet cupping, or a luxurious wet cupping experience with massage, each session is tailored to your individual needs and comfort. At Wellness @ The Clinic, we combine professional expertise with a compassionate approach, ensuring that every patient receives attentive care in a safe and supportive environment.</p>\n<p>If you’re interested in exploring more holistic treatments, discover our full range of <a href=\"https://www.wellnessattheclinic.com/wellbeing-services-nelson-pendle/\">Wellbeing Services in Nelson & Pendle</a> to complement your cupping therapy experience. Our goal is to help you feel revitalised, balanced, and well-cared for throughout your wellness journey.</p>\n<h3>The Benefits of Our Cupping Treatments in Nelson & Pendle</h3>\n<ul>\n<li><strong>Comprehensive, Expert Care</strong><br />Our Cupping sessions in Nelson & Pendle are led by experienced practitioners who provide personalised guidance, ensuring each treatment is safe, effective, and tailored to your body’s needs.</li>\n<li><strong>Tailored Therapy Plans</strong><br />We design cupping sessions to suit your individual health goals and physical condition, helping to relieve tension, improve circulation, and support overall wellbeing.</li>\n<li><strong>Practical Guidance & Education</strong><br />Patients receive clear advice on aftercare, posture, and complementary practices, empowering you to maintain benefits and optimise your therapy results.</li>\n<li><strong>Early Relief & Preventative Support</strong><br />Our treatments can help alleviate discomfort early, prevent muscular or circulatory issues from worsening, and support long-term physical health.</li>\n<li><strong>Supportive, Compassionate Approach</strong><br />We prioritise your comfort and understanding, taking the time to answer questions, address concerns, and ensure you feel fully supported throughout your therapy.</li>\n<li><strong>Improved Quality of Life</strong><br />By promoting relaxation, reducing tension, and enhancing circulation, our cupping therapy helps improve energy, mood, and overall wellbeing.</li>\n<li><strong>Continuity of Care</strong><br />Regular sessions and follow-ups ensure your therapy evolves with your needs, maximising benefits and supporting sustained long-term health.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What is cupping therapy?",
+     "a": "Cupping therapy is a treatment that uses suction cups on the skin to promote circulation, relieve muscle tension, and support overall wellbeing."
+    },
+    {
+     "q": "Is cupping therapy safe?",
+     "a": "Yes, when performed by trained practitioners, cupping is safe. Mild bruising or temporary marks may appear, which usually fade within a few days."
+    },
+    {
+     "q": "How many sessions will I need?",
+     "a": "<p>The number of sessions depends on your individual needs and goals. Your practitioner will recommend a plan tailored to your condition and desired results.</p>"
+    },
+    {
+     "q": "Does cupping therapy hurt?",
+     "a": "Cupping may cause a gentle pulling or stretching sensation, but it should not be painful. Wet cupping may involve minimal discomfort during the procedure."
+    },
+    {
+     "q": "Are there any aftercare requirements?",
+     "a": "After a session, it’s recommended to stay hydrated, avoid strenuous activity, and keep the treated areas clean. Your practitioner will provide specific guidance for optimal results."
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/CUP1.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/CUP2.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "vitamin-clinic-nelson-pendle": {
+  "id": 271,
+  "slug": "vitamin-clinic-nelson-pendle",
+  "path": "medical-services-nelson-pendle/vitamin-clinic-nelson-pendle",
+  "title": "Vitamin Clinic Nelson & Pendle",
+  "fields": {
+   "hero_title": "Vitamin Clinic",
+   "hero_subtitle": "Receive a personalised wellness assessment with expert guidance, designed to optimise your health and energy through targeted vitamin shots, drips, and booster therapies tailored to your individual needs.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-9-1.png",
+   "banner": "BOOK YOUR VITAMIN CLINIC TODAY!",
+   "body": "<h3>Vitamin Clinic Nelson & Pendle – Revitalising Health & Energy Naturally</h3>\n<p>At Wellness @ The Clinic, our Vitamin Clinic in Nelson & Pendle offers a range of private injections, vitamin drips, and booster therapies designed to support your overall health, energy, and wellbeing. This service is suitable for everyone, whether you’re looking to boost immunity, improve hydration, enhance skin radiance, or support recovery and fitness goals. From targeted vitamin and mineral injections to tailored IV drips and specialty therapies, we provide professional assessments to ensure each treatment is safe, effective, and personalised to your needs. We also recommend exploring our <a href=\"https://www.wellnessattheclinic.com/wellbeing-services/\">Wellbeing Services</a> to complement your vitamin therapy with holistic treatments that enhance balance and relaxation. At Wellness @ The Clinic, we prioritise your comfort and health, delivering every therapy with a professional and compassionate approach. Our goal is to help you feel revitalised, balanced, and supported, while answering any questions and providing guidance on ongoing wellness strategies.</p>\n<h3>Benefits of Our Vitamin Clinic in Nelson & Pendle</h3>\n<ul>\n<li><strong>Comprehensive, Expert Care</strong><br />At our vitamin clinic in Nelson & Pendle, treatments are delivered by experienced clinicians who provide personalised guidance, ensuring every therapy is safe, effective, and tailored to your health goals.</li>\n<li><strong>Tailored Wellness Plans</strong><br />We design plans to suit your individual needs, lifestyle, and objectives, whether your focus is energy, immunity, hydration, or overall vitality.</li>\n<li><strong>Practical Guidance & Education</strong><br />Patients receive clear, actionable advice on optimising nutrition, supplementation, and recovery strategies, empowering you to make informed decisions about your wellbeing.</li>\n<li><strong>Preventive & Proactive Support</strong><br />Our therapies help strengthen immunity, support metabolic health, and prevent nutrient deficiencies, promoting long-term wellness.</li>\n<li><strong>Supportive, Compassionate Approach</strong><br />We prioritise your comfort and understanding, taking time to answer questions, address concerns, and provide encouragement throughout your treatment journey.</li>\n<li><strong>Enhanced Energy & Vitality</strong><br />By optimising nutrient balance and hydration, our services support improved energy levels, mood, and overall health, helping you feel revitalised and active.</li>\n<li><strong>Continuity of Care</strong><br />Regular follow-ups and treatment reviews ensure your therapy evolves with your needs, promoting sustained benefits and consistent wellness progress.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "Who can benefit from these therapies?",
+     "a": "<p>Our treatments are suitable for adults looking to improve energy, immunity, hydration, or overall wellness. Each therapy is personalised to your health needs and goals.</p>"
+    },
+    {
+     "q": "Are the treatments safe?",
+     "a": "<p>Yes. All procedures are administered by experienced clinicians using medical-grade equipment and clinically approved solutions to ensure safety and effectiveness.</p>"
+    },
+    {
+     "q": "How long do sessions take?",
+     "a": "<p>Treatment duration varies depending on the therapy, typically ranging from 15 minutes for injections to 60–90 minutes for IV drips. Your clinician will provide guidance during your consultation.</p>"
+    },
+    {
+     "q": "How often should I receive therapy?",
+     "a": "Frequency depends on your individual health goals and current condition. Your clinician will create a personalised plan to optimise benefits while ensuring safety."
+    },
+    {
+     "q": "Will I experience side effects?",
+     "a": "Most patients experience minimal to no side effects. Mild reactions, such as slight soreness at the injection site or temporary fatigue, may occur and will be monitored by our team."
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/VC-1.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/Wellness-service-images.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "taxi-medicals-nelson-pendle": {
+  "id": 269,
+  "slug": "taxi-medicals-nelson-pendle",
+  "path": "medical-services-nelson-pendle/taxi-medicals-nelson-pendle",
+  "title": "Taxi Medicals Nelson & Pendle",
+  "fields": {
+   "hero_title": "Taxi Medicals",
+   "hero_subtitle": "Receive a comprehensive medical assessment designed to evaluate your overall health and ensure you meet the fitness requirements for professional driving, with guidance tailored to your specific needs.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-8.png",
+   "banner": "BOOK YOUR TAXI MEDICAL TODAY!",
+   "body": "<h3>Comprehensive Taxi Medicals Assessment in Nelson & Pendle</h3>\n<p>Our <strong>Taxi Medicals in Nelson & Pendle</strong> service provides professional, efficient medical assessments for drivers who need certification to meet local licensing requirements. Each examination is carried out by experienced clinicians who ensure your health and fitness meet DVLA and council standards.</p>\n<p>In addition to taxi driver assessments, we also offer <a>Medical Examinations</a> and <a href=\"https://www.wellnessattheclinic.com/medical-services-nelson-pendle/private-gp-services/\">Private GP Services</a> to support your ongoing healthcare needs.</p>\n<p>At Wellness @ The Clinic, we’re dedicated to delivering reliable, convenient, and patient-focused care. We make it easy for professional drivers to stay compliant and confident on the road, with appointments designed around your schedule.</p>\n<h3>Benefits of Our Taxi Medicals in Nelson & Pendle</h3>\n<ul>\n<li><strong>Comprehensive, Expert Assessment</strong><br />Our Taxi Medicals in Nelson & Pendle are conducted by experienced clinicians who thoroughly evaluate your health, ensuring you meet all regulatory requirements safely and accurately.</li>\n<li><strong>Tailored Recommendations</strong><br />We provide advice and guidance specific to your health status and professional requirements, helping you maintain fitness to drive and reduce potential risks.</li>\n<li><strong>Clear Guidance & Support</strong><br />Patients receive detailed information about the medical standards required for their licence category, empowering you to take proactive steps for your health and safety.</li>\n<li><strong>Early Detection & Prevention</strong><br />Our examinations can identify underlying health concerns early, allowing for timely intervention and reducing the risk of complications that could impact your ability to drive safely.</li>\n<li><strong>Professional, Compassionate Approach</strong><br />We prioritise your comfort and understanding throughout the assessment, ensuring the process is straightforward, supportive, and stress-free.</li>\n<li><strong>Continuity & Peace of Mind</strong><br />Regular or repeat assessments help maintain compliance with licensing requirements and ensure your ongoing health is monitored effectively.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What is a taxi or HGV medical?",
+     "a": "<p>A taxi or HGV medical is a health assessment required to ensure you meet the medical standards necessary for holding a professional driving licence. It evaluates vision, blood pressure, general health, and any conditions that may affect safe driving.</p>"
+    },
+    {
+     "q": "How often do I need to have a medical?",
+     "a": "<p>The frequency depends on your licence type and age. Typically, taxi and private hire drivers need medicals every 3–5 years, while HGV and bus drivers may require annual assessments.</p>"
+    },
+    {
+     "q": "What should I bring to my medical appointment?",
+     "a": "<p>Bring a valid photo ID, your current driving licence, and details of any medications or existing medical conditions. This ensures an accurate and thorough assessment.</p>"
+    },
+    {
+     "q": "Can I drive if I have a medical condition?",
+     "a": "<p>Many conditions can be managed safely. Your clinician will advise on whether any restrictions or treatments are needed to meet licensing requirements, supporting both your health and driving eligibility.</p>"
+    },
+    {
+     "q": "How long does the medical take, and when will I get my certificate?",
+     "a": "The assessment usually takes 20–30 minutes. After the examination, you will receive a certificate confirming your fitness to drive, which you can submit to the relevant licensing authority."
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/TM1.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/TM2.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "podiatry-nelson-pendle": {
+  "id": 265,
+  "slug": "podiatry-nelson-pendle",
+  "path": "medical-services-nelson-pendle/podiatry-nelson-pendle",
+  "title": "Podiatry Nelson & Pendle",
+  "fields": {
+   "hero_title": "Podiatry",
+   "hero_subtitle": "Receive a comprehensive podiatry assessment that carefully evaluates your foot health and delivers personalised treatment plans.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-5.png",
+   "banner": "BOOK YOUR PODIATRY TREATMENT TODAY!",
+   "body": "<h3>Comprehensive Podiatry Services in Nelson & Pendle</h3>\n<p>Our Podiatry Nelson & Pendle service is designed to address a wide range of foot and lower limb health needs, making expert care accessible for every patient. Whether you require a routine assessment, treatment for nail or skin conditions, biomechanical or gait analysis, or post-surgical follow-up, our experienced clinicians are here to help.</p>\n<p>We provide personalised advice and treatment plans tailored to your specific needs, ensuring your comfort, safety, and long-term foot health. At Wellness @ The Clinic, we pride ourselves on combining professional expertise with a compassionate approach, giving every patient confidence and reassurance in their care. From initial assessments to ongoing support and specialised procedures, our podiatry services are committed to helping you maintain healthy, active, and comfortable feet.</p>\n<p>For patients interested in broader healthcare options, we also offer a range of <a href=\"https://www.wellnessattheclinic.com/medical-services-nelson-pendle/\">Medical Services in Nelson & Pendle</a> to support overall wellbeing.</p>\n<h3>Benefits of Our Podiatry Services in Nelson & Pendle</h3>\n<ul>\n<li><strong>Comprehensive, Expert Care</strong><br />At Wellness @ The Clinic, we provide podiatry services in Nelson & Pendle led by skilled clinicians who offer personalised assessment and treatment. This ensures your foot and lower limb health is managed safely, effectively, and with evidence-based guidance.</li>\n<li><strong>Tailored Treatment Plans</strong><br />We develop care plans suited to your individual needs, lifestyle, and activity levels, helping you manage pain, prevent complications, and maintain optimal foot function.</li>\n<li><strong>Practical Guidance & Education</strong><br />Patients receive clear advice on foot care, footwear, mobility, and injury prevention, empowering you to take an active role in maintaining healthy feet.</li>\n<li><strong>Early Detection & Prevention</strong><br />Our assessments help identify potential foot problems early, allowing for proactive treatment to prevent worsening conditions and support long-term mobility and comfort.</li>\n<li><strong>Supportive, Compassionate Approach</strong><br />We prioritise your comfort and understanding, taking time to answer questions, address concerns, and provide ongoing encouragement throughout your foot care journey.</li>\n<li><strong>Improved Quality of Life</strong><br />By optimising foot health and mobility, our service supports better movement, reduced discomfort, and overall wellbeing, helping you stay active and independent.</li>\n<li><strong>Continuity of Care</strong><br />Regular follow-ups and monitoring ensure your treatment evolves with your needs, promoting consistent progress and long-term foot health benefits.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What conditions do you treat?",
+     "a": "<p>We manage a wide range of foot and lower limb issues, including nail problems, corns, calluses, ingrown toenails, fungal infections, biomechanical issues, and post-surgical care.</p>"
+    },
+    {
+     "q": "Do I need a referral to see a podiatrist?",
+     "a": "<p>No referral is necessary. You can book a consultation directly, although we also accept referrals from GPs and other healthcare providers if preferred.</p>"
+    },
+    {
+     "q": "What should I expect during my first appointment?",
+     "a": "<p>Recovery is usually quick. Most treated areas heal within 1–3 weeks, depending on the size and type of lesion. Your clinician will provide detailed aftercare instructions to support smooth healing.</p>"
+    },
+    {
+     "q": "How often should I have follow-up appointments?",
+     "a": "<p>Follow-up frequency depends on your condition and treatment plan. Some patients may need regular visits, while others may only require occasional check-ups to maintain foot health.</p>"
+    },
+    {
+     "q": "Do you provide at-home podiatry services?",
+     "a": "Yes, we offer home visits for patients who have mobility issues or prefer the convenience of receiving care in their own home."
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/P2.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/P1.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "minor-surgery-nelson-pendle": {
+  "id": 262,
+  "slug": "minor-surgery-nelson-pendle",
+  "path": "medical-services-nelson-pendle/minor-surgery-nelson-pendle",
+  "title": "Minor Surgery Nelson & Pendle",
+  "fields": {
+   "hero_title": "Minor Surgery",
+   "hero_subtitle": "Benefit from an expert medical assessment designed to fully assess your condition and deliver precise, personalised care.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-4.png",
+   "banner": "BOOK YOUR MINOR SURGERY TODAY!",
+   "body": "<h3>Trusted Minor Surgery Services in Nelson & Pendle</h3>\n<p>Our Minor Surgery in Nelson & Pendle service is designed to provide safe, professional, and effective treatment for a variety of skin concerns, including lesions that require cryotherapy. Whether it’s your first appointment or a follow-up, our experienced clinicians ensure that each procedure is carried out with precision and care, prioritising your comfort and safety.</p>\n<p>This service is suitable for patients of all ages and backgrounds, offering a convenient and reliable solution for managing skin conditions. At our clinic, we combine medical expertise with a compassionate approach, guiding you through every step of the process, from consultation to aftercare, and providing clear advice to support healing and long-term skin health.</p>\n<p>For additional support, you may also be interested in our <a href=\"https://www.wellnessattheclinic.com/medical-services-nelson-pendle/blood-tests/\">Blood Tests in Nelson & Pendle</a> or our <a href=\"https://www.wellnessattheclinic.com/wellbeing-services/\">Wellbeing Services</a> to complement your care.</p>\n<h3>Why Choose Minor Surgery in Nelson & Pendle</h3>\n<ul>\n<li><strong>Safe and Professional Care</strong><br />Our Minor Surgery service in Nelson & Pendle is carried out by experienced clinicians in a controlled, hygienic environment, ensuring your treatment is safe, precise, and effective.</li>\n<li><strong>Personalised Treatment Plans</strong><br />We assess each patient individually, tailoring treatment to your specific condition, skin type, and medical history for the best outcomes.</li>\n<li><strong>Clear Guidance & Education</strong><br />Patients receive detailed advice on aftercare, healing expectations, and preventative measures to support long-term skin health.</li>\n<li><strong>Early Intervention & Prevention</strong><br />Our service helps detect and treat skin concerns promptly, reducing the risk of complications and supporting overall wellbeing.</li>\n<li><strong>Comfort-Focused Approach</strong><br />We prioritise your comfort throughout the procedure, providing reassurance, gentle care, and ongoing support to make the experience as stress-free as possible.</li>\n<li><strong>Enhanced Confidence & Peace of Mind</strong><br />By addressing skin concerns professionally and effectively, patients feel more confident and reassured about their health and appearance.</li>\n<li><strong>Continuity of Care</strong><br />Follow-up appointments ensure that treatment is progressing well and any new concerns are managed promptly, promoting long-term skin health.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What is cryotherapy and how does it work?",
+     "a": "<p>Cryotherapy is a safe, minimally invasive procedure that uses extreme cold to remove skin lesions, warts, or other minor skin growths. It destroys the targeted tissue while protecting surrounding healthy skin.</p>"
+    },
+    {
+     "q": "Is the procedure painful?",
+     "a": "<p>Most patients experience only mild discomfort or a brief stinging sensation during the treatment. Your clinician will take steps to make the procedure as comfortable as possible.</p>"
+    },
+    {
+     "q": "How long does it take to recover?",
+     "a": "<p>Recovery is usually quick. Most treated areas heal within 1–3 weeks, depending on the size and type of lesion. Your clinician will provide detailed aftercare instructions to support smooth healing.</p>"
+    },
+    {
+     "q": "Are follow-up appointments necessary?",
+     "a": "<p>Yes, follow-up appointments are recommended to monitor healing, check for new lesions, and ensure the treatment was fully effective.</p>"
+    },
+    {
+     "q": "Are there any risks or side effects?",
+     "a": "<p>Cryotherapy is generally very safe. Some temporary side effects may include redness, swelling, or mild blistering at the treatment site. Serious complications are rare, and your clinician will discuss all precautions with you.</p>"
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/MS-2.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/MS-1.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "medical-examinations-nelson-pendle": {
+  "id": 254,
+  "slug": "medical-examinations-nelson-pendle",
+  "path": "medical-services-nelson-pendle/medical-examinations-nelson-pendle",
+  "title": "Medical Examinations Nelson & Pendle",
+  "fields": {
+   "hero_title": "Medical Examinations",
+   "hero_subtitle": "Experience a thorough and professional medical assessment that ensures your health needs are fully evaluated and clearly documented.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-3.png",
+   "banner": "BOOK YOUR MEDICAL EXAMINATION TODAY!",
+   "body": "<h3>Trusted Medical Examinations in Nelson & Pendle</h3>\n<p>Our Medical Examinations in Nelson & Pendle are designed to support a variety of needs, including Camp America medical forms and Fit to Fly certificates. These assessments are suitable for individuals of all ages and backgrounds, ensuring that your health is properly evaluated for travel, work, or other specific requirements.</p>\n<p>In addition to these examinations, we provide thorough guidance and professional advice to help you understand your results and meet any necessary criteria. At our clinic, we are committed to delivering high-quality, compassionate care in a safe and supportive environment.</p>\n<p>For broader health support, you can also explore our <a href=\"https://www.wellnessattheclinic.com/medical-services-nelson-pendle/blood-tests/\">Blood Tests in Nelson & Pendle</a> or our <a href=\"https://www.wellnessattheclinic.com/wellbeing-services/\">Wellbeing Services</a> to complement your medical examination.</p>\n<p>By choosing our services, you are selecting a provider that prioritises your comfort, professionalism, and overall wellbeing.</p>\n<h3>Health Benefits of Private Medical Examinations in Nelson & Pendle</h3>\n<ul>\n<li><strong>Comprehensive, Expert Assessment</strong><br />Our examinations are conducted by experienced clinicians who provide thorough evaluations and personalised advice, ensuring your medical forms and certificates are accurate, reliable, and fit-for-purpose.</li>\n<li><strong>Tailored Evaluations</strong><br />We adapt each assessment to the specific requirements of your intended purpose—whether travel, employment, or educational programs—ensuring all criteria are met efficiently and safely.</li>\n<li><strong>Clear Guidance & Support</strong><br />Patients receive detailed explanations of their results and step-by-step guidance on completing medical forms or meeting documentation requirements, making the process simple and stress-free.</li>\n<li><strong>Proactive Health Checks</strong><br />Our Medical Examinations in Nelson & Pendle help identify any underlying health concerns early, allowing for timely advice or intervention to support long-term wellbeing.</li>\n<li><strong>Convenient, Compassionate Service</strong><br />We prioritise your comfort and understanding, providing professional, supportive care in a streamlined process that reduces anxiety and ensures you leave confident and well-informed.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What types of medical examinations do you provide?",
+     "a": "<p>We provide assessments for Camp America medical forms, Fit to Fly certificates, and other medical certificates required for travel, work, or education.</p>"
+    },
+    {
+     "q": "Do I need to book an appointment in advance?",
+     "a": "<p>Yes, appointments are required to ensure we can provide a thorough and personalised consultation for your specific needs.</p>"
+    },
+    {
+     "q": "What should I bring to my appointment?",
+     "a": "<p>Please bring any relevant forms, identification, and details of your medical history to ensure the assessment is accurate and complete.</p>"
+    },
+    {
+     "q": "How long does the medical examination take?",
+     "a": "<p>Most examinations are completed efficiently, usually within 20–40 minutes, depending on the type of certificate required.</p>"
+    },
+    {
+     "q": "Will I receive my certificate immediately?",
+     "a": "<p>In most cases, you will receive your completed medical certificate or form on the same day, provided all requirements are met during the consultation.</p>"
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/ME-1.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/ME-2.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "home-visit-massage-therapy-nelson-pendle": {
+  "id": 259,
+  "slug": "home-visit-massage-therapy-nelson-pendle",
+  "path": "wellbeing-services-nelson-pendle/home-visit-massage-therapy-nelson-pendle",
+  "title": "Home Visit Massage Therapy Nelson & Pendle",
+  "fields": {
+   "hero_title": "Home Visit Massage Therapy",
+   "hero_subtitle": "Our home visit massage service delivers expert care and personalised techniques, helping you unwind, relieve tension, and improve overall wellness at your convenience.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-12.png",
+   "banner": "BOOK YOUR HOME VISIT MASSAGE THERAPY TODAY!",
+   "body": "<h3>Home Visit Massage Therapy in Nelson & Pendle</h3>\n<p>Our Home Visit Massage Therapy Service in Nelson & Pendle brings professional, personalised care directly to your doorstep, making relaxation and wellbeing accessible in the comfort of your own home. Suitable for everyone, our sessions cater to a wide range of needs — whether you’re seeking stress relief, muscle tension release, or overall relaxation. Our experienced therapists tailor each treatment to your individual preferences and requirements, ensuring a professional, safe, and deeply restorative experience. At BeYouthful Therapies, we pride ourselves on delivering high-quality care with a compassionate approach, helping you feel renewed, balanced, and supported.</p>\n<p>Learn more about our full range of <a href=\"https://www.wellnessattheclinic.com/wellbeing-services-nelson-pendle/\">Wellbeing Services</a> available at Wellness @ The Clinic.</p>\n<h3>Why Choose Home Visit Massage Therapy in Nelson & Pendle</h3>\n<ul>\n<li><strong>Convenient, Expert Care</strong><br />Our professional therapists bring personalised massage therapy in Nelson & Pendle directly to your home, ensuring expert care in a comfortable and familiar environment.</li>\n<li><strong>Tailored Sessions for Your Needs</strong><br />Each session is customised to your body, preferences, and wellness goals, whether you’re seeking stress relief, muscle tension release, or full-body relaxation.</li>\n<li><strong>Practical Guidance & Self-Care Tips</strong><br />Our therapists provide advice on posture, stretching, and home care techniques, empowering you to maintain the benefits of your session long after it ends.</li>\n<li><strong>Enhanced Relaxation & Stress Relief</strong><br />By combining skilled techniques with a calming home environment, our therapy helps reduce stress, release tension, and promote mental and physical wellbeing.</li>\n<li><strong>Improved Mobility & Comfort</strong><br />Regular massage can relieve tight muscles, improve circulation, and enhance flexibility, supporting a more comfortable, active lifestyle.</li>\n<li><strong>Supportive, Compassionate Approach</strong><br />We prioritise your comfort and understanding, listening to your needs and adjusting techniques to ensure every session feels safe, restorative, and effective.</li>\n<li><strong>Long-Term Wellness</strong><br />With ongoing sessions and tailored advice, home massage therapy can contribute to sustained relaxation, better posture, and overall enhanced wellbeing.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What areas of the body can be treated during a home visit massage?",
+     "a": "<p>Our therapists can address full-body relaxation or target specific areas such as the back, shoulders, neck, legs, and arms, depending on your needs.</p>"
+    },
+    {
+     "q": "Do I need any special equipment for a home massage?",
+     "a": "<p>No – our therapists bring all necessary equipment, including a portable massage table, oils, and towels, so you can simply relax and enjoy your session.</p>"
+    },
+    {
+     "q": "How long does a home visit massage typically last?",
+     "a": "<p>Sessions are available in 60, 90, or 120-minute durations, allowing you to choose the length that best suits your schedule and wellness goals.</p>"
+    },
+    {
+     "q": "Is home massage suitable for everyone?",
+     "a": "<p>Yes, our services can be adapted for most ages and physical conditions. Please inform the therapist of any medical conditions, injuries, or concerns beforehand.</p>"
+    },
+    {
+     "q": "Can I book recurring home massage sessions?",
+     "a": "<p>Absolutely – we offer flexible scheduling for one-off treatments or regular sessions to support ongoing relaxation, stress relief, and overall wellbeing.</p>"
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/HMVT1.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/HMVT2.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "ear-wax-removal-pendle": {
+  "id": 249,
+  "slug": "ear-wax-removal-pendle",
+  "path": "medical-services-nelson-pendle/ear-wax-removal-pendle",
+  "title": "Ear Wax Removal Nelson & Pendle",
+  "fields": {
+   "hero_title": "Ear Wax Removal",
+   "hero_subtitle": "Allow us to offer a gentle and professional consultation, ensuring your ear care is safe, effective, and tailored to your needs.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-1.png",
+   "banner": "BOOK YOUR EAR WAX REMOVAL TODAY!",
+   "body": "<h3>Ear Wax Removal</h3>\n<p>Our ear wax removal service in Nelson & Pendle is designed to provide safe, effective, and comfortable solutions for individuals experiencing blocked ears, hearing difficulties, or discomfort caused by excess wax. This service is suitable for patients of all ages, offering both consultation and treatment to ensure the best approach for your needs. Whether you require removal from one ear or both, our experienced clinicians use gentle, professional techniques to restore clarity and comfort.</p>\n<p>We also provide guidance on aftercare and ear health, including the use of ear sprays where appropriate. At Wellness @ The Clinic, we are committed to delivering high-quality care in a supportive and reassuring environment. By choosing our ear wax removal service, you can feel confident that your wellbeing, comfort, and hearing health are our top priorities.</p>\n<p>For patients seeking wider health support, explore our <a href=\"https://www.wellnessattheclinic.com/medical-services-nelson-pendle/\">Medical Services in Nelson & Pendle</a> to see how our clinic can help with your overall wellbeing.</p>\n<h3>Ear Wax Removal Benefits</h3>\n<ul>\n<li><strong>Safe, Professional Care</strong><br />Our ear wax removal service is carried out by trained clinicians using gentle, evidence-based techniques to ensure your comfort and safety at every stage.</li>\n<li><strong>Tailored Treatment Options</strong><br />Whether you need wax removed from one ear or both, we provide treatments suited to your individual needs, ensuring the best results for your hearing health.</li>\n<li><strong>Clear Guidance & Advice</strong><br />We offer practical aftercare advice, including the safe use of ear sprays, to help you maintain healthy ears and reduce the risk of recurring problems.</li>\n<li><strong>Improved Hearing & Comfort</strong><br />Removal of excess wax can restore clarity of hearing, ease discomfort, and relieve the pressure or fullness often caused by blockages.</li>\n<li><strong>Quick & Effective Results</strong><br />Our procedures provide fast relief, giving you immediate improvements without the need for lengthy recovery or downtime.</li>\n<li><strong>Compassionate, Supportive Approach</strong><br />We take the time to listen, answer your questions, and put you at ease, ensuring your experience is as reassuring and stress-free as possible.</li>\n<li><strong>Trusted Local Service</strong><br />As part of Wellness @ The Clinic, our ear wax removal in Nelson & Pendle service is delivered with professionalism, reliability, and a strong reputation for patient-focused outcomes.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What are the signs that I might need ear wax removal?",
+     "a": "<p>Common signs include muffled hearing, a feeling of fullness in the ear, ringing in the ears (tinnitus), dizziness, or ear discomfort.</p>"
+    },
+    {
+     "q": "Is ear wax removal safe?",
+     "a": "Yes. When performed by trained clinicians, ear wax removal is a safe and effective procedure that avoids the risks associated with at-home remedies like cotton buds."
+    },
+    {
+     "q": "What methods do you use for ear wax removal?",
+     "a": "<p>We use gentle, clinically approved techniques such as microsuction or irrigation, depending on your individual needs and ear health.</p>"
+    },
+    {
+     "q": "Does the procedure hurt?",
+     "a": "<p>Most patients find ear wax removal to be comfortable and painless, though you may experience mild sensations such as tickling or slight pressure.</p>"
+    },
+    {
+     "q": "How long does the treatment take?",
+     "a": "<p>The procedure is quick, usually taking between 15–30 minutes, depending on the amount and type of wax being removed.</p>"
+    },
+    {
+     "q": "Can both ears be treated in one appointment?",
+     "a": "<p>Yes. We can remove wax from one or both ears during the same visit.</p>"
+    },
+    {
+     "q": "Do I need to use ear drops before my appointment?",
+     "a": "<p>In some cases, we may recommend using ear drops or sprays a few days before your appointment to soften the wax, making removal easier.</p>"
+    },
+    {
+     "q": "How often should I have ear wax removed?",
+     "a": "<p>This varies for each person. Some require removal every few months, while others may only need it occasionally. Our clinicians can advise you based on your individual needs.</p>"
+    },
+    {
+     "q": "Is there any aftercare needed?",
+     "a": "<p>We’ll provide clear aftercare guidance, including tips on keeping your ears healthy and preventing future build-ups.</p>"
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/EWR2.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/EWR-1.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "diabetes-clinic-nelson-pendle": {
+  "id": 247,
+  "slug": "diabetes-clinic-nelson-pendle",
+  "path": "medical-services-nelson-pendle/diabetes-clinic-nelson-pendle",
+  "title": "Diabetes Clinic Nelson & Pendle",
+  "fields": {
+   "hero_title": "Diabetes Clinic",
+   "hero_subtitle": "Let us provide a safe and supportive consultation, ensuring your diabetes care is personalised, thorough, and professionally guided.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images.png",
+   "banner": "BOOK YOUR DIABETIC CLINIC TODAY!",
+   "body": "<h3>Expert Diabetes Clinic in Nelson & Pendle</h3>\n<p>At Wellness @ The Clinic, our Diabetes Clinic in Nelson & Pendle provides personalised, expert guidance for individuals managing diabetes or at risk of developing the condition. We offer comprehensive support to help you understand your blood sugar levels, lifestyle factors, and treatment options, ensuring a proactive approach to your health. Whether you need advice on monitoring, medication, diet, or long-term management, our experienced clinicians are here to help.</p>\n<p>Alongside our diabetes care, we also provide a wide range of <a href=\"https://www.wellnessattheclinic.com/medical-services-nelson-pendle/\">medical services in Nelson & Pendle</a> to support your overall health and wellbeing. At Wellness @ The Clinic, we pride ourselves on delivering compassionate, patient-focused care, taking the time to listen, answer your questions, and tailor a plan that fits your individual needs. By choosing our service, you are selecting a healthcare provider committed to your wellbeing, offering professional support and practical solutions to help you live a healthier, more balanced life.</p>\n<h3>Key Benefits of Diabetes Care in Nelson & Pendle</h3>\n<ul>\n<li><strong>Comprehensive, Expert Care at Our Diabetes Clinic in Nelson & Pendle</strong><br />Our consultations are led by experienced clinicians who provide personalised advice and guidance, ensuring your diabetes management is safe, effective, and evidence-based.</li>\n<li><strong>Tailored Management Plans</strong><br />We design plans to suit your individual health needs, lifestyle, and goals, helping you take control of blood sugar levels and reduce long-term complications.</li>\n<li><strong>Practical Guidance & Education</strong><br />Patients and families receive clear, actionable advice on monitoring, medication, nutrition, and exercise, empowering you to make informed decisions about your health.</li>\n<li><strong>Early Detection & Prevention</strong><br />Our consultations help identify risks early, allowing for proactive measures to prevent complications and support long-term wellbeing.</li>\n<li><strong>Supportive, Compassionate Approach</strong><br />We prioritise your comfort and understanding, taking the time to answer questions, address concerns, and provide ongoing encouragement throughout your journey.</li>\n<li><strong>Improved Quality of Life</strong><br />By optimising diabetes management, our service supports better energy, mood, and overall health, helping you maintain an active and balanced lifestyle.</li>\n<li><strong>Continuity of Care</strong><br />Regular follow-ups and monitoring ensure your treatment evolves with your needs, promoting consistent progress and long-term health benefits.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What is included in a diabetes consultation?",
+     "a": "<p>Our consultation includes a full assessment of your medical history, blood sugar levels, lifestyle factors, and current treatments. We provide personalised guidance and create a management plan tailored to your needs.</p>"
+    },
+    {
+     "q": "Who is suitable for a diabetes consultation?",
+     "a": "This service is suitable for anyone diagnosed with diabetes, pre-diabetes, or individuals at risk who want expert advice on prevention, management, and lifestyle adjustments.</p>"
+    },
+    {
+     "q": "How long does a consultation last?",
+     "a": "<p>Consultations typically last between 45–60 minutes, allowing sufficient time for assessment, discussion, and personalised recommendations.</p>"
+    },
+    {
+     "q": "Will I need any tests before the consultation?",
+     "a": "<p>Depending on your situation, we may recommend recent blood test results or specific diagnostic tests to provide the most accurate advice.</p>"
+    },
+    {
+     "q": "Can children or adolescents attend consultations?",
+     "a": "<p>Yes. Our service caters to adults and children with diabetes, ensuring age-appropriate guidance and management plans.</p>"
+    },
+    {
+     "q": "What happens after the consultation?",
+     "a": "<p>You will receive a personalised management plan, recommendations for lifestyle or medication adjustments, and guidance on follow-up care and monitoring.</p>"
+    },
+    {
+     "q": "Is this a replacement for my GP or specialist?",
+     "a": "<p>No. Our consultations complement ongoing care from your GP or endocrinologist, providing additional expert support and personalised guidance.</p>"
+    },
+    {
+     "q": "How can I book a consultation?",
+     "a": "<p>Appointments can be booked online or via phone. Our team will guide you through available dates and prepare you for your session.</p>"
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/DC2.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/DC1.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "circumcision-nelson-pendle": {
+  "id": 244,
+  "slug": "circumcision-nelson-pendle",
+  "path": "medical-services-nelson-pendle/circumcision-nelson-pendle",
+  "title": "Circumcision Nelson & Pendle",
+  "fields": {
+   "hero_title": "Circumcision",
+   "hero_subtitle": "Let us provide a safe and compassionate experience, ensuring your child’s procedure is gentle, comfortable, and professionally managed",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-2.jpg",
+   "banner": "BOOK YOUR CHILD’S CIRCUMCISION TODAY!",
+   "body": "<h3>Circumcision Nelson & Pendle – Safe, Professional Care</h3>\n<p>At Wellness @ The Clinic, we provide Circumcision in Nelson & Pendle with safe, professional, and compassionate care for infants up to six months of age. We understand that this is a sensitive procedure, and our experienced clinicians ensure that every step is handled with the utmost care, comfort, and attention to your child’s wellbeing. Whether you are seeking this procedure for medical, cultural, or personal reasons, we provide a supportive environment that prioritises safety, hygiene, and the individual needs of your family.</p>\n<p>Alongside our circumcision service, we also offer a wide range of <a href=\"https://www.wellnessattheclinic.com/medical-services-nelson-pendle/\">medical services in Nelson & Pendle</a> to support the health and wellbeing of your family. At Wellness @ The Clinic, we are committed to delivering high-quality, trustworthy care, offering guidance and reassurance throughout the process. By choosing our services, you are selecting a provider that values your child’s health, your peace of mind, and a professional, compassionate approach to care.</p>\n<h3>Why Choose Circumcision in Nelson & Pendle for Your Child</h3>\n<ul>\n<li><strong>Safe and Professional Care</strong><br />Our procedure is performed by experienced clinicians in a controlled, hygienic environment, ensuring the highest standards of safety and medical care for your infant.</li>\n<li><strong>Comfort-Focused Approach</strong><br />We prioritise your child’s comfort throughout the procedure, using techniques and support measures designed to reduce stress and minimise discomfort.</li>\n<li><strong>Expert Guidance for Parents</strong><br />We provide clear, compassionate advice before and after the procedure, helping parents understand the process, care requirements, and recovery expectations.</li>\n<li><strong>Quick Recovery</strong><br />The procedure is minimally invasive for infants, allowing for a smooth and speedy recovery with appropriate aftercare guidance.</li>\n<li><strong>Peace of Mind</strong><br />Parents can feel reassured knowing their child is receiving care from a trusted provider, combining medical expertise with a sensitive, patient-focused approach.</li>\n<li><strong>Personalised Family Support</strong><br />Each family receives tailored guidance and support, ensuring that individual needs, cultural considerations, and parental concerns are fully respected.</li>\n<li><strong>Long-Term Health Benefits</strong><br />Child circumcision can offer potential hygiene and medical benefits, supporting your child’s wellbeing as they grow.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What is child circumcision?",
+     "a": "<p>Child circumcision is a minor surgical procedure to remove the foreskin from an infant’s penis. It is usually performed for medical, cultural, or religious reasons.</p>"
+    },
+    {
+     "q": "At what age can circumcision be performed?",
+     "a": "<p>We provide circumcision services for infants up to six months of age, as this is generally considered the safest and least distressing period for the procedure.</p>"
+    },
+    {
+     "q": "Is the procedure painful?",
+     "a": "<p>Pain management techniques are used to ensure your child experiences minimal discomfort. Local anaesthesia is applied, and we provide gentle handling throughout.</p>"
+    },
+    {
+     "q": "How long does the procedure take?",
+     "a": "<p>The procedure itself is quick, typically completed within a short session, though time is also allocated for preparation, anaesthesia, and post-procedure guidance.</p>"
+    },
+    {
+     "q": "What is the recovery process like?",
+     "a": "<p>Most infants recover quickly. Parents will receive detailed aftercare instructions, including hygiene tips and guidance on monitoring healing.</p>"
+    },
+    {
+     "q": "Are there any risks or complications?",
+     "a": "<p>When performed by experienced clinicians, complications are rare. We discuss all potential risks during your consultation and take steps to minimise them.</p>"
+    },
+    {
+     "q": "Do I need a consultation before the procedure?",
+     "a": "<p>Yes. A consultation allows us to assess your child, explain the procedure, answer any questions, and provide personalised guidance.</p>"
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/C1.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/C2.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "beyouthful-therapies-nelson-pendle": {
+  "id": 240,
+  "slug": "beyouthful-therapies-nelson-pendle",
+  "path": "wellbeing-services-nelson-pendle/beyouthful-therapies-nelson-pendle",
+  "title": "BeYouthful Therapies Nelson & Pendle",
+  "fields": {
+   "hero_title": "BeYouthful Therapies",
+   "hero_subtitle": "Allow us to design a tailored experience that helps your body relax, rejuvenate, and flourish.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-16.png",
+   "banner": "BOOK YOUR BEYOUTHFUL THERAPY TODAY!",
+   "body": "<h3><em>BeYouthful Therapies Nelson & Pendle — Advanced Treatments for Skin & Body Renewal</em></h3>\n<p>At BeYouthful Therapies Nelson & Pendle, we offer a comprehensive range of advanced aesthetic and wellness treatments designed to help you look and feel your best. Our services include fat-freezing treatments, non-surgical facelifts, skin-specific facials, microdermabrasion, full-body massages, and specialised stress-relief therapies — all tailored to meet your individual needs. Whether you’re seeking to rejuvenate your skin, target stubborn areas of fat, relax and de-stress, or enhance your overall appearance, our expert therapists are here to guide you through every step of your journey.</p>\n<p>We proudly work alongside other specialist services at <a href=\"https://www.wellnessattheclinic.com/medical-services-nelson-pendle/\">Wellness @ The Clinic</a>, ensuring a complete approach to your health and wellbeing. By choosing BeYouthful Therapies, you’re trusting a team that prioritises your confidence, results, and long-term satisfaction.</p>\n<h3>Why Choose BeYouthful Therapies in Nelson & Pendle</h3>\n<ul>\n<li><strong>Targeted Fat Reduction</strong><br />At Wellness @ The Clinic Nelson & Pendle, our BeYouthful therapies include advanced 3D Lipo fat-freezing treatments that safely and effectively reduce stubborn areas of fat, contouring your body and enhancing your natural shape without surgery or downtime.</li>\n<li><strong>Skin Rejuvenation & Anti-Ageing</strong><br />Treatments like CACI non-surgical facelifts and microdermabrasion stimulate collagen and improve skin tone, helping to smooth fine lines, firm tissues, and restore a youthful, radiant appearance.</li>\n<li><strong>Relaxation & Stress Relief</strong><br />Massages and de-stresser therapies support mental and physical wellbeing, reducing tension, easing muscle tightness, and promoting a sense of calm and relaxation.</li>\n<li><strong>Improved Skin Health</strong><br />Skin-specific facials, wraps, and treatments target individual concerns such as dryness, pigmentation, or congestion, helping to nourish and revitalize your skin for a healthier, glowing complexion.</li>\n<li><strong>Personalised Care & Expert Guidance</strong><br />Our therapists tailor each session to your unique needs and goals, ensuring treatments are safe, effective, and designed to deliver visible results while prioritising your comfort.</li>\n<li><strong>Boosted Confidence & Wellbeing</strong><br />By addressing both appearance and relaxation, BeYouthful Therapies helps you feel more confident, energised, and balanced, supporting overall self-care and wellbeing.</li>\n<li><strong>Non-Invasive & Convenient</strong><br />Most treatments are non-surgical and minimally invasive, allowing you to achieve noticeable results without lengthy recovery times, fitting seamlessly into your lifestyle.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What is 3D Lipo Fat Freezing?",
+     "a": "<p>3D Lipo Fat Freezing is a non-invasive treatment that targets stubborn fat cells, freezing and naturally eliminating them over time to contour your body without surgery</p>"
+    },
+    {
+     "q": "How many sessions will I need?",
+     "a": "<p>The number of sessions varies depending on the treatment and your goals. Our therapists will assess your needs and recommend a personalised plan for optimal results.</p>"
+    },
+    {
+     "q": "Are the treatments painful?",
+     "a": "<p>Most treatments are designed to be comfortable. Some procedures, like fat-freezing, may cause temporary tingling or cooling sensations, while massages and facials are relaxing and soothing.</p>"
+    },
+    {
+     "q": "Is there any downtime?",
+     "a": "<p>Most BeYouthful Therapies treatments are non-invasive with minimal to no downtime, allowing you to resume your daily activities immediately.</p>"
+    },
+    {
+     "q": "Are the treatments safe?",
+     "a": "<p>Yes. All procedures are performed by trained, experienced therapists using safe, clinically tested equipment. Your safety and comfort are our top priority.</p>"
+    },
+    {
+     "q": "How quickly will I see results?",
+     "a": "<p>Results vary depending on the treatment. Some treatments, like facials and massages, show immediate benefits, while fat reduction and skin tightening may become more noticeable over several weeks.</p>"
+    },
+    {
+     "q": "Can I combine treatments?",
+     "a": "<p>Yes. Many clients choose to combine treatments for enhanced results. Our team can create a tailored programme that complements your goals safely.</p>"
+    },
+    {
+     "q": "Do I need a consultation before treatment?",
+     "a": "<p>Yes. We offer a consultation to discuss your goals, review any medical considerations, and recommend the most suitable treatments for you.</p>"
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/BT2.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/Wellness-service-images-1.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "alliance-scans-nelson-pendle": {
+  "id": 235,
+  "slug": "alliance-scans-nelson-pendle",
+  "path": "medical-services-nelson-pendle/alliance-scans-nelson-pendle",
+  "title": "Alliance Scans Nelson & Pendle",
+  "fields": {
+   "hero_title": "Alliance Scans",
+   "hero_subtitle": "Our advanced scan services deliver reliable results and personalised advice, empowering you to monitor your health effectively and feel reassured about your care.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-1.jpg",
+   "banner": "BOOK YOUR ALLIANCE SCANS TODAY!",
+   "body": "<h3>Alliance Scans in Nelson & Pendle</h3>\n<p>Our Alliance Scans in Nelson & Pendle provides advanced imaging solutions, including contrast-enhanced scans, to help detect and assess a wide range of health conditions. This service is suitable for individuals of all ages, offering precise diagnostic insights that support timely and effective healthcare decisions. Whether you need a scan as part of routine monitoring, follow-up care, or to investigate a specific health concern, our experienced team is here to guide you through every step of the process. At Wellness @ The Clinic, we combine state-of-the-art technology with professional, compassionate care, ensuring your comfort and privacy throughout your visit. Choosing our scan services means accessing a trusted, patient-focused approach to diagnostics, giving you confidence in your health and the care you receive. Learn more about our other <a href=\"https://www.wellnessattheclinic.com/medical-services-nelson-pendle/\">Medical Services</a> or find out <a href=\"https://www.wellnessattheclinic.com/about-wellness-clinic-nelson-pendle/\">about our clinic</a> and the team who will be supporting your care.</p>\n<h3>Key Benefits of Alliance Scans in Nelson & Pendle at Wellness @ The Clinic</h3>\n<ul>\n<li><strong>Advanced Diagnostic Imaging</strong><br />Our contrast-enhanced scans provide detailed, high-quality images that help detect and evaluate a wide range of health conditions with precision. At Wellness @ The Clinic, we are proud to provide trusted Alliance Scans in Nelson & Pendle, giving patients access to advanced diagnostic imaging close to home.</li>\n<li><strong>Early Detection & Informed Decisions</strong><br />By offering clear insights into your health, our scans support early diagnosis and empower you and your clinician to make timely, well-informed treatment decisions.</li>\n<li><strong>Comfort-Focused Experience</strong><br />We prioritise your comfort and privacy throughout the scanning process, ensuring a professional and reassuring experience from start to finish.</li>\n<li><strong>Fast, Accurate Results</strong><br />Our efficient service delivers prompt and reliable results, helping to reduce uncertainty and guide next steps in your care.</li>\n<li><strong>Personalised Support</strong><br />Our experienced radiology team takes the time to explain procedures and findings, providing tailored advice and answering any questions you may have.</li>\n<li><strong>Trusted, Patient-Centred Service</strong><br />At Wellness @ The Clinic, we combine cutting-edge technology with compassionate care, maintaining a strong reputation for reliability, professionalism, and patient-focused outcomes.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What is a contrast scan?",
+     "a": "A contrast scan uses a special dye to improve the visibility of certain areas in your body during imaging, helping to provide more detailed and accurate results."
+    },
+    {
+     "q": "Who can have a contrast scan?",
+     "a": "<p>Contrast scans are suitable for most adults and children, but our team will review your medical history to ensure it is safe and appropriate for you.</p>"
+    },
+    {
+     "q": "How should I prepare for my scan?",
+     "a": "<p>Preparation varies depending on the type of scan. Our team will give you clear instructions, which may include fasting or avoiding certain medications beforehand.</p>"
+    },
+    {
+     "q": "Is the contrast dye safe?",
+     "a": "<p>Yes. The contrast agents we use are generally very safe. Our clinicians screen for allergies or kidney-related issues beforehand to minimize any risk.</p>"
+    },
+    {
+     "q": "How long does the scan take?",
+     "a": "<p>Most scans take between 20 and 60 minutes, depending on the area being examined and whether contrast is used.</p>"
+    },
+    {
+     "q": "Will the scan be uncomfortable?",
+     "a": "<p>We aim to make the experience as comfortable as possible. Some patients may feel a brief warm sensation when the contrast is injected, but this usually passes quickly.</p>"
+    },
+    {
+     "q": "When will I get my results?",
+     "a": "<p>Results are typically available within a few days. Our team will contact you promptly and discuss the findings with you or your referring clinician.</p>"
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/1.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/2.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "blood-tests-nelson-pendle": {
+  "id": 232,
+  "slug": "blood-tests-nelson-pendle",
+  "path": "medical-services-nelson-pendle/blood-tests-nelson-pendle",
+  "title": "Blood Tests Nelson & Pendle",
+  "fields": {
+   "hero_title": "Blood Tests",
+   "hero_subtitle": "Our comprehensive blood test service offers fast, reliable results and expert guidance, helping you take proactive steps towards better health and empowering you to feel your best.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Untitled-design-13.png",
+   "banner": "BOOK YOUR BLOOD TESTS TODAY!",
+   "body": "<h3>Private Blood Tests in Nelson & Pendle</h3>\n<p>At Wellness @ The Clinic, we provide reliable Blood Tests in Nelson & Pendle as part of our <a href=\"https://www.wellnessattheclinic.com/medical-services-nelson-pendle/\">specialist medical services</a> designed to support your overall well-being. Our heart health assessments help you take proactive steps in understanding and maintaining cardiovascular wellness, while our routine syphilis testing ensures peace of mind through discreet and professional sexual health screening.</p>\n<h3>Benefits of Blood Tests in Nelson & Pendle at Wellness @ The Clinic</h3>\n<ul>\n<li><strong>Proactive Heart Health Monitoring</strong><br />Our heart health services empower you to take control of your cardiovascular well-being, offering valuable insights that help with early detection and prevention of potential concerns.</li>\n<li><strong>Discreet & Reliable STI Screening</strong><br />We provide confidential and professional syphilis testing, giving you reassurance and clarity with results you can trust, all handled with sensitivity and discretion.</li>\n<li><strong>Energy & Wellness Support</strong><br />Vitamin B12 testing helps identify deficiencies that may contribute to fatigue, low mood, or reduced energy, enabling you to restore balance and feel your best.</li>\n<li><strong>Fast Results & Clear Guidance</strong><br />With efficient testing and swift turnaround times, you’ll gain clear answers quickly, supported by expert advice to help you take the right next steps for your health.</li>\n<li><strong>Personalised, Compassionate Care</strong><br />Every service is delivered by experienced clinicians who take the time to listen, understand, and provide tailored recommendations with your comfort and privacy in mind.</li>\n</ul>\n<p><strong>Trusted Local Healthcare Provider</strong><br />At Wellness @ The Clinic, we’re known for delivering high-quality, patient-focused services that prioritise your health, dignity, and peace of mind. We’re proud to be a trusted provider of Blood Tests in Nelson & Pendle, helping our community access reliable, compassionate healthcare.",
+   "faqs": [
+    {
+     "q": "Who can book these tests?",
+     "a": "Anyone over the age of 18 can book our private health tests. You don’t need a GP referral, and all services are open to both new and existing patients."
+    },
+    {
+     "q": "Do I need to prepare for the tests?",
+     "a": "For most of our blood tests, no special preparation is required. However, if fasting or specific instructions are needed, we’ll let you know at the time of booking."
+    },
+    {
+     "q": "How long will it take to get my results?",
+     "a": "<p>Results are usually available within a few days, depending on the type of test. Our team will contact you promptly and explain your results in detail.</p>"
+    },
+    {
+     "q": "Are my results confidential?",
+     "a": "<p>Yes. All of our services, including STI testing, are strictly confidential. Your privacy is always our top priority.</p>"
+    },
+    {
+     "q": "What happens if my results show something abnormal?",
+     "a": "<p>If anything out of the ordinary is detected, our clinicians will discuss your results with you, provide clear guidance, and recommend the next steps, which may include further tests, treatment, or referral.</p>"
+    },
+    {
+     "q": "Can I combine different tests in one appointment?",
+     "a": "<p>Yes. Many patients choose to have multiple tests carried out during a single visit for convenience. Our team can help you decide what’s right for you.</p>"
+    },
+    {
+     "q": "How do I book an appointment?",
+     "a": "<p>You can book directly with us by phone or online. Our friendly reception team will help find a time that works best for you.</p>"
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/BT-1.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/BT-2.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "massage-therapy-nelson-pendle": {
+  "id": 203,
+  "slug": "massage-therapy-nelson-pendle",
+  "path": "wellbeing-services-nelson-pendle/massage-therapy-nelson-pendle",
+  "title": "Massage Therapy Nelson & Pendle",
+  "fields": {
+   "hero_title": "Massage Therapy",
+   "hero_subtitle": "Let us create a personalised experience to help your body heal, unwind, and thrive.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-13.png",
+   "banner": "BOOK YOUR MASSAGE TODAY!",
+   "body": "<h3>Massage Therapy in Nelson & Pendle</h3>\n<p>Our massage therapy Nelson & Pendle services are designed to support your overall wellbeing, offering relaxation, stress relief, and muscle rejuvenation in a calm and professional setting. Whether you prefer a targeted back massage, a full-body holistic treatment, or specialised techniques such as deep tissue, hot stone, or Indian head massage, our skilled therapists tailor each session to your individual needs. At Wellness @ The Clinic, we prioritise your comfort and health, ensuring every massage is delivered with care and expertise. Our approach combines professional knowledge with a compassionate, personalised touch, helping you feel refreshed, balanced, and revitalised.</p>\n<p>To explore more of our wellbeing treatments, visit our <a href=\"https://www.wellnessattheclinic.com/wellbeing-services-nelson-pendle/\">Wellbeing Services</a> page.</p>\n<h3>How Massage Therapy in Nelson & Pendle Supports Your Wellbeing</h3>\n<ul>\n<li><strong>Improved Circulation</strong><br />Massage stimulates blood flow, which helps deliver oxygen and essential nutrients to your cells more efficiently. At the same time, it supports the removal of toxins and metabolic waste, promoting healthier tissues and speeding up recovery from fatigue or injury.</li>\n<li><strong>Relief for Tight Muscles and Persistent Aches</strong><br />Deep tissue and sports massage techniques target areas of tension — often felt as \"knots\" — breaking down adhesions in muscle fibres. This helps relieve chronic discomfort, ease stiffness, and restore natural muscle function, leaving you feeling looser and lighter.</li>\n<li><strong>Release of Nerve Compression</strong><br />Massage can alleviate pressure on nerves caused by tight muscles or structural imbalances. Conditions like <strong>sciatica</strong> and <strong>carpal tunnel syndrome</strong> may benefit from targeted therapy that releases trapped nerves, reduces numbness, and improves overall nerve function.</li>\n<li><strong>Greater Flexibility & Range of Motion</strong><br />By reducing muscle tightness and improving joint mobility, massage therapy sessions in Nelson & Pendle sessions support better posture and increased flexibility. Whether you’re an athlete or simply want to move more freely in daily life, enhanced mobility reduces injury risk and improves functional movement.</li>\n<li><strong>Enhanced Energy & Vitality</strong><br />Regular massage supports your body’s natural rhythms, reducing fatigue and rebalancing the nervous system. Clients often report feeling refreshed, energised, and mentally clearer after treatment — a natural boost without stimulants or medication.</li>\n<li><strong>Support for Healing Injuries & Scar Tissue</strong><br />Certain massage techniques help soften and break down scar tissue from previous injuries or surgeries. This can promote better alignment of healed fibres in muscles, tendons, and ligaments, improving mobility and reducing long-term discomfort.</li>\n<li><strong>Reduces Stress, Anxiety & Enhances Mental Wellbeing</strong><br />Massage isn’t just physical — it’s deeply calming for the mind. By lowering cortisol (the stress hormone) and increasing serotonin and dopamine levels, it helps ease anxiety, lift mood, and promote better sleep. Many clients describe massage as a reset for both body and mind.</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What types of massage therapies do you offer?",
+     "a": "We offer a wide range of treatments, including Sports Rehabilitation Massage, Deep Tissue Massage, Swedish Massage, Reflexology, Reiki, and other complementary therapies. Each session can be adapted to suit your specific needs and preferences."
+    },
+    {
+     "q": "How do I know which therapy is right for me?",
+     "a": "Our experienced therapists will discuss your goals, medical history, and any areas of concern during your initial consultation, then recommend a personalised treatment plan to help you achieve the best possible results."
+    },
+    {
+     "q": "Do I need a GP referral for massage therapy?",
+     "a": "<p>No, you can book an appointment directly with us without a GP referral. If you have a specific medical condition, it’s helpful to share details so we can ensure treatment is safe and effective.</p>"
+    },
+    {
+     "q": "What should I wear or bring to my appointment?",
+     "a": "<p>For massage, you may be asked to undress to your comfort level, but you will always be properly draped during treatment. For reflexology or Reiki, you can usually remain fully clothed. Feel free to bring any relevant medical information you’d like to discuss with your therapist.</p>"
+    },
+    {
+     "q": "How long does a typical session last?",
+     "a": "<p>Sessions usually last between 30 and 60 minutes, depending on the type of therapy and your needs. Your therapist will advise on the ideal duration to get the best benefits from your treatment.</p>"
+    },
+    {
+     "q": "Is massage safe for everyone?",
+     "a": "<p>In most cases, yes. However, if you have certain medical conditions (e.g., deep vein thrombosis, infectious skin conditions, or recent surgery), massage may not be suitable. We will complete a thorough health questionnaire before treatment to make sure it’s safe for you.</p>"
+    },
+    {
+     "q": "How often should I have massage or complementary therapy?",
+     "a": "<p>This depends on your goals. Some clients book weekly sessions for ongoing pain relief or stress management, while others come monthly for general wellbeing. Your therapist can recommend a schedule that suits your lifestyle and health objectives.</p>"
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/MT2.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/MT1.jpg"
+   ],
+   "options_heading": "Our Massage Therapy Services in Nelson & Pendle",
+   "options_intro": "Choose from a range of express treatments or let our qualified health professionals create you a tailored plan according to your needs",
+   "options": [
+    {
+     "title": "Aromatherapy Massage",
+     "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/AM.jpg"
+    },
+    {
+     "title": "Deep Tissue",
+     "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/DT.jpg"
+    },
+    {
+     "title": "Full Body Holistic",
+     "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/FBH.jpg"
+    },
+    {
+     "title": "Reflexology",
+     "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/R.jpg"
+    },
+    {
+     "title": "Indian Head Massage",
+     "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/IHM.jpg"
+    },
+    {
+     "title": "Sports Massage",
+     "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/SM.jpg"
+    }
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "wellbeing-services-nelson-pendle": {
+  "id": 201,
+  "slug": "wellbeing-services-nelson-pendle",
+  "path": "wellbeing-services-nelson-pendle",
+  "title": "Wellbeing Services Nelson & Pendle",
+  "fields": {
+   "intro_title": "Wellbeing Services Nelson & Pendle",
+   "intro_subtitle": "",
+   "intro": "<p><strong><em>Rebalance. Restore. Rejuvenate.</em></strong></p>\n<p>At <strong>Wellness @ The Clinic</strong>, we go beyond traditional healthcare to support your whole-person wellbeing. Our dedicated team offers a wide range of complementary, aesthetic, and therapeutic treatments designed to help you feel your best — inside and out. By combining professional medical knowledge with holistic approaches, we ensure every patient receives the personalised care they deserve.</p>",
+   "body_title": "Comprehensive Wellbeing Services in Nelson & Pendle",
+   "body_subtitle": "",
+   "body": "<p><strong>Our Wellbeing Services in Nelson & Pendle</strong> are designed to support every stage of your health journey. Whether you are seeking relaxation, stress relief, or energy restoration, our therapies are tailored to meet your needs. Popular treatments include BeYouthful therapies, massage services that can be provided in your home, and traditional methods such as cupping. Each treatment is delivered with compassion and care, helping you feel rejuvenated, restored, and confident.</p>\n<p>For patients who want a more structured approach, we also offer a Wellness Course of Treatments. These programmes combine multiple therapies over time to maximise results and create lasting improvements in your health and wellbeing, in line with <a href=\"https://www.who.int/data/gho/data/major-themes/health-and-well-being\">World Health Organization wellbeing guidance</a>. From facials and massage to energy-balancing therapies, our clinic is proud to provide options that nurture both mind and body.</p>\n<p>What sets Wellness @ The Clinic apart is our integrated philosophy. We believe that true wellness is not only about treating the body, but also about addressing emotional health, confidence, and lifestyle. By offering aesthetic services alongside therapeutic treatments, we provide a unique space where patients can access holistic care under one roof.</p>\n<p>Our clinic is proud to serve the Nelson & Pendle community, offering accessible and effective wellbeing services close to home. Every individual is welcomed with respect and understanding, and we are committed to helping you achieve balance, vitality, and lasting health.</p>\n<p>When you choose Wellness @ The Clinic, you’re not just booking a treatment — you’re joining a supportive environment where your overall wellbeing comes first.</p>"
+  },
+  "template": "templates/template-services.php",
+  "cards": [
+   {
+    "match": "beyouthful-therapies",
+    "title": "BeYouthful Therapies",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-16.png"
+   },
+   {
+    "match": "wellness-course-of-treatments",
+    "title": "Wellness Course Of Treatments",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-15.png"
+   },
+   {
+    "match": "home-visit-massage-therapy",
+    "title": "Home Visit Massage Therapy",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-12.png"
+   },
+   {
+    "match": "cupping",
+    "title": "Cupping",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-10.png"
+   },
+   {
+    "match": "express-treatments",
+    "title": "Express Treatments",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/08/Untitled-design.png"
+   },
+   {
+    "match": "facials",
+    "title": "Facials",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-11.png"
+   },
+   {
+    "match": "massage-therapy",
+    "title": "Massage Therapy",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-13.png"
+   },
+   {
+    "match": "pendle-therapy-services",
+    "title": "Pendle Therapy Services",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-14.png"
+   }
+  ]
+ },
+ "medical-services-nelson-pendle": {
+  "id": 199,
+  "slug": "medical-services-nelson-pendle",
+  "path": "medical-services-nelson-pendle",
+  "title": "Medical Services Nelson & Pendle",
+  "fields": {
+   "intro_title": "Our Medical Services in Nelson & Pendle",
+   "intro_subtitle": "Expert Care for Nelson & Pendle Patients",
+   "intro": "<p>Welcome to Wellness @ The Clinic — your trusted provider of Medical Services Nelson & Pendle. We are a multidisciplinary wellness centre founded by a dedicated team of healthcare professionals. Our mission is to provide compassionate, high-quality care through a holistic approach that recognises the connection between mind and body. We believe that true health is more than the absence of illness — it’s about achieving balance, vitality, and lasting wellbeing.</p>",
+   "body_title": "Medical Services Nelson & Pendle",
+   "body_subtitle": "Comprehensive Medical Services in Nelson & Pendle for Body & Mind",
+   "body": "<p>At our clinic, we bring together a diverse range of medical services and wellness treatments under one roof, making it easy and convenient for our patients to access the care they need. Whether you’re seeking routine health checks, private GP consultations, diagnostic testing, or support with a long-term condition, our medical team is here to guide you. Alongside traditional healthcare, we also provide complementary therapies designed to promote relaxation, reduce stress, and improve overall quality of life.</p>\n<p>We are proud to serve the Nelson & Pendle community, offering accessible and effective care tailored to each individual. Every patient who visits our clinic is treated with respect, compassion, and understanding. Our goal is not only to address immediate health concerns, but also to help patients build healthy habits that support long-term wellbeing.</p>\n<p>What makes Wellness @ The Clinic unique is our truly integrated approach. By combining evidence-based medical practice with <a href=\"https://www.who.int/data/gho/data/major-themes/health-and-well-being\">health & well-being standards from the World Health Organization</a>, we create personalised treatment plans that reflect your lifestyle and goals. From blood tests and GP services to massage, facials, and wellbeing treatments, we offer comprehensive care for both body and mind.</p>\n<p>When you choose our Medical Services in Nelson & Pendle, you’re choosing more than just a healthcare provider — you’re joining a supportive environment committed to your journey towards better health. Discover how Wellness @ The Clinic can help you achieve balance, confidence, and lasting vitality.</p>"
+  },
+  "template": "templates/template-services.php",
+  "cards": [
+   {
+    "match": "alliance-scans",
+    "title": "Alliance Scans",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-1.jpg"
+   },
+   {
+    "match": "blood-tests",
+    "title": "Blood Tests",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Untitled-design-13.png"
+   },
+   {
+    "match": "circumcision",
+    "title": "Circumcision",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-2.jpg"
+   },
+   {
+    "match": "diabetes-clinic",
+    "title": "Diabetes Clinic",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images.png"
+   },
+   {
+    "match": "ear-wax-removal",
+    "title": "Ear Wax Removal",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-1.png"
+   },
+   {
+    "match": "medical-examinations",
+    "title": "Medical Examinations",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-3.png"
+   },
+   {
+    "match": "vitamin-clinic",
+    "title": "Vitamin Clinic",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images.jpg"
+   },
+   {
+    "match": "minor-surgery",
+    "title": "Minor Surgery",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-4.png"
+   },
+   {
+    "match": "podiatry",
+    "title": "Podiatry",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-5.png"
+   },
+   {
+    "match": "private-gp-services",
+    "title": "Private GP Service",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-7.png"
+   },
+   {
+    "match": "taxi-medicals",
+    "title": "Taxi Medicals",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-8.png"
+   }
+  ]
+ },
+ "private-gp-services-nelson-pendle": {
+  "id": 182,
+  "slug": "private-gp-services-nelson-pendle",
+  "path": "medical-services-nelson-pendle/private-gp-services-nelson-pendle",
+  "title": "Private GP Services Nelson & Pendle",
+  "fields": {
+   "hero_title": "Private GP Service",
+   "hero_subtitle": "Our GP service is designed to cater to a vast array of health needs, making quality healthcare accessible for every member of our community.",
+   "hero_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-7.png",
+   "banner": "BOOK YOUR GP APPOINTMENT TODAY!",
+   "body": "<h3>Private GP Services in Nelson & Pendle</h3>\n<p>Our Private GP Services in Nelson & Pendle are designed to cater to a vast array of health needs, making quality healthcare accessible for every member of our community. This service is suitable for everyone, irrespective of age or life stage. Whether you’re grappling with a specific health concern, need a routine check-up, or require management for a health condition, we’re here to help.</p>\n<p>In addition to our GP consultations, we’re excited to offer <a href=\"https://www.wellnessattheclinic.com/medical-services-nelson-pendle/blood-tests/\">private blood tests</a> and <a>medical examinations</a>, providing a comprehensive healthcare solution for our patients.</p>\n<p>At Wellness @ The Clinic, we’ve earned a strong reputation in the local community. When you choose our services, you’re selecting a healthcare provider that values you as an individual and prioritizes your comfort and health. Our approach is professional and compassionate, ensuring that every patient receives the best possible care. We’re committed to your well-being, and we’re always ready to address any questions or concerns you may have.</p>\n<h3>Benefits of Our Private GP Services in Nelson & Pendle</h3>\n<ul>\n<li>\n<p><strong>Accessible, Inclusive Care for All Ages</strong><br />Our Private GP Services in Nelson & Pendle are designed to support individuals and families at every life stage — from infants to older adults — making us a reliable choice for comprehensive, continuous care.</p>\n</li>\n<li>\n<p><strong>Holistic Health Support</strong><br />Whether you’re seeking help for a specific concern, need regular monitoring of a long-term condition, or simply want a routine check-up, we provide a full spectrum of general practice services tailored to your needs.</p>\n</li>\n<li>\n<p><strong>Private Blood Tests & Scan Referrals</strong><br />We offer fast access to private blood tests and diagnostic scan referrals, helping to reduce waiting times and allowing for quicker diagnosis and treatment planning.</p>\n</li>\n<li>\n<p><strong>Continuity and Personalised Care</strong><br />Our patients benefit from seeing the same trusted clinicians over time, promoting continuity of care and more personalised treatment strategies based on your individual history and health goals.</p>\n</li>\n<li>\n<p><strong>Professional, Compassionate Team</strong><br />We combine clinical excellence with a warm, empathetic approach. Our experienced GPs and support staff treat every patient with dignity and respect, fostering a positive and supportive care environment.</p>\n</li>\n<li>\n<p><strong>Strong Community Reputation</strong><br />Wellness @ The Clinic is recognised in the local area for delivering high-quality, patient-focused care. Our trusted reputation is built on reliability, professionalism, and positive patient outcomes.</p>\n</li>\n<li>\n<p><strong>Shorter Waiting Times & Flexible Appointments</strong><br />Compared to NHS waiting times, our private service can offer faster access to appointments, investigations, and follow-up — ideal for those seeking timely healthcare solutions.</p>\n</li>\n<li>\n<p><strong>Clear Communication & Ongoing Support</strong><br />We ensure that patients fully understand their health and treatment options. Our team is always available to answer questions, provide follow-up, and offer reassurance when it’s most needed.</p>\n</li>\n<li>\n<p><strong>Patient-Centred Environment</strong><br />Your comfort, privacy, and wellbeing are our top priorities. We offer a calm, well-equipped setting designed to make your visits as stress-free and efficient as possible.</p>\n</li>\n</ul>",
+   "faqs": [
+    {
+     "q": "What services do you offer at your GP clinic?",
+     "a": "We provide a wide range of general practice services, including consultations for acute and chronic conditions, routine health checks, private blood tests, and referrals for private diagnostic scans. We support patients of all ages and health backgrounds."
+    },
+    {
+     "q": "Do I need to be registered with the NHS to use your services?",
+     "a": "No. Our private GP services are available to everyone, regardless of whether you’re registered with an NHS GP. You can use our services alongside your NHS care if you wish."
+    },
+    {
+     "q": "Can I use your service if I already have an NHS GP?",
+     "a": "<p>Yes, absolutely. Many patients choose to see us for faster appointments, second opinions, or additional services such as private blood tests or scans. Your NHS registration remains unaffected.</p>"
+    },
+    {
+     "q": "How quickly can I get an appointment?",
+     "a": "<p>We offer flexible appointment scheduling and aim to provide same-day or next-day appointments whenever possible, helping you avoid long waits.</p>"
+    },
+    {
+     "q": "How much does a GP appointment cost?",
+     "a": "<p>Our consultation fees are transparent and competitive. Please contact the clinic directly or check on our website for up-to-date pricing on consultations, blood tests, and referrals.</p>"
+    },
+    {
+     "q": "Can I get a prescription from a private GP?",
+     "a": "<p>Yes. If clinically appropriate, your GP can issue a private prescription, which you can take to any pharmacy. Please note that private prescriptions are not subsidised by the NHS.</p>"
+    },
+    {
+     "q": "Do you see children and families?",
+     "a": "<p>Yes, we welcome patients of all ages, including infants, children, and adolescents. We’re proud to offer family-focused care across all generations.</p>"
+    }
+   ],
+   "gallery": [
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/PGP-1.jpg",
+    "https://www.wellnessattheclinic.com/wp-content/uploads/2025/10/PGP-2.jpg"
+   ]
+  },
+  "template": "templates/template-service.php"
+ },
+ "home": {
+  "id": 35,
+  "slug": "home",
+  "path": "",
+  "title": "Home",
+  "fields": {
+   "panel1_title": "Wellness Medical Services",
+   "panel1_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/08/Untitled-design-2.png",
+   "panel2_title": "Wellness Wellbeing Services",
+   "panel2_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/08/Untitled-design.png",
+   "popular_heading": "Popular Treatments",
+   "popular_intro": "Wellness clinic Nelson & Pendle is a multidisciplinary centre founded by qualified healthcare professionals. Passionate about holistic care, our clinicians and therapists treat both mind and body to optimise health for every client. According to the<a href=\"https://bhma.org\"> British Holistic Medical Association</a>, integrated care combining mental and physical therapies can improve overall wellbeing.",
+   "features": [
+    {
+     "title": "Expert Professionals",
+     "text": "Therapies at Wellness clinic Nelson & Pendle administered by expert healthcare professionals"
+    },
+    {
+     "title": "Safe Environment",
+     "text": "High quality treatments provided in a safe, clinical environment"
+    },
+    {
+     "title": "Tailored Treatments",
+     "text": "Tailored treatment plans to help optimise your wellbeing"
+    },
+    {
+     "title": "Local",
+     "text": "Just off Junction 13 M65 & minutes away from Nelson Town Centre"
+    }
+   ],
+   "about_heading": "Comprehensive Wellness Care for Body & Mind in Nelson & Pendle",
+   "about_subheading": "Medical and Wellbeing Services at Wellness @ The Clinic",
+   "about_text": "At Wellness @ The Clinic, we combine trusted medical expertise with restorative wellbeing therapies under one roof. Whether you need a private GP, blood tests, vitamin drips, massage, facials, or cupping, our qualified clinicians and therapists deliver safe, results-driven care. With over 200 5★ reviews, clients across Lancashire choose us for comprehensive, personalised health support.",
+   "about_image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/08/wellness-dark-3.png-1-e1754207649190.webp",
+   "about_photo": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/08/Untitled-design-2.png"
+  },
+  "template": "templates/template-home.php",
+  "popular": [
+   {
+    "match": "massage-therapy",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-13.png",
+    "title": "Massage Therapy",
+    "text": "Let us create a personalised experience to help your body heal, unwind, and thrive."
+   },
+   {
+    "match": "private-gp-services",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-7.png",
+    "title": "Private GP Service",
+    "text": "Our GP service is designed to cater to a vast array of health needs, making quality healthcare accessible for every member of our community."
+   },
+   {
+    "match": "taxi-medicals",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-8.png",
+    "title": "Taxi Medicals",
+    "text": "Receive a comprehensive medical assessment designed to evaluate your overall health and ensure you meet the fitness requirements for professional driving, with guidance tailored to your specific needs."
+   },
+   {
+    "match": "vitamin-clinic",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-9.png",
+    "title": "Vitamin Clinic",
+    "text": "Receive a personalised wellness assessment with expert guidance, designed to optimise your health and energy through targeted vitamin shots, drips, and booster therapies tailored to your individual needs."
+   },
+   {
+    "match": "pendle-therapy-services",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-14.png",
+    "title": "Pendle Therapy Services",
+    "text": "Enjoy a tailored sports massage session with expert therapists, designed to enhance muscle recovery, reduce tension, and support overall physical wellbeing through techniques customised to your individual needs."
+   },
+   {
+    "match": "ear-wax-removal",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-1.png",
+    "title": "Ear Wax Removal",
+    "text": "Allow us to offer a gentle and professional consultation, ensuring your ear care is safe, effective, and tailored to your needs."
+   },
+   {
+    "match": "circumcision",
+    "image": "https://www.wellnessattheclinic.com/wp-content/uploads/2025/09/Wellness-images-2.jpg",
+    "title": "Circumcision",
+    "text": "Let us provide a safe and compassionate experience, ensuring your child’s procedure is gentle, comfortable, and professionally managed."
+   }
+  ]
+ }
+}
