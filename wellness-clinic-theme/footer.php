@@ -48,7 +48,7 @@ $about = wac_pages_by_template( 'template-about.php' );
 				wp_nav_menu( array( 'theme_location' => 'footer_quick', 'container' => false, 'depth' => 1 ) );
 			} else {
 				echo '<ul><li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li>';
-				foreach ( array_merge( wac_hubs(), $about, wac_pages_by_template( 'template-contact.php' ) ) as $page ) {
+				foreach ( array_merge( wac_hubs(), $about, wac_pages_by_template( 'template-contact.php' ), wac_pages_by_template( 'template-areas.php' ) ) as $page ) {
 					$label = 'templates/template-about.php' === get_page_template_slug( $page ) ? 'About' : wac_short_title( $page );
 					echo '<li><a href="' . esc_url( get_permalink( $page ) ) . '">' . esc_html( $label ) . '</a></li>';
 				}

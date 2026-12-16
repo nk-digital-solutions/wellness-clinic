@@ -83,6 +83,60 @@ function wacseo_update_parent( $parent_id ) {
 	wp_update_post( array( 'ID' => $parent_id, 'post_content' => wp_slash( $html ) ) );
 }
 
+/**
+ * Put "Areas We Cover" in the footer. Returns true if the link is there.
+ *
+ * The new theme uses a menu. The current site's Quicklinks are typed into a content block,
+ * so the link is added after "Contact" in that block.
+ */
+function wacseo_footer_link( $parent_id ) {
+	if ( 'publish' !== get_post_status( $parent_id ) ) {
+		return false;
+	}
+	$url   = get_permalink( $parent_id );
+	$found = false;
+
+	$locations = get_nav_menu_locations();
+	if ( ! empty( $locations['footer_quick'] ) && wp_get_nav_menu_object( $locations['footer_quick'] ) ) {
+		$items = (array) wp_get_nav_menu_items( $locations['footer_quick'] );
+		if ( ! in_array( (int) $parent_id, array_map( 'intval', wp_list_pluck( $items, 'object_id' ) ), true ) ) {
+			wp_update_nav_menu_item( $locations['footer_quick'], 0, array(
+				'menu-item-type'      => 'post_type',
+				'menu-item-object'    => 'page',
+				'menu-item-object-id' => $parent_id,
+				'menu-item-title'     => 'Areas We Cover',
+				'menu-item-status'    => 'publish',
+			) );
+		}
+		$found = true;
+	}
+
+	foreach ( wacseo_quicklink_blocks() as $block ) {
+		if ( false !== strpos( $block->post_content, '/areas-we-cover/' ) ) {
+			$found = true;
+			continue;
+		}
+		$content = preg_replace(
+			'#<a [^>]*href="[^"]*/contact/?"[^>]*>\s*Contact\s*</a>#',
+			'$0<br />' . "\n" . '<a href="' . esc_url( $url ) . '">Areas We Cover</a>',
+			$block->post_content,
+			1,
+			$count
+		);
+		if ( $count ) {
+			wp_update_post( array( 'ID' => $block->ID, 'post_content' => wp_slash( $content ) ) );
+			$found = true;
+		}
+	}
+	return $found;
+}
+
+/** Content blocks holding the footer's Quicklinks list. */
+function wacseo_quicklink_blocks() {
+	global $wpdb;
+	return $wpdb->get_results( "SELECT ID, post_content FROM {$wpdb->posts} WHERE post_status = 'publish' AND post_type <> 'revision' AND post_content LIKE '%Quicklinks%'" ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+}
+
 /** Create the pages for one area group. Existing pages are left as they are. */
 function wacseo_create_group( $index, $status ) {
 	$data = wacseo_locations();
@@ -131,6 +185,9 @@ function wacseo_create_group( $index, $status ) {
 	}
 
 	wacseo_update_parent( $parent );
+	if ( 'publish' === $status && ! wacseo_footer_link( $parent ) ) {
+		echo '<div class="notice notice-warning"><p>Could not find the footer Quicklinks. Please add the Areas We Cover link by hand.</p></div>';
+	}
 	return $count;
 }
 
@@ -145,6 +202,13 @@ function wacseo_remove_locations() {
 	) );
 	foreach ( $ids as $id ) {
 		wp_trash_post( $id );
+	}
+	// Take the footer link out again.
+	foreach ( wacseo_quicklink_blocks() as $block ) {
+		$content = preg_replace( '#<br />\s*<a href="[^"]*/areas-we-cover/">Areas We Cover</a>#', '', $block->post_content, -1, $removed );
+		if ( $removed ) {
+			wp_update_post( array( 'ID' => $block->ID, 'post_content' => wp_slash( $content ) ) );
+		}
 	}
 	return count( $ids );
 }
