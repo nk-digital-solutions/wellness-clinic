@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Wellness Clinic SEO Setup
- * Description: Fills the Yoast SEO title, description and focus keyphrase for the clinic's pages, with undo, and creates location pages. Deactivate after use.
- * Version: 1.3.0
+ * Description: Fills the Yoast SEO title, description and focus keyphrase for the clinic's pages, with undo, and creates location pages. 
+ * Version: 1.4.0
  * Author: NK Digital Solutions
  */
 

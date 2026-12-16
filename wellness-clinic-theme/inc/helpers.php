@@ -79,20 +79,6 @@ function wac_card_image( $post_id, $key = 'card_image' ) {
 	return $image ? $image : wac_field( 'hero_image', $post_id );
 }
 
-/** Fallback header menu: one category with its services as a dropdown. */
-function wac_hub_menu( $hub ) {
-	if ( ! $hub ) {
-		return;
-	}
-	$active = is_page( $hub->ID ) || in_array( $hub->ID, get_post_ancestors( get_queried_object_id() ), true );
-	echo '<ul class="menu"><li class="menu-item menu-item-has-children' . ( $active ? ' current-menu-ancestor' : '' ) . '">';
-	echo '<a href="' . esc_url( get_permalink( $hub ) ) . '">' . esc_html( wac_short_title( $hub ) ) . '</a><ul class="sub-menu">';
-	foreach ( wac_services( $hub->ID ) as $page ) {
-		echo '<li class="menu-item"><a href="' . esc_url( get_permalink( $page ) ) . '"' . ( is_page( $page->ID ) ? ' aria-current="page"' : '' ) . '>' . esc_html( wac_short_title( $page ) ) . '</a></li>';
-	}
-	echo '</ul></li></ul>';
-}
-
 function wac_tel_link( $phone ) {
 	return 'tel:' . preg_replace( '/[^0-9+]/', '', $phone );
 }

@@ -6,6 +6,13 @@
 
 defined( 'ABSPATH' ) || exit;
 
+// Town page styling on themes that do not include it themselves.
+add_action( 'wp_enqueue_scripts', function () {
+	if ( is_page() && get_post_meta( get_queried_object_id(), '_wacseo_location', true ) && ! wp_style_is( 'wac-location', 'registered' ) ) {
+		wp_enqueue_style( 'wacseo-location', plugins_url( 'location.css', __FILE__ ), array(), '1.4.0' );
+	}
+}, 20 );
+
 function wacseo_locations() {
 	return json_decode( (string) file_get_contents( __DIR__ . '/locations.json' ), true );
 }
@@ -16,7 +23,7 @@ function wacseo_treatment_list( $treatments, $medical ) {
 	foreach ( $treatments as $t ) {
 		$page = $t['medical'] === $medical ? get_page_by_path( $t['path'] ) : null;
 		if ( $page ) {
-			$html .= '<li><a href="' . esc_url( get_permalink( $page ) ) . '">' . esc_html( $t['name'] ) . '</a>: ' . esc_html( $t['line'] ) . "</li>\n";
+			$html .= '<li><a href="' . esc_url( get_permalink( $page ) ) . '">' . esc_html( $t['name'] ) . "</a></li>\n";
 		}
 	}
 	return $html ? "<ul>\n" . $html . '</ul>' : '';
@@ -33,28 +40,38 @@ function wacseo_town_url( $town ) {
 }
 
 function wacseo_town_content( $town, $treatments ) {
-	$t     = esc_html( $town['town'] );
+	$t      = esc_html( $town['town'] );
 	$by_key = array_column( $treatments, null, 'key' );
+	$book   = 'https://www.phorest.com/salon/wellnesstheclinicltd';
+	$map    = 'https://www.google.com/maps/dir/?api=1&amp;origin=' . rawurlencode( $town['town'] . ', Lancashire' ) . '&amp;destination=' . rawurlencode( 'Wellness @ The Clinic, 211-219 Leeds Road, Nelson BB9 8EH' );
 
-	$html  = '<h2>' . esc_html( $town['heading'] ) . "</h2>\n";
-	$html .= '<p>' . esc_html( $town['intro'] ) . "</p>\n";
-	$html .= '<h3>Getting here from ' . $t . "</h3>\n<p>" . esc_html( $town['travel'] ) . ' Our address is 211-219 Leeds Road, Nelson, BB9 8EH. ';
-	$html .= '<a href="https://www.google.com/maps/dir/?api=1&amp;origin=' . rawurlencode( $town['town'] . ', Lancashire' ) . '&amp;destination=' . rawurlencode( 'Wellness @ The Clinic, 211-219 Leeds Road, Nelson BB9 8EH' ) . '">Get directions from ' . $t . "</a>.</p>\n";
+	// Kept on one line so WordPress does not add stray paragraphs or line breaks.
+	$html  = '<div class="wl">';
+	$html .= '<div class="wl-hero"><span class="wl-eyebrow">Areas we cover: ' . $t . '</span><h1>' . esc_html( $town['heading'] ) . '</h1><p>' . esc_html( $town['intro'] ) . '</p>';
+	$html .= '<div class="wl-actions"><a class="wl-btn" href="' . $book . '">Book an appointment</a><a class="wl-btn wl-btn--line" href="tel:01282224501">Call 01282 224 501</a></div></div>';
 
-	$html .= '<h3>' . esc_html( $town['featured_heading'] ) . "</h3>\n<ul>\n";
+	$html .= '<div class="wl-section"><h2>' . esc_html( $town['featured_heading'] ) . '</h2><div class="wl-cards">';
 	foreach ( $town['featured'] as $item ) {
 		list( $key, $text ) = $item;
-		$page = get_page_by_path( $by_key[ $key ]['path'] );
-		$name = esc_html( $by_key[ $key ]['name'] );
-		$name = $page ? '<a href="' . esc_url( get_permalink( $page ) ) . '">' . $name . '</a>' : $name;
-		$html .= '<li><strong>' . $name . '</strong>: ' . esc_html( $text ) . "</li>\n";
+		$page  = get_page_by_path( $by_key[ $key ]['path'] );
+		$html .= '<div class="wl-card"><h3>' . esc_html( $by_key[ $key ]['name'] ) . '</h3><p>' . esc_html( $text ) . '</p>';
+		$html .= $page ? '<a href="' . esc_url( get_permalink( $page ) ) . '">Find out more</a></div>' : '</div>';
 	}
-	$html .= "</ul>\n<h3>Questions from " . $t . " patients</h3>\n";
+	$html .= '</div></div>';
+
+	$html .= '<div class="wl-section wl-split"><div class="wl-panel wl-panel--dark"><h2>Getting here from ' . $t . '</h2><p>' . esc_html( $town['travel'] ) . '</p><p>211-219 Leeds Road, Nelson, BB9 8EH</p>';
+	$html .= '<div class="wl-actions"><a class="wl-btn" href="' . $map . '">Get directions</a></div></div>';
+	$html .= '<div class="wl-panel"><h2>Questions from ' . $t . ' patients</h2>';
 	foreach ( $town['faqs'] as $faq ) {
-		$html .= '<h4>' . esc_html( $faq[0] ) . "</h4>\n<p>" . esc_html( $faq[1] ) . "</p>\n";
+		$html .= '<details><summary>' . esc_html( $faq[0] ) . '</summary><p>' . esc_html( $faq[1] ) . '</p></details>';
 	}
-	$html .= "<h3>All our treatments</h3>\n" . wacseo_treatment_list( $treatments, true ) . "\n" . wacseo_treatment_list( $treatments, false ) . "\n";
-	$html .= '<p><a href="https://www.phorest.com/salon/wellnesstheclinicltd">Book an appointment</a> or call <a href="tel:01282224501">01282 224 501</a>.</p>';
+	$html .= '</div></div>';
+
+	$html .= '<div class="wl-section wl-chips"><h2>All our treatments</h2>';
+	foreach ( array( 'Medical' => true, 'Wellbeing' => false ) as $label => $medical ) {
+		$html .= '<h3>' . $label . '</h3>' . str_replace( "\n", '', wacseo_treatment_list( $treatments, $medical ) );
+	}
+	$html .= '</div></div>';
 	return $html;
 }
 
@@ -169,8 +186,10 @@ function wacseo_create_towns( $status ) {
 			'post_content' => wp_slash( wacseo_town_content( $town, $treatments ) ),
 		);
 		if ( $existing ) {
-			// Replace only the plain page an earlier version of this plugin made.
-			if ( false === strpos( $existing->post_content, 'We also see patients from' ) ) {
+			// Refresh the design only if nobody has edited the page since the plugin wrote it.
+			$untouched = $existing->post_date_gmt === $existing->post_modified_gmt
+				|| md5( $existing->post_content ) === get_post_meta( $existing->ID, '_wacseo_hash', true );
+			if ( ! $untouched ) {
 				if ( 'publish' === $status && 'draft' === $existing->post_status ) {
 					wp_publish_post( $existing->ID );
 					$count++;
@@ -184,6 +203,9 @@ function wacseo_create_towns( $status ) {
 			continue;
 		}
 		update_post_meta( $id, '_wacseo_location', $town['town'] );
+		update_post_meta( $id, '_wacseo_hash', md5( get_post( $id )->post_content ) );
+		// Full-width template in the new theme; other themes ignore it.
+		update_post_meta( $id, '_wp_page_template', 'templates/template-location.php' );
 		update_post_meta( $id, '_yoast_wpseo_title', wp_slash( $town['title'] ) );
 		update_post_meta( $id, '_yoast_wpseo_metadesc', wp_slash( $town['desc'] ) );
 		update_post_meta( $id, '_yoast_wpseo_focuskw', wp_slash( 'private clinic ' . $town['town'] ) );
@@ -228,7 +250,7 @@ function wacseo_locations_screen() {
 		echo '<div class="notice notice-success"><p>' . (int) wacseo_remove_locations() . ' pages moved to the Trash.</p></div>';
 	}
 
-	echo '<h2>Town pages</h2><p>' . esc_html( implode( ', ', array_column( wacseo_towns(), 'town' ) ) ) . ', under /areas-we-cover/.</p><ul>';
+	echo '<h2>Town pages</h2><p><strong>Keep this plugin active while your current theme is in use: it styles these pages.</strong></p><p>' . esc_html( implode( ', ', array_column( wacseo_towns(), 'town' ) ) ) . ', under /areas-we-cover/.</p><ul>';
 	foreach ( wacseo_towns() as $town ) {
 		$url = wacseo_town_url( $town['town'] );
 		if ( $url ) {

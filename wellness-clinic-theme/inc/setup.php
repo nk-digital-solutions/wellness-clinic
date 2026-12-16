@@ -20,5 +20,8 @@ add_action( 'after_setup_theme', function () {
 add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_style( 'wac-fonts', 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap', array(), null ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters
 	wp_enqueue_style( 'wac-main', get_template_directory_uri() . '/assets/css/main.css', array( 'wac-fonts' ), WAC_VERSION );
+	if ( is_page_template( 'templates/template-location.php' ) ) {
+		wp_enqueue_style( 'wac-location', get_template_directory_uri() . '/assets/css/location.css', array( 'wac-main' ), WAC_VERSION );
+	}
 	wp_enqueue_script( 'wac-main', get_template_directory_uri() . '/assets/js/main.js', array(), WAC_VERSION, true );
 } );
