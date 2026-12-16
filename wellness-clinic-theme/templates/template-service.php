@@ -58,7 +58,16 @@ $image   = wac_img_url( wac_field( 'hero_image', 0, get_post_thumbnail_id() ) );
 <section class="section section--tint center">
 	<div class="wrap narrow">
 		<h2 class="h3"><?php echo esc_html( wac_short_title( get_the_ID() ) ); ?> near you</h2>
-		<p>Our clinic is on Leeds Road, Nelson, serving patients from Barrowford, Brierfield, Colne, Burnley, Padiham, Accrington, Clitheroe, Whalley, Blackburn, Bacup and the surrounding areas.</p>
+		<p>Our clinic is on Leeds Road, Nelson, serving patients from
+			<?php
+			$towns = array();
+			foreach ( array( 'Barrowford', 'Brierfield', 'Colne', 'Burnley', 'Padiham', 'Accrington', 'Clitheroe', 'Whalley', 'Blackburn', 'Bacup' ) as $town ) {
+				$page    = get_page_by_path( 'areas-we-cover/' . sanitize_title( $town ) );
+				$towns[] = $page && 'publish' === $page->post_status ? '<a href="' . esc_url( get_permalink( $page ) ) . '">' . esc_html( $town ) . '</a>' : esc_html( $town );
+			}
+			echo implode( ', ', $towns ); // phpcs:ignore WordPress.Security.EscapeOutput
+			?>
+			and the surrounding areas.</p>
 		<?php if ( $areas_page ) : ?>
 			<a class="text-link" href="<?php echo esc_url( get_permalink( $areas_page ) ); ?>">See all the areas we cover</a>
 		<?php endif; ?>

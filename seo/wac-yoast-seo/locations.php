@@ -1,6 +1,6 @@
 <?php
 /**
- * One page per town, listing every treatment. Data is in locations.json.
+ * A page for each priority town, each with its own wording (towns.json).
  * Plain HTML content, so the pages work with the current theme and the new one.
  */
 
@@ -22,21 +22,38 @@ function wacseo_treatment_list( $treatments, $medical ) {
 	return $html ? "<ul>\n" . $html . '</ul>' : '';
 }
 
-function wacseo_town_content( $town, $neighbours, $treatments ) {
-	$t    = esc_html( $town );
-	$here = 'Nelson' === $town
-		? 'Our clinic is here in Nelson, at 211-219 Leeds Road, BB9 8EH.'
-		: 'Our clinic is at 211-219 Leeds Road, Nelson, BB9 8EH, and we welcome patients from ' . $t . '.';
+function wacseo_towns() {
+	return json_decode( (string) file_get_contents( __DIR__ . '/towns.json' ), true );
+}
 
-	$html  = '<h2>Private medical and wellbeing treatments for ' . $t . " patients</h2>\n";
-	$html .= '<p>' . $here . " Appointments are available seven days a week, with evenings on weekdays.</p>\n";
-	$html .= '<h3>Medical treatments for ' . $t . "</h3>\n" . wacseo_treatment_list( $treatments, true ) . "\n";
-	$html .= '<h3>Wellbeing treatments for ' . $t . "</h3>\n" . wacseo_treatment_list( $treatments, false ) . "\n";
-	$html .= "<h3>Visiting us</h3>\n<p>We are near Junction 13 of the M65. ";
-	$html .= '<a href="https://www.google.com/maps/dir/?api=1&amp;origin=' . rawurlencode( $town . ', Lancashire' ) . '&amp;destination=' . rawurlencode( 'Wellness @ The Clinic, 211-219 Leeds Road, Nelson BB9 8EH' ) . '">Get directions from ' . $t . "</a>.</p>\n";
-	if ( $neighbours ) {
-		$html .= '<p>We also see patients from ' . esc_html( implode( ' and ', $neighbours ) ) . ".</p>\n";
+/** Published town page URL, or an empty string. */
+function wacseo_town_url( $town ) {
+	$page = get_page_by_path( 'areas-we-cover/' . sanitize_title( $town ) );
+	return $page && 'publish' === $page->post_status ? get_permalink( $page ) : '';
+}
+
+function wacseo_town_content( $town, $treatments ) {
+	$t     = esc_html( $town['town'] );
+	$by_key = array_column( $treatments, null, 'key' );
+
+	$html  = '<h2>' . esc_html( $town['heading'] ) . "</h2>\n";
+	$html .= '<p>' . esc_html( $town['intro'] ) . "</p>\n";
+	$html .= '<h3>Getting here from ' . $t . "</h3>\n<p>" . esc_html( $town['travel'] ) . ' Our address is 211-219 Leeds Road, Nelson, BB9 8EH. ';
+	$html .= '<a href="https://www.google.com/maps/dir/?api=1&amp;origin=' . rawurlencode( $town['town'] . ', Lancashire' ) . '&amp;destination=' . rawurlencode( 'Wellness @ The Clinic, 211-219 Leeds Road, Nelson BB9 8EH' ) . '">Get directions from ' . $t . "</a>.</p>\n";
+
+	$html .= '<h3>' . esc_html( $town['featured_heading'] ) . "</h3>\n<ul>\n";
+	foreach ( $town['featured'] as $item ) {
+		list( $key, $text ) = $item;
+		$page = get_page_by_path( $by_key[ $key ]['path'] );
+		$name = esc_html( $by_key[ $key ]['name'] );
+		$name = $page ? '<a href="' . esc_url( get_permalink( $page ) ) . '">' . $name . '</a>' : $name;
+		$html .= '<li><strong>' . $name . '</strong>: ' . esc_html( $text ) . "</li>\n";
 	}
+	$html .= "</ul>\n<h3>Questions from " . $t . " patients</h3>\n";
+	foreach ( $town['faqs'] as $faq ) {
+		$html .= '<h4>' . esc_html( $faq[0] ) . "</h4>\n<p>" . esc_html( $faq[1] ) . "</p>\n";
+	}
+	$html .= "<h3>All our treatments</h3>\n" . wacseo_treatment_list( $treatments, true ) . "\n" . wacseo_treatment_list( $treatments, false ) . "\n";
 	$html .= '<p><a href="https://www.phorest.com/salon/wellnesstheclinicltd">Book an appointment</a> or call <a href="tel:01282224501">01282 224 501</a>.</p>';
 	return $html;
 }
@@ -69,16 +86,12 @@ function wacseo_update_parent( $parent_id ) {
 	}
 	$html = '<p>Our clinic is on Leeds Road in Nelson. We welcome patients from across Lancashire.</p>';
 	foreach ( wacseo_locations()['groups'] as $group ) {
-		$links = array();
+		$names = array();
 		foreach ( $group['towns'] as $town ) {
-			$page = get_page_by_path( 'areas-we-cover/' . sanitize_title( $town ) );
-			if ( $page && 'publish' === $page->post_status ) {
-				$links[] = '<a href="' . esc_url( get_permalink( $page ) ) . '">' . esc_html( $town ) . '</a>';
-			}
+			$url     = wacseo_town_url( $town );
+			$names[] = $url ? '<a href="' . esc_url( $url ) . '">' . esc_html( $town ) . '</a>' : esc_html( $town );
 		}
-		if ( $links ) {
-			$html .= "\n<h3>" . esc_html( $group['name'] ) . "</h3>\n<p>" . implode( ', ', $links ) . '</p>';
-		}
+		$html .= "\n<h3>" . esc_html( $group['name'] ) . "</h3>\n<p>" . implode( ', ', $names ) . '</p>';
 	}
 	wp_update_post( array( 'ID' => $parent_id, 'post_content' => wp_slash( $html ) ) );
 }
@@ -137,49 +150,43 @@ function wacseo_quicklink_blocks() {
 	return $wpdb->get_results( "SELECT ID, post_content FROM {$wpdb->posts} WHERE post_status = 'publish' AND post_type <> 'revision' AND post_content LIKE '%Quicklinks%'" ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
 }
 
-/** Create the pages for one area group. Existing pages are left as they are. */
-function wacseo_create_group( $index, $status ) {
-	$data = wacseo_locations();
-	if ( ! isset( $data['groups'][ $index ] ) ) {
-		return 0;
-	}
-	$towns  = $data['groups'][ $index ]['towns'];
-	$total  = count( $towns );
-	$parent = wacseo_areas_parent( $status );
-	$count  = 0;
+/** Create the town pages. Pages you have already edited are left as they are. */
+function wacseo_create_towns( $status ) {
+	$treatments = wacseo_locations()['treatments'];
+	$parent     = wacseo_areas_parent( $status );
+	$count      = 0;
 
-	foreach ( $towns as $i => $town ) {
-		$slug     = sanitize_title( $town );
+	foreach ( wacseo_towns() as $order => $town ) {
+		$slug     = sanitize_title( $town['town'] );
 		$existing = get_page_by_path( 'areas-we-cover/' . $slug );
-		if ( $existing ) {
-			// Publishing a group also publishes its earlier drafts.
-			if ( 'publish' === $status && 'draft' === $existing->post_status ) {
-				wp_publish_post( $existing->ID );
-				$count++;
-			}
-			continue;
-		}
-		$neighbours = array_values( array_diff( array( $towns[ ( $i + 1 ) % $total ], $towns[ ( $i + 2 ) % $total ] ), array( $town ) ) );
-		$id         = wp_insert_post( array(
+		$post     = array(
 			'post_type'    => 'page',
 			'post_status'  => $status,
 			'post_parent'  => $parent,
 			'post_name'    => $slug,
-			'post_title'   => $town,
-			'menu_order'   => $i,
-			'post_content' => wp_slash( wacseo_town_content( $town, $neighbours, $data['treatments'] ) ),
-		) );
+			'post_title'   => $town['town'],
+			'menu_order'   => $order,
+			'post_content' => wp_slash( wacseo_town_content( $town, $treatments ) ),
+		);
+		if ( $existing ) {
+			// Replace only the plain page an earlier version of this plugin made.
+			if ( false === strpos( $existing->post_content, 'We also see patients from' ) ) {
+				if ( 'publish' === $status && 'draft' === $existing->post_status ) {
+					wp_publish_post( $existing->ID );
+					$count++;
+				}
+				continue;
+			}
+			$post['ID'] = $existing->ID;
+		}
+		$id = wp_insert_post( $post );
 		if ( ! $id || is_wp_error( $id ) ) {
 			continue;
 		}
-		$title = 'Private GP & Treatments for ' . $town . ' | Wellness';
-		if ( strlen( $title ) > 60 ) {
-			$title = 'Private Treatments for ' . $town . ' | Wellness';
-		}
-		update_post_meta( $id, '_wacseo_location', $town );
-		update_post_meta( $id, '_yoast_wpseo_title', wp_slash( $title ) );
-		update_post_meta( $id, '_yoast_wpseo_metadesc', wp_slash( 'Private GP, blood tests, ear wax removal, massage and more for ' . $town . ' patients at our Nelson clinic. Book online.' ) );
-		update_post_meta( $id, '_yoast_wpseo_focuskw', wp_slash( 'private GP ' . $town ) );
+		update_post_meta( $id, '_wacseo_location', $town['town'] );
+		update_post_meta( $id, '_yoast_wpseo_title', wp_slash( $town['title'] ) );
+		update_post_meta( $id, '_yoast_wpseo_metadesc', wp_slash( $town['desc'] ) );
+		update_post_meta( $id, '_yoast_wpseo_focuskw', wp_slash( 'private clinic ' . $town['town'] ) );
 		wacseo_refresh( $id );
 		$count++;
 	}
@@ -214,24 +221,25 @@ function wacseo_remove_locations() {
 }
 
 function wacseo_locations_screen() {
-	if ( isset( $_POST['wacseo_group'] ) && check_admin_referer( 'wacseo_locations' ) ) {
+	if ( isset( $_POST['wacseo_towns'] ) && check_admin_referer( 'wacseo_locations' ) ) {
 		$status = empty( $_POST['draft'] ) ? 'publish' : 'draft';
-		echo '<div class="notice notice-success"><p>' . (int) wacseo_create_group( (int) $_POST['wacseo_group'], $status ) . ' location pages created or published.</p></div>';
+		echo '<div class="notice notice-success"><p>' . (int) wacseo_create_towns( $status ) . ' town pages created or published.</p></div>';
 	} elseif ( isset( $_POST['wacseo_remove'] ) && check_admin_referer( 'wacseo_locations' ) ) {
 		echo '<div class="notice notice-success"><p>' . (int) wacseo_remove_locations() . ' pages moved to the Trash.</p></div>';
 	}
 
-	echo '<h2>Location pages</h2><p>One page per town, listing every treatment, under /areas-we-cover/. Start with the first group.</p><form method="post">';
+	echo '<h2>Town pages</h2><p>' . esc_html( implode( ', ', array_column( wacseo_towns(), 'town' ) ) ) . ', under /areas-we-cover/.</p><ul>';
+	foreach ( wacseo_towns() as $town ) {
+		$url = wacseo_town_url( $town['town'] );
+		if ( $url ) {
+			echo '<li><a href="' . esc_url( $url ) . '">' . esc_html( $town['town'] ) . '</a></li>';
+		}
+	}
+	echo '</ul><form method="post">';
 	wp_nonce_field( 'wacseo_locations' );
 	echo '<p><label><input type="checkbox" name="draft" value="1"> Create as drafts so I can check them first</label></p>';
-	foreach ( wacseo_locations()['groups'] as $i => $group ) {
-		$done = 0;
-		foreach ( $group['towns'] as $town ) {
-			$done += get_page_by_path( 'areas-we-cover/' . sanitize_title( $town ) ) ? 1 : 0;
-		}
-		echo '<p><button class="button" name="wacseo_group" value="' . (int) $i . '">Create ' . (int) ( $i + 1 ) . '. ' . esc_html( $group['name'] ) . '</button> ';
-		echo (int) $done . ' of ' . count( $group['towns'] ) . ' exist: ' . esc_html( implode( ', ', $group['towns'] ) ) . '</p>';
-	}
-	submit_button( 'Remove all location pages', 'delete', 'wacseo_remove' );
+	submit_button( 'Create the town pages', 'primary', 'wacseo_towns', false );
+	echo ' ';
+	submit_button( 'Remove all location pages', 'delete', 'wacseo_remove', false );
 	echo '</form>';
 }

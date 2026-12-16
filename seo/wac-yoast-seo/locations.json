@@ -102,6 +102,7 @@
  ],
  "treatments": [
   {
+   "key": "private-gp",
    "name": "Private GP",
    "keyword": "private GP",
    "line": "GP appointments without NHS registration.",
@@ -109,6 +110,7 @@
    "medical": true
   },
   {
+   "key": "blood-tests",
    "name": "Blood tests",
    "keyword": "private blood test",
    "line": "Private blood testing with no GP referral needed.",
@@ -116,6 +118,7 @@
    "medical": true
   },
   {
+   "key": "alliance-scans",
    "name": "Alliance Scans",
    "keyword": "private scan",
    "line": "Private scans at the clinic.",
@@ -123,6 +126,7 @@
    "medical": true
   },
   {
+   "key": "circumcision",
    "name": "Circumcision",
    "keyword": "circumcision clinic",
    "line": "Circumcision following a consultation.",
@@ -130,6 +134,7 @@
    "medical": true
   },
   {
+   "key": "diabetes-clinic",
    "name": "Diabetes clinic",
    "keyword": "private diabetes clinic",
    "line": "Diabetes checks, advice and support.",
@@ -137,6 +142,7 @@
    "medical": true
   },
   {
+   "key": "ear-wax-removal",
    "name": "Ear wax removal",
    "keyword": "ear wax removal",
    "line": "Ear wax removal by trained clinicians.",
@@ -144,6 +150,7 @@
    "medical": true
   },
   {
+   "key": "medical-examinations",
    "name": "Medical examinations",
    "keyword": "private medical",
    "line": "Medical examinations for work and other purposes.",
@@ -151,6 +158,7 @@
    "medical": true
   },
   {
+   "key": "minor-surgery",
    "name": "Minor surgery",
    "keyword": "private minor surgery",
    "line": "Minor procedures following a consultation.",
@@ -158,6 +166,7 @@
    "medical": true
   },
   {
+   "key": "podiatry",
    "name": "Podiatry",
    "keyword": "podiatrist",
    "line": "Foot assessment and care.",
@@ -165,6 +174,7 @@
    "medical": true
   },
   {
+   "key": "taxi-medicals",
    "name": "Taxi medicals",
    "keyword": "taxi medical",
    "line": "Medicals for taxi drivers.",
@@ -172,6 +182,7 @@
    "medical": true
   },
   {
+   "key": "vitamin-clinic",
    "name": "Vitamin clinic",
    "keyword": "vitamin deficiency blood test",
    "line": "Consultation and blood testing for deficiencies.",
@@ -179,6 +190,7 @@
    "medical": true
   },
   {
+   "key": "massage-therapy",
    "name": "Massage therapy",
    "keyword": "massage therapy",
    "line": "Deep tissue, sports, holistic and head massage.",
@@ -186,6 +198,7 @@
    "medical": false
   },
   {
+   "key": "pendle-therapy",
    "name": "Pendle Therapy Services",
    "keyword": "sports massage",
    "line": "Sports massage for recovery and tension.",
@@ -193,6 +206,7 @@
    "medical": false
   },
   {
+   "key": "home-visit-massage",
    "name": "Home visit massage",
    "keyword": "home visit massage",
    "line": "Ask us whether we can visit your address.",
@@ -200,6 +214,7 @@
    "medical": false
   },
   {
+   "key": "cupping",
    "name": "Cupping",
    "keyword": "cupping therapy",
    "line": "Wet and dry cupping.",
@@ -207,6 +222,7 @@
    "medical": false
   },
   {
+   "key": "facials",
    "name": "Facials",
    "keyword": "facial",
    "line": "Facial treatments.",
@@ -214,6 +230,7 @@
    "medical": false
   },
   {
+   "key": "beyouthful",
    "name": "BeYouthful Therapies",
    "keyword": "aesthetic clinic",
    "line": "Aesthetic treatments following a consultation.",
@@ -221,6 +238,7 @@
    "medical": false
   },
   {
+   "key": "express-treatments",
    "name": "Express treatments",
    "keyword": "express massage",
    "line": "Shorter appointments for busy days.",
@@ -228,6 +246,7 @@
    "medical": false
   },
   {
+   "key": "wellness-course",
    "name": "Courses of treatment",
    "keyword": "wellness treatment course",
    "line": "Planned courses of wellbeing treatments.",

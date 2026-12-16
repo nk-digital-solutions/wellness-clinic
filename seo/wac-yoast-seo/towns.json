@@ -1,0 +1,128 @@
+[
+ {
+  "town": "Burnley",
+  "title": "Private GP & Treatments for Burnley Patients | Wellness",
+  "desc": "Burnley patients: private GP, taxi medicals, blood tests and ear wax removal in Nelson, a short trip up the M65. Book online.",
+  "heading": "Private GP, medicals and wellbeing care for Burnley",
+  "intro": "If you live or work in Burnley, our clinic on Leeds Road in Nelson is just up the valley. It brings a private GP, medical services and wellbeing therapies together at one address.",
+  "travel": "By car, take the M65 towards Colne and leave at Junction 13. By train, the East Lancashire line runs from Burnley Central through Brierfield to Nelson. Please check train times before you travel.",
+  "featured_heading": "For working life in Burnley",
+  "featured": [
+   ["taxi-medicals", "Applying for or renewing a taxi licence? Check which medical form your council asks for and bring it with you."],
+   ["medical-examinations", "Medical examinations for work and other purposes. Tell us what the examination is for when you book."],
+   ["private-gp", "A private GP appointment for when you would rather not wait, with no NHS registration needed."]
+  ],
+  "faqs": [
+   ["Do I need to live in Nelson to book?", "No. Burnley patients can book in the same way as anyone else."],
+   ["Can I be seen in the evening?", "Yes. We are open until 20:00 Monday to Friday, and 10:00 to 18:00 at weekends."]
+  ]
+ },
+ {
+  "town": "Colne",
+  "title": "Treatments for Colne Patients | Wellness Clinic Nelson",
+  "desc": "Colne patients: massage, podiatry, ear wax removal and private GP appointments next door in Nelson. Open seven days. Book online.",
+  "heading": "Clinic and therapy appointments for Colne",
+  "intro": "Colne is our neighbour. For many people there, the clinic in Nelson is close enough to fit an appointment around work, school or the weekly shop.",
+  "travel": "Follow the A56 from Colne towards Nelson, or take the train one stop down the East Lancashire line from Colne to Nelson. Please check train times before you travel.",
+  "featured_heading": "Appointments that suit a short trip",
+  "featured": [
+   ["ear-wax-removal", "Ear wax removal by trained clinicians, when your ears feel blocked."],
+   ["podiatry", "Assessment and care for sore, awkward or neglected feet."],
+   ["massage-therapy", "Deep tissue, sports, holistic and head massage, so you can get home quickly afterwards."]
+  ],
+  "faqs": [
+   ["Can I book at the weekend?", "Yes. We are open 10:00 to 18:00 on Saturdays and Sundays."],
+   ["Do you offer home visit massage in Colne?", "We offer home visit massage therapy. Call us to check that we can visit your address."]
+  ]
+ },
+ {
+  "town": "Barrowford",
+  "title": "Facials & Treatments for Barrowford | Wellness Clinic",
+  "desc": "Just around the corner from Barrowford: facials, BeYouthful Therapies, massage and private GP care on Leeds Road, Nelson.",
+  "heading": "Wellbeing and medical treatments near Barrowford",
+  "intro": "Barrowford sits right beside Nelson, so our clinic on Leeds Road is close at hand for a facial, a massage or an appointment with a clinician.",
+  "travel": "It is a short drive from Barrowford into Nelson. From further afield, leave the M65 at Junction 13, the same junction that serves Barrowford.",
+  "featured_heading": "Time for yourself, close to home",
+  "featured": [
+   ["facials", "Facial treatments in a calm, clinical setting."],
+   ["beyouthful", "Aesthetic treatments that start with a consultation, so you can ask questions first."],
+   ["express-treatments", "Shorter appointments for days when time is tight."]
+  ],
+  "faqs": [
+   ["Do I need a consultation before an aesthetic treatment?", "Yes. It is the chance to discuss what you want, whether a treatment is suitable and any risks."],
+   ["Can I plan a series of appointments?", "Yes. Ask about our courses of treatment when you book."]
+  ]
+ },
+ {
+  "town": "Clitheroe",
+  "title": "Private Clinic for Clitheroe Patients | Wellness Nelson",
+  "desc": "Clitheroe and Ribble Valley patients: private GP, blood tests, scans and massage at our Nelson clinic. Evenings and weekends.",
+  "heading": "A private clinic for Clitheroe and the Ribble Valley",
+  "intro": "Patients from Clitheroe and the surrounding villages are welcome at our Nelson clinic. You can see a clinician and arrange wellbeing treatments at the same address, which helps make the journey across worthwhile.",
+  "travel": "Driving is usually the simplest choice. There is no direct train from Clitheroe to Nelson; by rail you would change at Blackburn onto the East Lancashire line.",
+  "featured_heading": "Worth planning into one visit",
+  "featured": [
+   ["private-gp", "Talk through a health concern with a private GP, without NHS registration."],
+   ["blood-tests", "Private blood testing with no GP referral needed. Ask whether you need to prepare."],
+   ["alliance-scans", "Ask about private scans when you book."]
+  ],
+  "faqs": [
+   ["Can I book more than one appointment on the same day?", "Call us and we will try to arrange your appointments together."],
+   ["Do I need a referral?", "Not for private GP appointments or blood tests. Ask us about other services."]
+  ]
+ },
+ {
+  "town": "Whalley",
+  "title": "Massage & Private Care for Whalley | Wellness Clinic",
+  "desc": "Whalley patients: massage, facials, vitamin consultations and private GP care at our Nelson clinic. Open seven days a week.",
+  "heading": "Massage, facials and private healthcare for Whalley",
+  "intro": "Whalley, Wiswell and Billington patients visit for both sides of the clinic: unhurried wellbeing treatments and private medical appointments.",
+  "travel": "Driving is usually easiest, using the directions link below. By train, travel to Blackburn and change onto the East Lancashire line for Nelson.",
+  "featured_heading": "Treatments to consider",
+  "featured": [
+   ["massage-therapy", "A massage tailored to you, from deep tissue to holistic."],
+   ["facials", "Pair a facial with a massage if you would like to make an afternoon of it."],
+   ["vitamin-clinic", "Feeling tired? Start with a consultation and blood test."]
+  ],
+  "faqs": [
+   ["Can you visit me in Whalley for a massage?", "We offer home visit massage therapy. Call us to check that we can visit your address."],
+   ["How do I book?", "Book online or call 01282 224 501."]
+  ]
+ },
+ {
+  "town": "Blackburn",
+  "title": "Private Medicals & Treatments for Blackburn | Wellness",
+  "desc": "Blackburn patients: taxi medicals, circumcision, minor surgery and private GP appointments in Nelson, along the M65. Book online.",
+  "heading": "Medical services for Blackburn patients",
+  "intro": "Blackburn patients travel to our Nelson clinic for medicals, procedures and private GP appointments, with a direct route by road or rail.",
+  "travel": "By car, take the M65 east and leave at Junction 13. By train, the East Lancashire line runs from Blackburn to Nelson. Please check train times before you travel.",
+  "featured_heading": "Medicals and procedures",
+  "featured": [
+   ["circumcision", "Arrange a consultation to discuss the procedure, suitability and aftercare."],
+   ["minor-surgery", "Minor procedures, beginning with an assessment."],
+   ["taxi-medicals", "Check which medical form your licensing council asks for before you book."]
+  ],
+  "faqs": [
+   ["Is a consultation needed before a procedure?", "Yes. A clinician will check that it is suitable and explain the risks and aftercare."],
+   ["Are weekend appointments available?", "We are open 10:00 to 18:00 on Saturdays and Sundays."]
+  ]
+ },
+ {
+  "town": "Accrington",
+  "title": "Private Healthcare for Accrington | Wellness Clinic",
+  "desc": "Accrington patients: diabetes clinic, blood tests, cupping and sports massage at our Nelson clinic, off M65 Junction 13.",
+  "heading": "Health checks and therapies for Accrington",
+  "intro": "From Accrington, Oswaldtwistle or Great Harwood, our Nelson clinic offers ongoing health support alongside hands-on therapies.",
+  "travel": "By car, take the M65 east towards Colne and leave at Junction 13. By train, the East Lancashire line runs from Accrington to Nelson. Please check train times before you travel.",
+  "featured_heading": "Health and recovery",
+  "featured": [
+   ["diabetes-clinic", "Diabetes checks, advice and support. Bring recent results and a list of your medicines."],
+   ["cupping", "Wet and dry cupping. Tell us about any health conditions or blood-thinning medicines first."],
+   ["pendle-therapy", "Sports massage for recovery and muscle tension."]
+  ],
+  "faqs": [
+   ["What should I bring to a first appointment?", "A list of your medicines and any recent test results."],
+   ["Do I need to be registered with you?", "No. You can book without registering as an NHS patient."]
+  ]
+ }
+]
