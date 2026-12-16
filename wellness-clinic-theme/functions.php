@@ -7,10 +7,11 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WAC_VERSION', '1.1.0' );
+define( 'WAC_VERSION', '1.2.0' );
 
 require get_template_directory() . '/inc/setup.php';
 require get_template_directory() . '/inc/settings.php';
 require get_template_directory() . '/inc/helpers.php';
 require get_template_directory() . '/inc/fields.php';
 require get_template_directory() . '/inc/importer.php';
+require get_template_directory() . '/inc/seo.php';

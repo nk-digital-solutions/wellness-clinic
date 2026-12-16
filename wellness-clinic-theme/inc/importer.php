@@ -28,11 +28,20 @@ function wac_import_screen() {
 		}
 		echo '</ul>';
 	}
+	if ( isset( $_POST['wac_seo'] ) && check_admin_referer( 'wac_import' ) && current_user_can( 'manage_options' ) ) {
+		echo '<div class="notice notice-success"><p>SEO details applied.</p></div><ul style="list-style:disc;padding-left:20px">';
+		foreach ( wac_apply_seo() as $line ) {
+			echo '<li>' . esc_html( $line ) . '</li>';
+		}
+		echo '</ul>';
+	}
 	echo '<p>Fills the new page fields, assigns page templates and links images from your media library. Your original page content is left untouched. Take a backup first all the same.</p>';
 	echo '<form method="post">';
 	wp_nonce_field( 'wac_import' );
 	echo '<p><label><input type="checkbox" name="overwrite" value="1"> Overwrite fields I have already edited</label></p>';
 	submit_button( 'Run import', 'primary', 'wac_import' );
+	echo '<h2>Local SEO</h2><p>Run the content import first. This creates the Areas We Cover page and replaces the Yoast SEO title, description and focus keyphrase on your main pages.</p>';
+	submit_button( 'Apply SEO details', 'secondary', 'wac_seo' );
 	echo '</form></div>';
 }
 

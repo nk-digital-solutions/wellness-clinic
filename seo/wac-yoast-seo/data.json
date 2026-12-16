@@ -1,0 +1,146 @@
+[
+ {
+  "path": "",
+  "focus": "private clinic Nelson",
+  "title": "Private Clinic in Nelson, Colne & Burnley | Wellness",
+  "desc": "Private GP, medical and wellbeing treatments in Nelson for patients from Barrowford, Colne, Burnley, Clitheroe and Whalley. Book online."
+ },
+ {
+  "path": "medical-services-nelson-pendle",
+  "focus": "private medical services Nelson",
+  "title": "Private Medical Services Nelson, Colne & Burnley",
+  "desc": "Private GP, blood tests, scans, minor surgery and medicals in Nelson, close to Colne, Burnley, Clitheroe and Accrington. Book online."
+ },
+ {
+  "path": "wellbeing-services-nelson-pendle",
+  "focus": "wellbeing treatments Nelson",
+  "title": "Massage & Wellbeing Treatments Nelson & Barrowford",
+  "desc": "Massage, facials, cupping and therapies in Nelson, a short drive from Barrowford, Colne, Burnley, Clitheroe and Whalley. Book today."
+ },
+ {
+  "path": "medical-services-nelson-pendle/private-gp-services-nelson-pendle",
+  "focus": "private GP Nelson",
+  "title": "Private GP in Nelson, Colne & Burnley | Wellness",
+  "desc": "See a private GP in Nelson without NHS registration. Serving Barrowford, Colne, Burnley, Clitheroe, Whalley and Blackburn. Book online."
+ },
+ {
+  "path": "medical-services-nelson-pendle/blood-tests-nelson-pendle",
+  "focus": "private blood tests Nelson",
+  "title": "Private Blood Tests Nelson, Burnley & Colne",
+  "desc": "Private blood tests in Nelson with no GP referral needed. Convenient for Colne, Burnley, Clitheroe, Accrington and Blackburn. Book now."
+ },
+ {
+  "path": "medical-services-nelson-pendle/alliance-scans-nelson-pendle",
+  "focus": "private scans Nelson",
+  "title": "Private Scans in Nelson, Burnley & Colne | Wellness",
+  "desc": "Alliance Scans at our Nelson clinic, serving Barrowford, Colne, Burnley, Clitheroe and the Ribble Valley. Enquire or book online."
+ },
+ {
+  "path": "medical-services-nelson-pendle/circumcision-nelson-pendle",
+  "focus": "circumcision clinic Nelson",
+  "title": "Circumcision Clinic in Nelson, Burnley & Blackburn",
+  "desc": "Circumcision by clinicians at our Nelson clinic, serving families from Burnley, Colne, Accrington, Blackburn and Bacup. Book a consultation."
+ },
+ {
+  "path": "medical-services-nelson-pendle/diabetes-clinic-nelson-pendle",
+  "focus": "diabetes clinic Nelson",
+  "title": "Private Diabetes Clinic Nelson, Colne & Burnley",
+  "desc": "Private diabetes clinic in Nelson for checks, advice and ongoing support. Serving Colne, Burnley, Brierfield and Clitheroe. Book now."
+ },
+ {
+  "path": "medical-services-nelson-pendle/ear-wax-removal-pendle",
+  "focus": "ear wax removal Nelson",
+  "title": "Ear Wax Removal Nelson, Colne & Burnley | Wellness",
+  "desc": "Ear wax removal in Nelson by trained clinicians, close to Barrowford, Colne, Burnley, Padiham and Clitheroe. Book your appointment."
+ },
+ {
+  "path": "medical-services-nelson-pendle/medical-examinations-nelson-pendle",
+  "focus": "private medical examinations Nelson",
+  "title": "Private Medicals in Nelson, Burnley & Accrington",
+  "desc": "Private medical examinations in Nelson for work and other purposes. Serving Burnley, Colne, Accrington and Blackburn. Book online."
+ },
+ {
+  "path": "medical-services-nelson-pendle/minor-surgery-nelson-pendle",
+  "focus": "minor surgery Nelson",
+  "title": "Private Minor Surgery Nelson, Burnley & Colne",
+  "desc": "Private minor surgery in Nelson, convenient for Barrowford, Colne, Burnley, Clitheroe and Whalley. Book a consultation."
+ },
+ {
+  "path": "medical-services-nelson-pendle/podiatry-nelson-pendle",
+  "focus": "podiatrist Nelson",
+  "title": "Podiatrist in Nelson, Colne & Barrowford | Wellness",
+  "desc": "Podiatry and foot care in Nelson for patients from Colne, Barrowford, Brierfield, Burnley and Barnoldswick. Book an appointment."
+ },
+ {
+  "path": "medical-services-nelson-pendle/taxi-medicals-nelson-pendle",
+  "focus": "taxi medicals Nelson",
+  "title": "Taxi Medicals Nelson, Burnley & Blackburn",
+  "desc": "Taxi driver medicals in Nelson, handy for drivers from Colne, Burnley, Accrington, Blackburn and Bacup. Book your medical online."
+ },
+ {
+  "path": "medical-services-nelson-pendle/vitamin-clinic-nelson-pendle",
+  "focus": "vitamin clinic Nelson",
+  "title": "Vitamin Clinic in Nelson, Barrowford & Clitheroe",
+  "desc": "Feeling tired? Book a consultation and blood test at our Nelson vitamin clinic, serving Barrowford, Colne, Clitheroe and Whalley."
+ },
+ {
+  "path": "wellbeing-services-nelson-pendle/beyouthful-therapies-nelson-pendle",
+  "focus": "aesthetic clinic Nelson",
+  "title": "BeYouthful Therapies Nelson, Barrowford & Whalley",
+  "desc": "BeYouthful Therapies at our Nelson clinic, serving Barrowford, Fence, Clitheroe, Whalley and the Ribble Valley. Book a consultation."
+ },
+ {
+  "path": "wellbeing-services-nelson-pendle/cupping-nelson-pendle",
+  "focus": "cupping therapy Nelson",
+  "title": "Cupping Therapy Nelson, Burnley & Colne | Wellness",
+  "desc": "Wet and dry cupping therapy in Nelson, close to Brierfield, Colne, Burnley, Accrington and Blackburn. Book your session online."
+ },
+ {
+  "path": "wellbeing-services-nelson-pendle/express-treatments-nelson-pendle",
+  "focus": "express treatments Nelson",
+  "title": "Express Treatments Nelson & Barrowford | Wellness",
+  "desc": "Short express treatments in Nelson for busy people from Barrowford, Colne, Brierfield, Burnley and Padiham. Book online."
+ },
+ {
+  "path": "wellbeing-services-nelson-pendle/facials-nelson-pendle",
+  "focus": "facials Nelson",
+  "title": "Facials in Nelson, Barrowford & Clitheroe",
+  "desc": "Facials in Nelson, a short drive from Barrowford, Fence, Higham, Clitheroe and Whalley. Book your facial online."
+ },
+ {
+  "path": "wellbeing-services-nelson-pendle/home-visit-massage-therapy-nelson-pendle",
+  "focus": "home visit massage Nelson",
+  "title": "Home Visit Massage Nelson, Colne & Burnley",
+  "desc": "Home visit massage therapy from our Nelson clinic. Ask about visits around Barrowford, Colne, Burnley, Clitheroe and Whalley."
+ },
+ {
+  "path": "wellbeing-services-nelson-pendle/massage-therapy-nelson-pendle",
+  "focus": "massage therapy Nelson",
+  "title": "Massage Therapy Nelson, Colne & Burnley | Wellness",
+  "desc": "Deep tissue, sports, holistic and Indian head massage in Nelson, near Barrowford, Colne, Burnley and Clitheroe. Book online."
+ },
+ {
+  "path": "wellbeing-services-nelson-pendle/pendle-therapy-services-nelson",
+  "focus": "sports massage Nelson",
+  "title": "Sports Massage in Nelson & Pendle | Pendle Therapy",
+  "desc": "Sports massage in Nelson for recovery and tension, serving Colne, Barrowford, Trawden, Foulridge, Earby and Burnley. Book now."
+ },
+ {
+  "path": "wellbeing-services-nelson-pendle/wellness-course-of-treatments-nelson-pendle",
+  "focus": "wellness treatment courses Nelson",
+  "title": "Wellness Treatment Courses Nelson & Ribble Valley",
+  "desc": "Courses of wellbeing treatments in Nelson for clients from Barrowford, Colne, Clitheroe, Whalley and the Ribble Valley. Enquire today."
+ },
+ {
+  "path": "about-wellness-clinic-nelson-pendle",
+  "focus": "wellness clinic Nelson",
+  "title": "About Our Wellness Clinic in Nelson, Pendle",
+  "desc": "Meet Wellness @ The Clinic on Leeds Road, Nelson: medical and wellbeing care for Pendle, Burnley and the Ribble Valley."
+ },
+ {
+  "path": "contact",
+  "focus": "wellness clinic Leeds Road Nelson",
+  "title": "Contact Wellness @ The Clinic, Leeds Road, Nelson",
+  "desc": "Find us at 211-219 Leeds Road, Nelson BB9 8EH. Call 01282 224 501 or book online. Open seven days, with evenings on weekdays."
+ }
+]

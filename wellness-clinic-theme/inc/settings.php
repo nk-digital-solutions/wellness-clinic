@@ -20,7 +20,7 @@ function wac_setting_fields() {
 		'footer_about'      => array( 'Footer text', 'textarea', 'A multidisciplinary wellness centre, founded by a group of healthcare professionals who are passionate about a holistic approach and believe in treating the mind and body to optimise health for all our clients.' ),
 		'reviews_shortcode' => array( 'Google reviews shortcode', 'text', '[trustindex no-registration=google]' ),
 		'cta_heading'       => array( 'Booking banner heading', 'text', 'Book Your Appointment' ),
-		'cta_text'          => array( 'Booking banner text', 'textarea', 'Before your transformation begins, one essential step comes first – your consultation. Expert practitioners will perform a thorough assessment, designed to create a personalised treatment plan tailored just for you. Book your consultation today!' ),
+		'cta_text'          => array( 'Booking banner text', 'textarea', 'Your consultation comes first. Expert practitioners will perform a thorough assessment, designed to create a personalised treatment plan tailored just for you. Book your consultation today!' ),
 		'cta_image'         => array( 'Booking banner image', 'image', $uploads . '08/Untitled-design.png' ),
 		'header_logo'       => array( 'Header icon logo', 'image', $uploads . '08/wellness-clinic-nelson-ret-white-1-2048x510.png-1-e1754207563218.webp' ),
 		'footer_logo'       => array( 'Footer logo (light)', 'image', $uploads . '08/wellness-clinic-nelson-ret-white-1-2048x510.png.webp' ),
